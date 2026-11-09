@@ -34,3 +34,14 @@
 
 ## Prochaine étape
 Confirmer le périmètre de l’étude et les critères de fin avant tout import en masse.
+
+## 2026-11-09 — Consolidation du périmètre prototype
+- Décision validée : le prototype est un banc d'essai technique indépendant,
+  sans réfrigérateur réel.
+- Objectif : démontrer mesure réelle, transmission, visualisation et alerte.
+- Le prototype ne remplace pas l'étude globale de faisabilité et ne vaut pas
+  décision Go pour construire le produit.
+- Le dossier de cadrage complet V1 (35 pages, daté du 26/10/2026) est une
+  référence à intégrer dans `04-reference/`.
+- Point de cohérence : conserver la distinction entre cadrage du produit
+  et expérimentation technique limitée.

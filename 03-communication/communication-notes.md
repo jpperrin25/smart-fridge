@@ -41,3 +41,12 @@
 
 ## Prochaine étape
 Valider les règles de coordination à deux avant d’activer les transitions sensibles.
+
+## 2026-11-09 — Harmonisation de la communication
+- Le message projet doit distinguer l'étude de cadrage du banc d'essai
+  technique indépendant.
+- Le banc d'essai démontre une chaîne de mesure et d'alerte limitée ;
+  il ne valide ni un réfrigérateur réel ni la sécurité alimentaire.
+- Aucun Go/No-Go n'est annoncé par cette expérimentation.
+- Les décisions sensibles et les validations de jalons restent humaines.
+- Les documents sources et les hypothèses doivent être présentés comme tels.

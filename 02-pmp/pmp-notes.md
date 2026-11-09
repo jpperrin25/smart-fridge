@@ -45,3 +45,18 @@
 
 ## Prochaine étape
 Ouvrir une session Linear connectée et finaliser la configuration du Loop ; vérifier ensuite le lien GitHub dans le projet Linear.
+
+## 2026-11-09 — Consolidation documentaire et prototype
+- Architecture documentaire cible : cadrage, PMP, communication, références,
+  prototype et validation dans six dossiers distincts.
+- Le hook `.githooks/post-commit` pousse la branche courante vers `origin`
+  et `school`, après vérification des URL ; aucun force push.
+- Le double push est autorisé par l'utilisateur pour ces deux dépôts précis.
+- Prototype indépendant : charge estimée à 40 h (DEV-01 20 h, DEV-02 12 h,
+  OPS-01 8 h), réserve indicative de 6 à 8 h.
+- Les estimations globales du Gantt restent à auditer.
+- Capacité déclarée : 4 h/personne/semaine en régime habituel ; 10 h
+  exceptionnellement comme plafond, pas comme charge normale.
+- Échéance projet : 20/12/2026.
+- Incohérence corrigée : le hook effectue bien un double push automatique
+  après commit ; les pushes restent sans force.

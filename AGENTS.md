@@ -1,177 +1,147 @@
-# AGENTS.md — Smart Fridge
+# AGENTS.md — SMART FRIDGE
 
-## 1. Mission du projet
+## 1. Mission
 
-Smart Fridge vise à évaluer et structurer le lancement d'un réfrigérateur connecté afin de permettre à une entreprise d'électroménager de prendre une décision Go/No-Go.
+Smart Fridge est une étude pédagogique de cadrage, de faisabilité et de
+viabilité destinée à préparer une décision Go/No-Go pour FroidNova
+Électroménager.
 
-Le projet porte sur l'étude, la faisabilité et la viabilité de l'initiative.
-Il ne vise pas la construction du produit.
+Le projet ne consiste pas à fabriquer un réfrigérateur réel.
+Le banc d'essai technique est une expérimentation indépendante et limitée.
 
-Les documents de référence sont :
-- Plan-de-travail.md
-- Suivi-des-livrables.md
+## 2. Architecture documentaire
 
-Ils doivent être respectés et conservés.
+- `01-framing/` : cadrage, recherche et roadmap.
+- `02-pmp/` : pilotage, Gantt, ressources, budget et risques.
+- `03-communication/` : communication interne et exécutive.
+- `04-reference/` : documents sources et références.
+- `05-prototype/` : documentation du banc d'essai technique.
+- `06-validation/` : critères, revue finale et journal de décisions.
 
-## 2. Organisation des pôles
+Les documents transverses à la racine sont :
+- `README.md`
+- `Plan-de-travail.md`
+- `Suivi-des-livrables.md`
+- `AGENTS.md`
 
-### 01 — Framing
+Les notes de travail des pôles sont conservées dans leur dossier respectif.
 
-Dossier : 01-framing/
+## 3. Sources de vérité
 
-Responsabilités :
-- project-framing.md : cadrage du projet
-- research-plan.md : plan des analyses à conduire
-- roadmap.md : roadmap de haut niveau
-- framing-notes.md : mémoire de travail du pôle
+- Notion : spécifications, décisions et contexte durable.
+- Linear : tâches, responsables, statuts et échéances.
+- Gantt Excel : représentation du planning et des dépendances.
+- Git : fichiers, versions et historique documentaire.
 
-### 02 — PMP
+Ne pas recopier intégralement une source dans une autre.
+Mettre des liens et références lorsque c'est utile.
 
-Dossier : 02-pmp/
+## 4. Notes de travail
 
-Responsabilités :
-- pmp-master.md : pilotage et gouvernance
-- gantt.xlsx : planning et dépendances
-- profiles-and-skills.md : profils et compétences
-- resource-list.md : ressources matérielles
-- budget.md : estimation des coûts
-- risk-register.md : registre des risques
-- pmp-notes.md : mémoire de travail du pôle
+Après un travail significatif, une décision ou un blocage, compléter les
+notes du pôle concerné.
 
-### 03 — Communication
-
-Dossier : 03-communication/
-
-Responsabilités :
-- internal-communication.md : communication à l'équipe projet
-- executive-communication.md : communication destinée au board
-- communication-notes.md : mémoire de travail du pôle
-
-## 3. Gestion des notes automatiques
-
-Chaque pôle possède son propre fichier de notes.
-
-Mettre à jour les notes après un travail significatif, une décision,
-une validation, un changement de périmètre ou l'identification d'un blocage.
-
-Chaque entrée doit préciser si possible :
-- Date
-- Contexte
+Chaque entrée précise si possible :
+- Date et contexte
 - Travail réalisé
-- Décisions prises
+- Décisions validées
 - Hypothèses et incertitudes
 - Questions ouvertes
-- Actions à réaliser
-- Livrables concernés
-- Références GitHub et Linear
+- Actions et livrables concernés
+- Références utiles
 
-Ne pas recopier les conversations.
-Ne pas enregistrer de secrets, mots de passe ou tokens.
-Ne pas transformer une hypothèse en décision validée.
-Préserver l'historique des notes précédentes.
+Préserver l'historique. Ne pas enregistrer de secrets ou tokens.
 
-## 4. Gestion des tâches et Linear
+## 5. Linear et tâches
 
-Linear sera utilisé comme source de vérité pour les tâches,
-leurs responsables, priorités, statuts et échéances.
+Linear est la source de vérité des tâches et de leurs statuts.
+Rechercher les tâches existantes avant toute création.
+Ne jamais inventer responsable, échéance ou validation.
 
-Chaque tâche devra comporter autant que possible :
-- Un titre explicite
-- Une description contextualisée
-- Un pôle : framing, pmp ou communication
-- Un livrable concerné
-- Des critères d'acceptation
-- Les dépendances éventuelles
-- Une priorité et une échéance si elles sont connues
+Une tâche passe à `In Progress` au début du travail substantiel.
+Elle passe à `Done` uniquement après vérification des critères
+d'acceptation et ajout d'une preuve.
 
-Avant toute création, rechercher les tâches existantes
-pour éviter les doublons.
+Ne pas créer ou clôturer des tâches en masse sans validation humaine.
 
-Ne jamais inventer un responsable, une échéance ou une validation.
-Ne pas prétendre qu'une tâche a été créée sans confirmation de Linear.
+## 6. Périmètre et décisions
 
-Au début d'un travail substantiel, rechercher l'issue correspondante et la passer à `In Progress` si elle existe. À la fin, enregistrer le résultat et sa preuve ; passer à `Done` uniquement après vérification des critères d'acceptation. En cas de blocage, documenter le blocage et laisser la tâche ouverte. Créer une tâche lorsqu'une action concrète est décidée, après recherche de doublons ; ne pas créer ou clôturer des tâches en masse sans validation humaine.
+Distinguer explicitement :
+- Fait confirmé
+- Hypothèse
+- Proposition
+- Estimation
+- Décision validée
+- Question ouverte
 
-Lorsque l'intégration Linear est disponible et autorisée,
-suivre les permissions et règles de validation convenues.
-Préparer les propositions si l'accès ou l'autorisation manque.
+Les décisions Go/No-Go et les tâches conditionnelles à un Go nécessitent
+une validation humaine.
 
-## 5. Git et commits fréquents
+Le prototype indépendant ne constitue pas une autorisation de construire
+le réfrigérateur connecté.
 
-Le dépôt utilise GitHub avec main comme branche principale.
+## 7. Prototype technique
 
-Faire des commits fréquents, atomiques et compréhensibles.
+Périmètre de référence :
+- ESP32 DevKit
+- DS18B20
+- Résistance 4,7 kΩ
+- Breadboard, câbles et alimentation USB basse tension
+- LED ou buzzer recommandé
 
-Un commit doit correspondre à une évolution cohérente :
-- Livrable terminé ou amélioré
-- Mise à jour documentaire significative
-- Correction
-- Mise à jour du planning ou des risques
-- Évolution de configuration
+Objectif : démontrer mesure réelle, transmission, visualisation et alerte.
+
+Hors périmètre :
+- Installation dans un vrai réfrigérateur
+- Contrôle du compresseur ou du circuit frigorifique
+- Secteur 230 V
+- Validation de la conservation ou de l'innocuité alimentaire
+- Industrialisation
+
+HTTP ou MQTT reste à arbitrer.
+Les données simulées doivent toujours être identifiées comme telles.
+
+## 8. Git et double push
+
+La branche principale est `main`.
+Faire des commits atomiques, explicites et cohérents.
 
 Avant chaque commit :
-1. Examiner git status.
+1. Examiner `git status`.
 2. Examiner le diff.
-3. Vérifier qu'aucun secret ou fichier temporaire n'est ajouté.
+3. Vérifier les fichiers ajoutés et les secrets.
 4. Exécuter les contrôles pertinents.
-5. Vérifier que les notes de pôle sont cohérentes.
-6. Utiliser un message de commit explicite.
+5. Vérifier la cohérence documentaire.
 
-Après ces contrôles, Codex Agent crée automatiquement un commit local pour chaque unité de travail cohérente, sans demander une confirmation supplémentaire pour le commit local. Dans ce dépôt Smart Fridge, le hook versionné `.githooks/post-commit` pousse automatiquement la branche courante vers les deux remotes autorisés : `origin` (`jpperrin25/smart-fridge`, privé) puis `school` (`EpitechMscProPromo2029/T-CEN-500-REN-5-1-smartFridgef-2`). Cette double synchronisation est explicitement autorisée par l'utilisateur le 2026-11-09. Le hook vérifie les URL exactes, n'utilise jamais `--force` et ne pousse ni tags ni autres dépôts. Si un remote refuse le push, le commit reste local et l'échec doit être signalé ; ne jamais contourner le refus par un force push.
+Le hook versionné `.githooks/post-commit` pousse automatiquement la
+branche courante vers :
+- `origin` : `git@github.com:jpperrin25/smart-fridge.git`
+- `school` : `git@github.com:EpitechMscProPromo2029/T-CEN-500-REN-5-1-smartFridgef-2.git`
 
-Cette autorisation ne couvre pas la fusion de pull requests, le changement des protections de branche, ni la publication vers un troisième dépôt. Ne jamais fusionner dans `main` sans validation humaine. Ne jamais inclure des modifications sans rapport dans un commit.
+Le hook vérifie les URL exactes et n'utilise jamais `--force`.
+Si un push échoue, le commit reste local : signaler l'erreur et résoudre
+la divergence sans force push.
 
-Conventions de messages :
-- docs: mise à jour documentaire
-- feat: ajout d'un livrable ou contenu
-- fix: correction
-- chore: maintenance du dépôt
-- plan: mise à jour du planning ou du pilotage
+L'autorisation de double push ne couvre pas la fusion de pull requests,
+la modification des protections de branche ou un troisième dépôt.
+Ne jamais fusionner une PR dans `main` sans validation humaine.
 
-## 6. GitHub Actions
+## 9. Qualité documentaire
 
-Les automatisations peuvent contrôler :
-- La présence des livrables attendus
-- La cohérence de l'arborescence
-- La qualité des fichiers Markdown
-- Les liens internes
-- Les conventions documentaires
-- Les tests et contrôles disponibles
-
-Les automatisations ne doivent jamais contourner
-les protections de branches ou les validations humaines.
-
-## 7. Règles de collaboration
-
-Toujours distinguer :
-- Faits confirmés
-- Hypothèses
-- Propositions
-- Décisions validées
-- Questions ouvertes
-
-Ne pas inventer de contenu, de données, de prix,
-de résultats de recherche ou de validation.
-
-Préserver les documents existants.
+Préserver les documents existants et leur historique.
 Éviter les doublons.
-Privilégier les modifications minimales et traçables.
+Ne pas présenter une recherche planifiée comme déjà réalisée.
+Ne pas transformer une estimation en mesure réelle.
+Signaler les contradictions entre les livrables.
 
-Signaler les incohérences entre les livrables
-et proposer les corrections nécessaires.
+## 10. Fin de travail
 
-## 8. Fin de session ou de travail significatif
+À la fin d'une unité cohérente :
+- Résumer les changements.
+- Mettre à jour les notes concernées.
+- Vérifier les livrables.
+- Examiner le diff et les statuts Git.
+- Créer un commit local si les contrôles sont satisfaisants.
+- Vérifier les deux pushes et leurs références.
 
-À la fin d'une étape :
-1. Résumer les changements réalisés.
-2. Mettre à jour les notes du pôle concerné.
-3. Identifier les tâches Linear à créer ou actualiser.
-4. Vérifier les livrables concernés.
-5. Contrôler git status et le diff.
-6. Créer automatiquement un commit local si les contrôles sont satisfaisants
-   et si les changements forment une unité cohérente ; sinon, expliquer le blocage.
-7. Laisser le hook pousser la branche courante vers les deux remotes autorisés ;
-   signaler tout refus sans force push.
-8. Présenter les éventuelles validations humaines requises.
-
-Ne jamais déclarer une opération réussie sans l'avoir vérifiée.
+Ne jamais déclarer une opération réussie sans preuve.
