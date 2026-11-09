@@ -117,10 +117,9 @@ Avant chaque commit :
 5. Vérifier que les notes de pôle sont cohérentes.
 6. Utiliser un message de commit explicite.
 
-Après ces contrôles, Codex Agent crée automatiquement un commit local pour chaque unité de travail cohérente, sans demander une confirmation supplémentaire pour le commit local. Cette autorisation ne couvre aucun push, merge, publication ou déploiement. Ne jamais inclure des modifications sans rapport dans un commit.
+Après ces contrôles, Codex Agent crée automatiquement un commit local pour chaque unité de travail cohérente, sans demander une confirmation supplémentaire pour le commit local. Dans ce dépôt Smart Fridge, le hook versionné `.githooks/post-commit` pousse automatiquement la branche courante vers les deux remotes autorisés : `origin` (`jpperrin25/smart-fridge`, privé) puis `school` (`EpitechMscProPromo2029/T-CEN-500-REN-5-1-smartFridgef-2`). Cette double synchronisation est explicitement autorisée par l'utilisateur le 2026-11-09. Le hook vérifie les URL exactes, n'utilise jamais `--force` et ne pousse ni tags ni autres dépôts. Si un remote refuse le push, le commit reste local et l'échec doit être signalé ; ne jamais contourner le refus par un force push.
 
-Ne jamais effectuer de push sans validation humaine explicite.
-Ne jamais fusionner dans main sans validation humaine.
+Cette autorisation ne couvre pas la fusion de pull requests, le changement des protections de branche, ni la publication vers un troisième dépôt. Ne jamais fusionner dans `main` sans validation humaine. Ne jamais inclure des modifications sans rapport dans un commit.
 
 Conventions de messages :
 - docs: mise à jour documentaire
@@ -171,6 +170,8 @@ et proposer les corrections nécessaires.
 5. Contrôler git status et le diff.
 6. Créer automatiquement un commit local si les contrôles sont satisfaisants
    et si les changements forment une unité cohérente ; sinon, expliquer le blocage.
-7. Présenter les éventuelles validations humaines requises.
+7. Laisser le hook pousser la branche courante vers les deux remotes autorisés ;
+   signaler tout refus sans force push.
+8. Présenter les éventuelles validations humaines requises.
 
 Ne jamais déclarer une opération réussie sans l'avoir vérifiée.

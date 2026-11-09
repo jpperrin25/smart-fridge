@@ -1,0 +1,29 @@
+#!/bin/sh
+set -u
+
+branch=$(git symbolic-ref --quiet --short HEAD) || {
+  printf '%s\n' 'Dual push skipped: HEAD is detached.' >&2
+  exit 0
+}
+
+failure=0
+for remote in origin school; do
+  case "$remote" in
+    origin) expected='git@github.com:jpperrin25/smart-fridge.git' ;;
+    school) expected='git@github.com:EpitechMscProPromo2029/T-CEN-500-REN-5-1-smartFridgef-2.git' ;;
+  esac
+
+  actual=$(git remote get-url "$remote" 2>/dev/null) || actual=''
+  if [ "$actual" != "$expected" ]; then
+    printf 'Dual push stopped: remote %s has unexpected URL (%s).\n' "$remote" "${actual:-missing}" >&2
+    failure=1
+    continue
+  fi
+
+  printf 'Pushing %s to %s...\n' "$branch" "$remote"
+  if ! git push "$remote" "HEAD:refs/heads/$branch"; then
+    printf 'Push to %s failed; the commit remains local. Fix access or divergence and retry without force.\n' "$remote" >&2
+    failure=1
+  fi
+done
+exit "$failure"
