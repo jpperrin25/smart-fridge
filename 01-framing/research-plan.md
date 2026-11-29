@@ -1,4 +1,4 @@
-# Plan de recherche — Smart Fridge
+# Plan de recherche - Smart Fridge
 
 | Version | Date       | Objet            |
 |---------|------------|------------------|
@@ -31,10 +31,10 @@ Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont t
 
 ### Méthodes
 
-| Méthode                         | Description                                                                 |
+| Méthode                         | Description                                                                 |                                
 |---------------------------------|-----------------------------------------------------------------------------|
-| Recherche documentaire          | Rapports sectoriels, études d'instituts, données publiques sur l'électroménager et la maison connectée |
-| Estimation TAM / SAM / SOM      | Marché total, marché adressable, part de marché atteignable                 |
+| Recherche documentaire          | Rapports sectoriels, études d'instituts, données publiques sur l'électroménager et la maison connectée |          | 
+| Estimation TAM / SAM / SOM      | Marché total, marché adressable, part de marché atteignable                 
 | Analyse PESTEL                  | Facteurs politiques, économiques, sociaux, technologiques, environnementaux et légaux |
 | Segmentation                    | Découpage du marché par profil de foyer, niveau d'équipement et pouvoir d'achat |
 | Étude de sensibilité au prix    | Méthode Van Westendorp sur un échantillon de clients potentiels             |

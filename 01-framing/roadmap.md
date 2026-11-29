@@ -1,4 +1,4 @@
-# Feuille de route — Idéation et conception — Smart Fridge
+# Feuille de route - Idéation et conception - Smart Fridge
 
 | Version | Date       | Objet            |
 |---------|------------|------------------|
@@ -12,9 +12,9 @@ Ce document décrit les étapes clés de la phase d'idéation et de conception, 
 
 Les incertitudes sont levées dans l'ordre suivant :
 
-1. **Désirabilité** — existe-t-il un besoin réel ?
-2. **Viabilité** — le projet est-il rentable ?
-3. **Faisabilité** — l'entreprise peut-elle le réaliser ?
+1. **Désirabilité** - existe-t-il un besoin réel ?
+2. **Viabilité** - le projet est-il rentable ?
+3. **Faisabilité** - l'entreprise peut-elle le réaliser ?
 
 La désirabilité est validée en premier, parce que c'est la vérification la moins coûteuse et celle qui conditionne toutes les autres. Sans besoin avéré, un modèle économique ou une étude technique n'a pas d'objet.
 
@@ -28,17 +28,17 @@ Chaque niveau se termine par un **point de décision**. L'étape suivante ne dé
 
 ## 2. Étapes
 
-### Étape 1 — Lancement et alignement des parties prenantes
+### Étape 1 - Lancement et alignement des parties prenantes
 
 | Élément    | Contenu |
 |------------|---------|
 | Pourquoi   | Partager une compréhension commune du problème, des objectifs et des rôles avant d'engager des ressources |
 | Objectif   | Valider le document de cadrage et l'organisation du projet |
-| Outils et méthodes | Réunion de lancement, charte projet, cartographie des parties prenantes, matrice RACI |
+| Outils et méthodes | Réunion de lancement, charte projet, cartographie des parties prenantes |
 | Sorties    | [Document de cadrage](project-framing.md) validé, rôles attribués |
 | Dépend de  | — |
 
-### Étape 2 — Étude de marché et analyse concurrentielle
+### Étape 2 - Étude de marché et analyse concurrentielle
 
 | Élément    | Contenu |
 |------------|---------|
@@ -50,7 +50,7 @@ Chaque niveau se termine par un **point de décision**. L'étape suivante ne dé
 
 Les deux analyses se déroulent **en parallèle**.
 
-### Étape 3 — Recherche utilisateur
+### Étape 3 - Recherche utilisateur
 
 | Élément    | Contenu |
 |------------|---------|
@@ -60,7 +60,7 @@ Les deux analyses se déroulent **en parallèle**.
 | Sorties    | Personas, carte d'expérience, besoins validés ou invalidés |
 | Dépend de  | Étape 2 (segments prioritaires) |
 
-### Étape 4 — Synthèse et définition du problème utilisateur
+### Étape 4 - Synthèse et définition du problème utilisateur
 
 | Élément    | Contenu |
 |------------|---------|
@@ -73,7 +73,7 @@ Les deux analyses se déroulent **en parallèle**.
 > **Point de décision D1 — Désirabilité.** Le besoin est-il confirmé sur au moins un segment rentable ?
 > Si oui, le projet passe à l'idéation. Sinon, il revient à l'étape 2 avec d'autres segments, ou il est arrêté.
 
-### Étape 5 — Idéation
+### Étape 5 - Idéation
 
 | Élément    | Contenu |
 |------------|---------|
@@ -83,7 +83,7 @@ Les deux analyses se déroulent **en parallèle**.
 | Sorties    | Deux ou trois concepts décrits et comparés |
 | Dépend de  | D1 |
 
-### Étape 6 — Proposition de valeur et modèle économique
+### Étape 6 - Proposition de valeur et modèle économique
 
 | Élément    | Contenu |
 |------------|---------|
@@ -96,7 +96,7 @@ Les deux analyses se déroulent **en parallèle**.
 > **Point de décision D2 — Viabilité.** Au moins un concept est-il économiquement viable ?
 > Si oui, le projet passe à l'étude de faisabilité. Sinon, il revient à l'étape 5 ou il est arrêté.
 
-### Étape 7 — Étude de faisabilité technique et opérationnelle
+### Étape 7 - Étude de faisabilité technique et opérationnelle
 
 | Élément    | Contenu |
 |------------|---------|
@@ -109,7 +109,7 @@ Les deux analyses se déroulent **en parallèle**.
 > **Point de décision D3 — Faisabilité.** Le concept est-il réalisable dans des délais et des coûts acceptables ?
 > Si oui, le projet passe à la définition du concept. Sinon, il revient à l'étape 5 ou il est arrêté.
 
-### Étape 8 — Définition du concept produit
+### Étape 8 - Définition du concept produit
 
 | Élément    | Contenu |
 |------------|---------|
@@ -119,7 +119,7 @@ Les deux analyses se déroulent **en parallèle**.
 | Sorties    | Cahier des charges fonctionnel, périmètre du MVP |
 | Dépend de  | D3 |
 
-### Étape 9 — Dossier de décision go / no-go
+### Étape 9 - Dossier de décision go / no-go
 
 | Élément    | Contenu |
 |------------|---------|
