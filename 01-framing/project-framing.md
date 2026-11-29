@@ -1,8 +1,9 @@
-# Document de cadrage — Smart Fridge
+# Document de cadrage - Smart Fridge
 
 | Version | Date       | Objet              |
 |---------|------------|--------------------|
-| 1.0     | 2026-11-26 | Version initiale   |
+| 1.0     | 26-11-2026 | Version initiale   |
+| 1.1     | 29-11-2026 | Définition des éléments hors périmètres  |
 
 Ce document sert de référence commune à toutes les parties prenantes. Il synthétise l'espace du problème, les hypothèses initiales, le périmètre du projet et ce qui en est explicitement exclu. Il décrit une démarche, pas des résultats : aucune hypothèse n'y est considérée comme validée.
 
@@ -99,12 +100,14 @@ Le projet couvre :
 ---
 
 ## 5. Hors périmètre
-
-Ne font pas partie du projet à ce stade :
-
-- la conception ou la validation du produit lui-même (fonctionnalités définitives, design, architecture technique) ;
-- la réalisation effective des études de marché, de la recherche utilisateur et de l'analyse concurrentielle ;
-- le développement matériel, logiciel ou applicatif ;
-- le prototypage, les tests et l'industrialisation ;
-- la production, la commercialisation et la distribution du produit ;
-- la prise de décision go / no-go, qui relève du conseil d'administration.
+ 
+Les éléments suivants sont explicitement exclus du projet. Toute demande qui s'y rapporte passe par une demande de changement soumise au sponsor.
+ 
+| Élément exclu | Justification |
+|---------------|---------------|
+| Conception d'un nouveau réfrigérateur (groupe froid, cuve, isolation) | Le produit s'appuie sur une plateforme frigorifique existante de l'entreprise. Seuls les modules connectés sont conçus. |
+| Autres appareils connectés de la gamme (four, lave-linge, etc.) | Le projet vise un seul produit, pour valider le potentiel du connecté avant d'élargir la gamme. |
+| Mise à niveau des réfrigérateurs déjà vendus | L'ajout de modules connectés sur des appareils existants pose des contraintes techniques et de garantie trop éloignées du projet. |
+| Développement d'un écosystème domotique propre à l'entreprise | Le produit s'intègre aux écosystèmes existants du marché au lieu d'en créer un nouveau. |
+| Revente des données utilisateurs à des tiers | Cette pratique est contraire à la confiance attendue par les utilisateurs et expose l'entreprise à un risque réglementaire. |
+| Prise de la décision go / no-go | Le projet prépare la décision ; elle relève du conseil d'administration. |
