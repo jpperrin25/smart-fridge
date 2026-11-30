@@ -100,9 +100,7 @@ Le projet couvre :
 ---
 
 ## 5. Hors périmètre
-
-Les éléments suivants sont explicitement exclus du projet. Toute demande qui s'y rapporte passe par une demande de changement soumise au sponsor.
-
+  
 | Élément exclu | Justification |
 |---------------|---------------|
 | Conception d'un nouveau réfrigérateur (groupe froid, cuve, isolation) | Le produit s'appuie sur une plateforme frigorifique existante de l'entreprise. Seuls les modules connectés sont conçus. |
