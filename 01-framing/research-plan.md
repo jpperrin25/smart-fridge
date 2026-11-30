@@ -1,8 +1,9 @@
 # Plan de recherche - Smart Fridge
 
-| Version | Date       | Objet            |
-|---------|------------|------------------|
-| 1.0     | 2026-11-26 | Version initiale |
+| Version | Date       | Objet                              |
+|---------|------------|------------------------------------|
+| 1.0     | 26-11-2026 | Version initiale                   |
+| 1.1     | 30-11-2026 | Réduction du nombre de méthodes    |
 
 Ce document décrit les analyses à mener pour confirmer ou invalider les hypothèses du [document de cadrage](project-framing.md). Pour chaque analyse, il précise l'objectif, les méthodes et les livrables attendus. Les analyses ne sont pas réalisées à ce stade.
 
@@ -26,27 +27,25 @@ Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont t
 
 - Estimer la taille et la croissance du marché du réfrigérateur connecté.
 - Identifier les segments de clientèle les plus porteurs.
-- Évaluer les niveaux de prix acceptables et le potentiel de revenus récurrents.
+- Évaluer les niveaux de prix pratiqués et le potentiel de revenus récurrents.
 - Repérer les contraintes réglementaires et normatives applicables au produit.
 
 ### Méthodes
 
 | Méthode                         | Description                                                                 |
+| Méthode                         | Description                                                                 |
 |---------------------------------|-----------------------------------------------------------------------------|
-| Recherche documentaire          | Rapports sectoriels, études d'instituts, données publiques sur l'électroménager et la maison connectée |          |
-| Estimation TAM / SAM / SOM      | Marché total, marché adressable, part de marché atteignable
-| Analyse PESTEL                  | Facteurs politiques, économiques, sociaux, technologiques, environnementaux et légaux |
+| Recherche documentaire          | Rapports sectoriels, études d'instituts, données publiques sur l'électroménager et la maison connectée |
+| Estimation TAM / SAM / SOM      | Marché total, marché adressable, part de marché atteignable                 |
 | Segmentation                    | Découpage du marché par profil de foyer, niveau d'équipement et pouvoir d'achat |
-| Étude de sensibilité au prix    | Méthode Van Westendorp sur un échantillon de clients potentiels             |
-| Entretiens avec les distributeurs | Retours terrain sur les ventes et les attentes des clients en magasin      |
+| Analyse PESTEL                  | Facteurs politiques, économiques, sociaux, technologiques, environnementaux et légaux |
 
 ### Livrables attendus
 
 - Une estimation chiffrée TAM / SAM / SOM, avec ses sources et ses hypothèses de calcul.
-- Une analyse PESTEL.
 - Une segmentation qui désigne un ou deux segments prioritaires.
-- Une fourchette de prix de vente acceptable.
-- Une synthèse des contraintes réglementaires : protection des données, sécurité des objets connectés, normes électriques et radio.
+- Une fourchette de prix de vente indicative, établie à partir des prix observés sur le marché.
+- Une analyse PESTEL, incluant une synthèse des contraintes réglementaires : protection des données, sécurité des objets connectés, normes électriques et radio.
 
 ---
 
@@ -64,19 +63,15 @@ Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont t
 | Méthode                     | Description                                                                 |
 |-----------------------------|-----------------------------------------------------------------------------|
 | Entretiens semi-directifs   | 15 à 20 entretiens individuels avec des profils de foyers variés            |
-| Observation à domicile      | Observation des habitudes de courses, de rangement et de consommation       |
 | Questionnaire en ligne      | Validation quantitative des tendances issues des entretiens (plusieurs centaines de répondants) |
 | Personas                    | Formalisation des profils d'utilisateurs types                              |
-| Carte d'expérience          | Parcours de l'utilisateur, des courses à la consommation                    |
-| Jobs To Be Done             | Identification des tâches que l'utilisateur cherche à accomplir             |
-| Priorisation MoSCoW / Kano  | Classement des fonctionnalités selon leur valeur perçue                     |
+| Priorisation MoSCoW         | Classement des fonctionnalités selon leur valeur perçue                     |
 
 ### Livrables attendus
 
-- Une synthèse des entretiens et des observations.
+- Une synthèse des entretiens.
 - Les résultats du questionnaire, analysés statistiquement.
 - Trois à cinq personas utilisateurs.
-- Une carte d'expérience de l'usage actuel.
 - Une liste de fonctionnalités priorisées.
 - Un avis argumenté sur la validité des hypothèses H-U1 à H-U3.
 
@@ -93,22 +88,19 @@ Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont t
 
 ### Méthodes
 
-| Méthode                       | Description                                                               |
-|-------------------------------|---------------------------------------------------------------------------|
-| Benchmark fonctionnel         | Grille comparative des fonctionnalités, prix et compatibilités            |
-| Analyse des avis clients      | Étude des avis publiés sur les produits concurrents                        |
+| Méthode                        | Description                                                               |
+|--------------------------------|---------------------------------------------------------------------------|
+| Benchmark fonctionnel          | Grille comparative des fonctionnalités, prix et compatibilités            |
+| Analyse des avis clients       | Étude des avis publiés sur les produits concurrents                       |
 | Cartographie de positionnement | Placement des offres sur deux axes, par exemple prix et niveau de connectivité |
-| Analyse SWOT                  | Forces, faiblesses, opportunités et menaces de l'entreprise face à la concurrence |
-| Cinq forces de Porter         | Intensité concurrentielle et pouvoir des acteurs du secteur               |
-| Veille brevets                | Identification des technologies protégées sur le segment                  |
+| Analyse SWOT                   | Forces, faiblesses, opportunités et menaces de l'entreprise face à la concurrence |
 
 ### Livrables attendus
 
 - Une grille de benchmark des principales offres du marché.
 - Une synthèse des points forts et des irritants relevés dans les avis clients.
 - Une carte de positionnement qui fait ressortir les espaces libres.
-- Une analyse SWOT et une analyse des cinq forces de Porter.
-- Une note sur les contraintes de propriété intellectuelle.
+- Une analyse SWOT.
 
 ---
 
