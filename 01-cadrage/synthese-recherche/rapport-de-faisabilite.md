@@ -4,7 +4,7 @@
 |---------|------------|-------|
 | 1.0     | 15-12-2026 | Version initiale : architecture de principe, protocole et critères des quatre volets de faisabilité, contraintes réglementaires et critères de la décision D3 |
 
-Ce document correspond à la tâche 4.5 du [Gantt](../02-pmp/gantt-V2.xlsx), rédigée par l'architecte IoT. Il consolide les quatre volets de l'étude de faisabilité, menés en parallèle (hypothèse HP-06) :
+Ce document correspond à la tâche 4.5 du [Gantt](../../02-plan-de-management/gantt.xlsx), rédigée par l'architecte IoT. Il consolide les quatre volets de l'étude de faisabilité, menés en parallèle (hypothèse HP-06) :
 
 | Volet | Tâche | Responsable |
 |---|---|---|
@@ -13,7 +13,7 @@ Ce document correspond à la tâche 4.5 du [Gantt](../02-pmp/gantt-V2.xlsx), ré
 | Capacité industrielle et support après-vente | 4.3 | Ingénieur industrialisation |
 | Sécurité et conformité RGPD | 4.4 | Expert cybersécurité |
 
-Il prépare le point de décision **D3 — Faisabilité** de la [feuille de route](roadmap.md) et traite les hypothèses H-T1, H-T3 et H-O1 à H-O3 du [document de cadrage](project-framing.md).
+Il prépare le point de décision **D3 — Faisabilité** de la [feuille de route](../feuille-de-route.md) et traite les hypothèses H-T1, H-T3 et H-O1 à H-O3 du [document de cadrage](../document-de-cadrage.md).
 
 Le document fixe, pour chaque volet, ce qui est vérifié, comment, et le seuil à atteindre. Les colonnes « Résultat » sont complétées à l'issue des tâches 4.1 à 4.4.
 
@@ -21,7 +21,7 @@ Le document fixe, pour chaque volet, ce qui est vérifié, comment, et le seuil 
 
 ## 1. Concept évalué et architecture de principe
 
-L'étude porte sur le concept retenu en D2 (voir la [proposition de valeur](value-proposition.md), section 3). L'architecture de principe comporte six couches :
+L'étude porte sur le concept retenu en D2 (voir la [proposition de valeur](proposition-de-valeur.md), section 3). L'architecture de principe comporte six couches :
 
 | Couche | Rôle | Points à vérifier |
 |---|---|---|
@@ -43,7 +43,7 @@ Deux règles d'architecture s'appliquent dès la conception :
 
 ### 2.1 Preuve de concept sur le banc d'essai
 
-Le banc d'essai reproduit la chaîne **capteur → ESP32 → Wi-Fi → serveur → application → alerte**, sans raccordement au secteur 230 V ni à un réfrigérateur réel. Son matériel est détaillé dans la [liste des ressources](../02-pmp/resource-list.md), section 3.
+Le banc d'essai reproduit la chaîne **capteur → ESP32 → Wi-Fi → serveur → application → alerte**, sans raccordement au secteur 230 V ni à un réfrigérateur réel. Son matériel est détaillé dans la [liste des ressources](../../02-plan-de-management/liste-des-ressources.md), section 3.
 
 | Critère | Méthode | Seuil | Résultat |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Le banc d'essai reproduit la chaîne **capteur → ESP32 → Wi-Fi → serveur �
 
 ### 2.2 Données produit et dates
 
-Ces essais vérifient la faisabilité de la saisie simplifiée (opportunités O1 et O2 de la [synthèse de recherche](research-synthesis.md)).
+Ces essais vérifient la faisabilité de la saisie simplifiée (opportunités O1 et O2 de la [synthèse de recherche](synthese-de-recherche.md)).
 
 | Critère | Méthode | Seuil | Résultat |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Ces essais vérifient la faisabilité de la saisie simplifiée (opportunités O1
 | Quantités partielles | Scénario : ajout de 400 g, sortie confirmée de 200 g, correction à 300 g, sortie du reste | Stock final exact, historique complet, aucune modification avant confirmation | — |
 | Conversion d'unités | Essais g / kg, ml / L, unités, et cas non convertibles | Conversions exactes ; conversion masse ↔ volume refusée sans règle connue | — |
 
-Éléments déjà connus par la recherche documentaire (voir la [synthèse de recherche](research-synthesis.md), section 6) :
+Éléments déjà connus par la recherche documentaire (voir la [synthèse de recherche](synthese-de-recherche.md), section 6) :
 
 - le catalogue Open Food Facts compte près d'un million de produits vendus en France, sous licence ODbL (usage commercial autorisé, avec citation de la source et partage des améliorations de la base) ;
 - seul un tiers environ des produits du catalogue a un Nutri-Score, ce qui confirme le report de la fonction nutrition ;
@@ -137,7 +137,7 @@ Une analyse d'impact relative à la protection des données (AIPD) est réalisé
 
 ## 6. Viabilité avec les coûts confirmés
 
-La décision D2 repose sur une première estimation des coûts. Les volets fournisseurs et industriel les confirment. Le calcul de la [proposition de valeur](value-proposition.md), section 6, est refait avec :
+La décision D2 repose sur une première estimation des coûts. Les volets fournisseurs et industriel les confirment. Le calcul de la [proposition de valeur](proposition-de-valeur.md), section 6, est refait avec :
 
 - le coût de la nomenclature issu de la consultation des fournisseurs (4.2) ;
 - l'investissement d'outillage issu de l'audit industriel (4.3) ;
@@ -171,7 +171,7 @@ La feuille de route pose la question : le concept est-il réalisable dans des d�
 
 ## 8. Risques transmis au registre
 
-Les risques suivants sont issus de l'étude de faisabilité et sont repris dans le [registre des risques](../02-pmp/risk-register.md) (tâche 5.5) :
+Les risques suivants sont issus de l'étude de faisabilité et sont repris dans le [registre des risques](../../02-plan-de-management/registre-des-risques.md) (tâche 5.5) :
 
 - données produit incomplètes dans les catalogues ouverts ;
 - date limite non lisible automatiquement ;

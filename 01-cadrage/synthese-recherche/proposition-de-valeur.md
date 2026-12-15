@@ -5,9 +5,9 @@
 | 1.0     | 15-12-2026 | Version initiale : proposition de valeur, concepts comparés, modèle de revenus, méthode de calcul de rentabilité et critères de la décision D2 |
 | 1.1     | 15-12-2026 | Prise en compte des résultats de la recherche documentaire (prix concurrents, applications gratuites) |
 
-Ce document correspond à la tâche 3.2 du [Gantt](../02-pmp/gantt-V2.xlsx), menée par le product manager et l'analyste marché. Il s'appuie sur la [synthèse de recherche](research-synthesis.md) (2.4) et sur les concepts issus des ateliers d'idéation (3.1). Il prépare le point de décision **D2 — Viabilité** de la [feuille de route](roadmap.md).
+Ce document correspond à la tâche 3.2 du [Gantt](../../02-plan-de-management/gantt.xlsx), menée par le product manager et l'analyste marché. Il s'appuie sur la [synthèse de recherche](synthese-de-recherche.md) (2.4) et sur les concepts issus des ateliers d'idéation (3.1). Il prépare le point de décision **D2 — Viabilité** de la [feuille de route](../feuille-de-route.md).
 
-La proposition de valeur est formulée à partir des hypothèses du [document de cadrage](project-framing.md). Les données chiffrées (prix, volumes, coûts) proviennent des tâches 2.1, 2.3 et 4.2 et sont reportées dans la section 6 lorsqu'elles sont disponibles. Conformément à l'hypothèse HP-14 du Gantt, le modèle économique repose sur une première estimation, affinée après la décision go / no-go.
+La proposition de valeur est formulée à partir des hypothèses du [document de cadrage](../document-de-cadrage.md). Les données chiffrées (prix, volumes, coûts) proviennent des tâches 2.1, 2.3 et 4.2 et sont reportées dans la section 6 lorsqu'elles sont disponibles. Conformément à l'hypothèse HP-14 du Gantt, le modèle économique repose sur une première estimation, affinée après la décision go / no-go.
 
 ---
 
@@ -72,7 +72,7 @@ Le concept retenu en D2 est celui qui satisfait les critères de la section 7. S
 
 La revente des données des utilisateurs à des tiers est exclue, conformément au hors-périmètre du document de cadrage.
 
-La recherche documentaire fragilise la source R2 : les applications anti-gaspillage concurrentes sont gratuites, avec achats intégrés (voir la [synthèse de recherche](research-synthesis.md), section 3). Le modèle de référence repose donc sur R1 seule ; R2 n'est ajoutée qu'en scénario complémentaire, si le questionnaire atteint le seuil de 25 %.
+La recherche documentaire fragilise la source R2 : les applications anti-gaspillage concurrentes sont gratuites, avec achats intégrés (voir la [synthèse de recherche](synthese-de-recherche.md), section 3). Le modèle de référence repose donc sur R1 seule ; R2 n'est ajoutée qu'en scénario complémentaire, si le questionnaire atteint le seuil de 25 %.
 
 ---
 
@@ -80,12 +80,12 @@ La recherche documentaire fragilise la source R2 : les applications anti-gaspill
 
 | Catégorie | Postes | Type | Source de l'estimation |
 |---|---|---|---|
-| **Coûts fixes de développement** | Conception détaillée, développement, prototypes (phases 6 et 7) | Ponctuel | Charge du Gantt × coût journalier ([budget](../02-pmp/budget.md)) |
+| **Coûts fixes de développement** | Conception détaillée, développement, prototypes (phases 6 et 7) | Ponctuel | Charge du Gantt × coût journalier ([budget](../../02-plan-de-management/budget.md)) |
 | **Coûts fixes de mise sur le marché** | Certifications, outillage de la ligne, présérie, stratégie de lancement (phases 8 et 9) | Ponctuel | Devis laboratoire, audit industriel (4.3), budget |
 | **Coûts variables par appareil** | Composants des modules connectés, assemblage, emballage | Par unité | Prix catalogue des composants, puis consultation des fournisseurs (4.2) |
 | **Coûts récurrents par appareil** | Hébergement cloud, mises à jour de sécurité, support | Par unité et par an | Tarifs publics d'hébergement, puis étude technique (4.1) et audit du support (4.3) |
 
-Les coûts récurrents par appareil doivent être couverts sur toute la durée de support du produit. Les mises à jour de sécurité sont une obligation réglementaire (voir le [rapport de faisabilité](feasibility-report.md), section 5).
+Les coûts récurrents par appareil doivent être couverts sur toute la durée de support du produit. Les mises à jour de sécurité sont une obligation réglementaire (voir le [rapport de faisabilité](rapport-de-faisabilite.md), section 5).
 
 ---
 
@@ -146,4 +146,4 @@ Les seuils sont proposés par l'équipe projet et validés par le sponsor avant 
 
 - La décision D2 a lieu avant l'étude de faisabilité. Les coûts utilisés sont donc une première estimation. Ils sont confirmés en phase 4, et le rapport de faisabilité vérifie que la viabilité tient avec les coûts confirmés. Le budget détaillé (5.6) les remplace avant la décision go / no-go.
 - Les prévisions de ventes reposent sur le SOM et sur des taux de conquête supposés. Une analyse de sensibilité accompagne le scénario central.
-- Le coût des composants peut évoluer entre la consultation des fournisseurs (4.2) et la commande de série (8.3). Ce risque est suivi dans le [registre des risques](../02-pmp/risk-register.md).
+- Le coût des composants peut évoluer entre la consultation des fournisseurs (4.2) et la commande de série (8.3). Ce risque est suivi dans le [registre des risques](../../02-plan-de-management/registre-des-risques.md).

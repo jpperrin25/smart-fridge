@@ -5,7 +5,7 @@
 | 1.0     | 15-12-2026 | Version initiale : grille de validation des hypothèses, opportunités envisagées, priorisation initiale et critères de la décision D1 |
 | 1.1     | 15-12-2026 | Ajout des résultats de la recherche documentaire (sources secondaires), avec tableaux et graphiques ; grille de validation complétée en conséquence |
 
-Ce document correspond à la tâche 2.4 du [Gantt](../02-pmp/gantt-V2.xlsx), menée par l'UX researcher et l'analyste marché. Il croise les résultats des trois analyses du [plan de recherche](research-plan.md) et prépare le point de décision **D1 — Désirabilité** de la [feuille de route](roadmap.md).
+Ce document correspond à la tâche 2.4 du [Gantt](../../02-plan-de-management/gantt.xlsx), menée par l'UX researcher et l'analyste marché. Il croise les résultats des trois analyses du [plan de recherche](../plan-de-recherche.md) et prépare le point de décision **D1 — Désirabilité** de la [feuille de route](../feuille-de-route.md).
 
 La version 1.1 intègre les résultats de la **recherche documentaire** : études publiques, statistiques officielles, rapports de marché et relevés de prix. Ces sources secondaires étayent ou fragilisent les hypothèses, mais ne remplacent pas la recherche primaire (entretiens et questionnaire auprès des foyers), qui reste à mener. Chaque résultat indique sa source et son année.
 
@@ -151,7 +151,7 @@ Chaque fabricant utilise sa propre plateforme : Home Connect (Bosch, Siemens, Ga
 
 ## 6. Enseignements pour la faisabilité
 
-Ces éléments sont transmis au [rapport de faisabilité](feasibility-report.md).
+Ces éléments sont transmis au [rapport de faisabilité](rapport-de-faisabilite.md).
 
 ![Couverture des données dans Open Food Facts](img/open-food-facts.png)
 
