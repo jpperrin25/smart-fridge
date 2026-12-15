@@ -1,0 +1,11 @@
+Fournisseur fictif;Composant;Fourchette EUR;Quantité indicative;Note
+"NordCap IoT";"ESP32-S3 Wi-Fi/BLE dev board";"2 × 14–22 €";"prototype";"Fiction; inspiration technique ESP32. Prix indicatif hors port."
+"ThermoTrace";"Sonde numérique DS18B20 inox étanche";"2 × 5–9 €";"prototype";"Fiction; fourchette de travail, non devis."
+"CircuLab Ouest";"PCB prototype + passifs + connecteurs";"10–35 € lot proto";"prototype";"Fiction; coût dépend du PCB et de l’assemblage."
+"VisionFroid";"Module caméra grand-angle basse lumière";"18–45 €";"prototype";"Fiction; caméra illustrative, pas sélection produit."
+"CodeBarre Armor";"Lecteur code-barres 2D compact";"15–40 €";"prototype";"Fiction; interface USB/UART à confirmer."
+"PèseBocal";"Cellule de charge + HX711 (4 zones test)";"18–45 €";"prototype";"Fiction; validation mécanique et dérive requises."
+"FreshSense";"Capteurs d’ouverture porte + humidité/température";"8–25 €";"prototype";"Fiction; ne remplace pas capteurs certifiés."
+"PixelCuisine";"Écran TFT/OLED + buzzer + LEDs";"8–25 €";"prototype";"Fiction; variantes d’écran à comparer."
+"PowerSafe Électronique";"Alimentation isolée basse tension / protections";"12–30 €";"prototype";"Fiction; spécifications/CE à vérifier."
+"FroidLogix Connect";"Passerelle Wi-Fi, boîtier et faisceau prototype";"25–70 €";"prototype";"Fiction; prix indicatif, hors conception industrielle."
