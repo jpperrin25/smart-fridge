@@ -2,7 +2,8 @@
 
 | Version | Date       | Objet |
 |---------|------------|-------|
-| 1.0     | 15-12-2026 | Version initiale, alignée sur le Gantt V2 (version 2.12) |
+| 2.0     | 30-11-2026 | Version initiale : ressources par phase et par tâche |
+| 2.1     | 15-12-2026 | Refonte alignée sur le Gantt V2 (version 2.12) : effectifs, quantités, matériel du banc d'essai, prestations externes et délais d'obtention rattachés à des tâches |
 
 Ce document recense les ressources humaines, matérielles, logicielles et les prestations externes nécessaires au projet. Pour chaque ressource, il indique la quantité, la tâche du [Gantt](gantt-V2.xlsx) qui l'utilise et la manière de l'obtenir. Les coûts associés sont chiffrés dans la [proposition de budget](budget.md).
 
@@ -47,8 +48,10 @@ Les profils sont décrits dans le document [profils et compétences](profiles-an
 | Outil de conception d'interface et de prototypage | 1 licence | UX/UI designer | 3.1, 6.3 | Licence existante |
 | Environnement de développement ESP32 | 3 postes | Architecte IoT, ingénieurs électroniques | 4.1 | Logiciel libre, installé sur les postes existants |
 | Logiciel de conception électronique (CAO) | 2 licences | Ingénieurs électroniques | 6.4 | Licences existantes du bureau d'études |
+| Logiciel de conception mécanique (CAO 3D) | 2 licences | Ingénieurs électroniques | 6.4 | Licences existantes du bureau d'études |
 | Dépôt de code hébergé avec intégration continue | 10 comptes | Architecte IoT, développeurs, ingénieurs QA | 6.6 → 7.5 | Mis en place en 6.6 |
 | Outil de test automatisé et de suivi des anomalies | 10 comptes | Développeurs, ingénieurs QA | 7.1 → 7.5 | Mis en place en 6.6 |
+| Outil de supervision et de journalisation du cloud | 1 | Architecte IoT, développeurs backend | 7.2 → 9.5 | Mis en place en 6.6 |
 | Outil de ticketing du support | 1 environnement de formation | Responsable support | 9.2 | Paramétré pendant 9.2 |
 
 ---
@@ -69,6 +72,7 @@ Le banc d'essai sert à la preuve de concept de la tâche 4.1. Il reproduit la c
 | Écran OLED 0,96 pouce (I2C) | 1 | Affichage local de la température |
 | Multimètre | 1 | Contrôle du câblage |
 | Serveur de test (HTTP ou broker MQTT) | 1 | Réception des données, installé sur un poste existant |
+| Documentation technique de la plateforme frigorifique existante | 1 | Contraintes d'intégration (place disponible, alimentation, températures) |
 
 **Obtention :** stock du bureau d'études, disponible dès le démarrage de la tâche 4.1.
 
@@ -79,6 +83,7 @@ Le banc d'essai sert à la preuve de concept de la tâche 4.1. Il reproduit la c
 | Ressource | Quantité | Tâches | Obtention |
 |---|---|---|---|
 | Réfrigérateurs de la plateforme existante | 20 | 7.4 → 8.1 | Prélevés sur la production de l'entreprise |
+| Pièces mécaniques d'intégration (supports, fixations, faisceaux) | 20 jeux | 7.4 | Commandées en 6.7 |
 | Kits de composants des modules connectés (microcontrôleur Wi-Fi, capteurs de température, capteur d'ouverture de porte, caméra intérieure, écran tactile, alimentation) | 20, plus 10 % de pièces de rechange | 7.4 | Commandés en 6.7 |
 | Cartes électroniques prototypes | 22 | 7.4 | Fabriquées par un sous-traitant, commandées en 6.7 |
 | Postes de laboratoire électronique (oscilloscope, alimentation de laboratoire, station de soudage) | 2 | 6.4, 7.4 | Existants au bureau d'études |
@@ -98,6 +103,8 @@ Les 20 prototypes sont répartis ainsi : 5 pour les tests système (7.5), 3 éch
 | Kits de composants de présérie | 100 | 8.4 | Commandés en 8.3 |
 | Kits de composants de série initiale | 1 000 | 9.3 | Commandés en 8.3 |
 | Stock initial de pièces détachées pour le service après-vente | 50 modules | 9.2 | Prélevés sur la commande de série initiale (8.3) |
+| Emballages de la série initiale | 1 000 | 9.3 | Emballages de la plateforme existante, adaptés en 8.2 |
+| Réfrigérateurs de démonstration pour la formation | 2 | 9.2 | Prélevés sur la présérie (8.4) |
 | Supports de formation du service après-vente | 1 jeu | 9.2 | Rédigés en 9.2 |
 
 ---
@@ -106,6 +113,7 @@ Les 20 prototypes sont répartis ainsi : 5 pour les tests système (7.5), 3 éch
 
 | Prestation | Volume | Tâches | Délai |
 |---|---|---|---|
+| Fournisseurs de composants déjà référencés | Offres, prix et délais | 4.2 | 5 jours (HP-14) |
 | Panel d'enquête : recrutement des participants aux entretiens et diffusion du questionnaire | 15 à 20 entretiens, 300 à 500 répondants | 2.3 | Quelques jours (HP-14) |
 | Études sectorielles payantes | 2 rapports | 2.1 | Achat immédiat |
 | Panel d'enquête : recrutement des foyers bêta-testeurs | 10 foyers | 7.6 | Recrutement lancé pendant 7.5 |
@@ -130,7 +138,21 @@ Chaque ressource dont l'obtention prend du temps dispose d'une tâche dédiée d
 
 ---
 
-## 8. Hypothèses
+## 8. Mise à jour de la liste
+
+Le chef de projet tient cette liste à jour dans le cadre de la tâche 10.1. Elle est révisée notamment :
+
+- après chaque point de décision (D1 à D4) qui modifie le périmètre ;
+- lorsqu'une personne est recrutée, remplacée ou indisponible ;
+- lorsqu'un fournisseur ou un prestataire est retenu ;
+- lorsque l'architecture technique (6.2) ou la nomenclature (6.4) est validée ;
+- lorsqu'un risque du [registre des risques](risk-register.md) modifie un besoin.
+
+Toute modification est reportée dans le Gantt et dans le budget.
+
+---
+
+## 9. Hypothèses
 
 1. Le matériel du banc d'essai est disponible dans le stock du bureau d'études.
 2. Une seule ligne de production est adaptée pour intégrer les modules connectés.
