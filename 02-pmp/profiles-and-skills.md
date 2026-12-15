@@ -1,1146 +1,900 @@
-# SMART FRIDGE — Profils et compétences du projet
+# Profils et compétences - Smart Fridge
 
-**Document :** `02-pmp/profiles-and-skills.md`  
-**Projet :** Smart Fridge  
-**Version :** 1.0  
-**Date :** 30 novembre 2026  
-**Statut :** Document de référence PMP  
-**Périmètre :** Profils opérationnels, compétences et responsabilités
+| Version | Date       | Objet |
+|---------|------------|-------|
+| 1.0     | 30-11-2026 | Version initiale |
+| 1.1     | 15-12-2026 | Alignement sur le Gantt V2 (version 2.12) : tâches et effectifs par profil, rubrique « Soft skills », rubrique « Collaborations » précisée, méthodes alignées sur le plan de recherche |
+
+Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge. Pour chaque profil, il précise la mission, les responsabilités, les compétences techniques, les soft skills, les tâches du [Gantt](gantt-V2.xlsx), les collaborations et la contribution à la réussite du projet.
+
+Les profils correspondent à des **fonctions professionnelles**, pas à des personnes nommées. Les ressources matérielles associées sont décrites dans la [liste des ressources](resource-list.md).
 
 ---
 
-## 1. Objet du document
+## 1. Organisation de l'équipe
 
-Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge.
+Les 17 profils opérationnels sont répartis en cinq pôles. Ils représentent un effectif total de **25 personnes**, certains profils étant mobilisés à plusieurs sur une même tâche (hypothèse HP-15 du Gantt).
 
-Il permet de :
+| Pôle | Profils | Effectif |
+|---|---|---|
+| Pilotage et produit | Chef de projet, Product manager | 2 |
+| Études et expérience utilisateur | Analyste marché, UX researcher, UX/UI designer | 3 |
+| Architecture et ingénierie | Architecte IoT, Ingénieur électronique (×2), Ingénieur industrialisation (×3), Acheteur, Expert cybersécurité, Ingénieur conformité | 9 |
+| Développement et qualité | Développeur embarqué (×2), Développeur backend (×2), Développeur mobile (×2), Ingénieur QA (×3) | 9 |
+| Déploiement commercial et accompagnement | Responsable marketing, Responsable support | 2 |
 
-- Identifier les compétences nécessaires à chaque phase du projet.
-- Définir les responsabilités et les contributions de chaque profil.
-- Clarifier les interfaces entre les différents métiers.
-- Associer les profils aux tâches et livrables du Gantt.
-- Anticiper les besoins humains et techniques en cas de décision favorable de poursuite du projet.
+### Origine des profils
 
-Les profils décrits correspondent à des **fonctions professionnelles**. Ils ne constituent pas une affectation nominative des membres de l'équipe.
+Conformément à l'hypothèse HP-10 du Gantt :
 
-## 2. Organisation générale de l'équipe
-
-L'organisation repose sur une équipe projet unique, mobilisant des compétences complémentaires en pilotage, études, conception, développement, industrialisation et commercialisation.
-
-Les 17 profils opérationnels sont répartis en cinq pôles.
-
-| Pôle | Profils |
-|---|---|
-| Pilotage et produit | Chef de projet, Product Manager |
-| Études et expérience utilisateur | Analyste marché, UX Researcher, UX/UI Designer |
-| Architecture et ingénierie | Architecte IoT, Ingénieur électronique, Ingénieur industrialisation, Acheteur, Expert cybersécurité, Ingénieur conformité |
-| Développement et qualité | Développeur embarqué, Développeur Backend, Développeur Mobile, Ingénieur QA |
-| Déploiement commercial et accompagnement | Responsable marketing, Responsable support |
+- les **développeurs** (embarqués, backend, mobiles) et les **ingénieurs QA**, soit 9 personnes, sont recrutés ou contractualisés après la décision go / no-go (tâche 6.1, 8 semaines) ;
+- les **16 autres personnes** sont des salariés de l'entreprise, mobilisés sur le projet selon le planning.
 
 ### Gouvernance
 
-Le Sponsor et le Comité de direction interviennent dans la gouvernance du projet. Ils ne sont pas comptabilisés parmi les 17 profils opérationnels.
+Le sponsor et le conseil d'administration ne font pas partie des 17 profils opérationnels.
 
-Le Sponsor intervient notamment dans les validations intermédiaires et les décisions de passage de phase. Le Comité de direction intervient dans la décision finale Go/No-Go.
-
-## 3. Principes de mobilisation
-
-La mobilisation des profils dépend de l'avancement et des décisions du projet.
-
-### Phase actuelle : cadrage, études et faisabilité
-
-Les compétences sont mobilisées pour :
-- Étudier le marché et les besoins utilisateurs.
-- Définir la proposition de valeur.
-- Évaluer la faisabilité technique, industrielle, économique et réglementaire.
-- Construire le périmètre fonctionnel du MVP.
-- Préparer le dossier de décision.
-
-### Banc de test indépendant
-
-Le projet prévoit un banc de test indépendant permettant de valider certains principes techniques sans intervenir sur un réfrigérateur réel.
-
-Le périmètre de test envisagé comprend :
-- Une carte ESP32 DevKit.
-- Une sonde de température DS18B20.
-- Une résistance de 4,7 kΩ.
-- Une breadboard et des fils de connexion.
-- Une alimentation USB basse tension.
-- Éventuellement une LED, un buzzer ou un écran OLED.
-
-Le principe fonctionnel étudié est :
-
-**Capteur → ESP32 → Wi-Fi → Application → Visualisation et alerte**
-
-Le choix entre HTTP et MQTT reste à étudier.
-
-Le banc de test ne comprend pas de raccordement au secteur 230 V, au compresseur ou au circuit frigorifique d'un appareil réel.
-
-### Phases conditionnelles après Go/No-Go
-
-Les phases de conception détaillée, développement, certification, industrialisation et préparation commerciale sont conditionnées à une décision favorable.
-
-Les compétences associées sont décrites dans ce document pour anticiper les ressources nécessaires, sans considérer leur mobilisation comme déjà autorisée.
+- Le **sponsor** valide le cadrage (1.5), les points de décision D1 à D3 et les jalons « Prêt pour la production » (8.5) et « Prêt à commercialiser » (9.5).
+- Le **conseil d'administration** prend la décision go / no-go (D4, tâche 5.11).
 
 ---
 
-# 4. Fiches des profils professionnels
+## 2. Principes de mobilisation
 
-## 4.1 Chef de projet
+### Avant la décision go / no-go
 
-**Pôle :** Pilotage et coordination  
-**Intervention :** Transversale, sur l'ensemble du projet.
+Les profils sont mobilisés pour étudier le marché et les besoins des utilisateurs, définir la proposition de valeur, évaluer la faisabilité, définir le périmètre du MVP et préparer le dossier de décision (phases 1 à 5).
 
-### Mission
+### Banc d'essai
+
+La faisabilité technique est vérifiée par une preuve de concept réalisée sur un banc d'essai indépendant (tâche 4.1). Le banc reproduit la chaîne **capteur → ESP32 → Wi-Fi → application → visualisation et alerte**. Le choix entre HTTP et MQTT y est arbitré.
+
+Le banc ne comporte aucun raccordement au secteur 230 V, au compresseur ou au circuit frigorifique d'un appareil réel. Son matériel est détaillé dans la [liste des ressources](resource-list.md).
+
+### Après une décision favorable
+
+Les phases 6 à 9 (conception détaillée, développement, certification, industrialisation et préparation de la commercialisation) dépendent d'une décision go favorable. Les profils qui y interviennent sont décrits pour anticiper les besoins, sans que leur mobilisation soit déjà autorisée.
+
+---
+
+## 3. Fiches des profils
+
+### 3.1 Chef de projet
+
+**Pôle :** Pilotage et produit · **Effectif :** 1 · **Origine :** interne · **Intervention :** transversale, du 26/10/2026 au 17/12/2027
+
+#### Mission
 
 Piloter le projet dans ses dimensions organisationnelles, humaines, temporelles et financières. Garantir la cohérence entre les objectifs, les ressources, les livrables et les décisions de gouvernance.
 
-### Responsabilités principales
+#### Responsabilités
 
 - Définir et maintenir le cadre de pilotage du projet.
 - Organiser les réunions et coordonner les contributeurs.
-- Construire et mettre à jour le planning.
-- Suivre les charges, les ressources et les budgets.
-- Identifier les risques, dépendances et points de blocage.
-- Suivre la production des livrables.
+- Construire et mettre à jour le planning, les ressources et le budget.
+- Suivre les risques, les dépendances et les points de blocage.
 - Préparer les points de décision.
 - Assurer la communication interne et exécutive.
+- Piloter le recrutement de l'équipe de développement.
 - Maintenir le PMP à jour.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Maîtrise des outils de gestion de projet.
-- Construction et suivi de diagrammes de Gantt.
+- Outils de gestion de projet et diagrammes de Gantt.
 - Gestion des charges et des ressources.
-- Suivi budgétaire.
-- Gestion documentaire.
-- Maîtrise des outils collaboratifs et de reporting.
-
-### Compétences méthodologiques et comportementales
-
-- Planification et organisation.
+- Construction et suivi budgétaire.
 - Gestion des risques.
+- Gestion documentaire et outils collaboratifs.
+
+#### Soft skills
+
+- Organisation et sens des priorités.
 - Animation d'équipe.
 - Communication structurée.
 - Capacité de synthèse.
-- Gestion des priorités.
-- Prise de décision et résolution de problèmes.
+- Prise de décision.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 1.1 — Kick-off et charte projet.
-- 1.2 — Cadrage du projet.
+- 1.1 — Réunion de lancement et charte projet.
+- 1.2 — Document de cadrage.
 - 1.3 — Plan de recherche.
-- 1.4 — Roadmap.
-- 5.2 — Mise à jour du Gantt.
-- 5.3 — Profils et compétences.
+- 1.4 — Feuille de route.
+- 5.2 — Diagramme de Gantt mis à jour.
 - 5.4 — Liste des ressources.
-- 5.5 — Registre des risques.
-- 5.6 — Proposition budgétaire.
-- 5.7 — PMP.
-- 5.8 — Communication interne.
-- 5.9 — Communication exécutive.
-- 10.1 — Suivi et pilotage du projet.
+- 5.6 — Proposition de budget.
+- 5.7 — Document maître du PMP.
+- 5.8 — Communication interne à l'équipe projet.
+- 5.9 — Communication exécutive au conseil d'administration.
+- 6.1 — Constitution de l'équipe de développement.
+- 6.5 — Communication interne : lancement du développement.
+- 9.4 — Réserve pour imprévus (arbitrage de son utilisation).
+- 10.1 — Suivi, comités de pilotage, revue des risques et mise à jour du PMP.
 
-### Interfaces
+#### Collaborations
 
-Tous les profils opérationnels, Sponsor et Comité de direction.
+- **Sponsor et conseil d'administration** : présentation des dossiers de décision D1 à D4 et des jalons.
+- **Product manager** : arbitrage entre périmètre, délais et budget ; revue qualité des livrables (5.10).
+- **Ensemble des profils** : suivi de l'avancement et remontée des risques en comité de pilotage (10.1).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Assurer la maîtrise du projet, la coordination des métiers et la disponibilité d'informations fiables pour les décisions de gouvernance.
+Assurer la maîtrise du projet et fournir à la gouvernance des informations fiables pour décider.
 
 ---
 
-## 4.2 Analyste marché
+### 3.2 Product manager
 
-**Pôle :** Études et stratégie  
-**Intervention :** Cadrage et étude de marché.
+**Pôle :** Pilotage et produit · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 3 et 5
 
-### Mission
+#### Mission
+
+Garantir la cohérence entre les besoins des utilisateurs, la proposition de valeur, les objectifs économiques et les fonctionnalités du produit.
+
+#### Responsabilités
+
+- Formaliser la proposition de valeur et le modèle économique.
+- Prioriser les fonctionnalités et définir le périmètre du MVP.
+- Rédiger le cahier des charges fonctionnel.
+- Rédiger les profils et compétences et le registre des risques.
+- Conduire la revue qualité des livrables du PMP.
+
+#### Compétences techniques
+
+- Gestion de produit et rédaction de user stories.
+- Priorisation MoSCoW.
+- Value Proposition Canvas.
+- Prévisions de ventes et calcul du point mort.
+- Analyse de risques.
+
+#### Soft skills
+
+- Vision stratégique.
+- Arbitrage et priorisation.
+- Capacité à concilier les besoins métier, utilisateurs et techniques.
+- Communication.
+
+#### Tâches du Gantt
+
+- 3.1 — Ateliers d'idéation.
+- 3.2 — Proposition de valeur et modèle économique.
+- 5.1 — Cahier des charges fonctionnel et périmètre du MVP.
+- 5.3 — Profils et compétences.
+- 5.5 — Registre des risques.
+- 5.10 — Revue qualité des livrables.
+
+#### Collaborations
+
+- **Analyste marché** : segments, prix et prévisions de ventes pour le modèle économique (3.2).
+- **UX researcher et UX/UI designer** : choix des concepts en atelier d'idéation (3.1).
+- **Architecte IoT** : faisabilité technique des fonctionnalités retenues dans le MVP (5.1).
+- **Chef de projet** : risques et budget (5.5, 5.6), revue qualité (5.10).
+
+#### Contribution à la réussite
+
+Maintenir un produit utile et réalisable, en évitant la dispersion fonctionnelle.
+
+---
+
+### 3.3 Analyste marché
+
+**Pôle :** Études et expérience utilisateur · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 2 et 3
+
+#### Mission
 
 Analyser l'environnement commercial du projet afin d'évaluer son potentiel, son positionnement et les opportunités de marché.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Étudier le marché du réfrigérateur connecté.
-- Identifier les segments de clientèle.
-- Évaluer les tendances et facteurs d'évolution.
-- Analyser les solutions concurrentes.
-- Étudier les offres et positionnements tarifaires.
-- Identifier les opportunités et menaces.
-- Contribuer à l'évaluation du potentiel commercial.
+- Estimer la taille du marché et identifier les segments prioritaires.
+- Repérer les contraintes réglementaires applicables.
+- Analyser les offres concurrentes et leur positionnement tarifaire.
+- Croiser les résultats des analyses dans la synthèse de recherche.
+- Fournir les hypothèses de prix et de volumes du modèle économique.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Études de marché.
-- Analyse concurrentielle.
-- Analyse PESTEL.
-- SWOT.
-- Analyse des cinq forces de Porter.
-- TAM, SAM et SOM.
-- Analyse de données quantitatives.
 - Recherche documentaire et veille sectorielle.
+- Estimation TAM / SAM / SOM et segmentation.
+- Analyse PESTEL.
+- Benchmark, cartographie de positionnement et SWOT.
+- Analyse de données quantitatives.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
-- Esprit analytique.
+- Esprit analytique et esprit critique.
 - Rigueur dans la collecte des informations.
 - Capacité de synthèse.
 - Objectivité.
-- Esprit critique.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
 - 2.1 — Étude de marché.
 - 2.2 — Analyse concurrentielle.
+- 2.4 — Synthèse de recherche et opportunités.
+- 3.2 — Proposition de valeur et modèle économique.
 
-### Interfaces
+#### Collaborations
 
-Chef de projet, Product Manager, UX Researcher et Responsable marketing.
+- **UX researcher** : transmission des segments prioritaires qui orientent la recherche utilisateur (2.1 → 2.3) ; rédaction commune de la synthèse (2.4).
+- **Product manager** : hypothèses de prix et de volumes du modèle économique (3.2).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Fournir une compréhension structurée du marché et permettre de vérifier que le projet répond à une opportunité réelle.
+Vérifier que le projet répond à une opportunité de marché réelle.
 
 ---
 
-## 4.3 UX Researcher
+### 3.4 UX researcher
 
-**Pôle :** Expérience utilisateur  
-**Intervention :** Recherche utilisateur et validation des besoins.
+**Pôle :** Études et expérience utilisateur · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 2, 3 et 7
 
-### Mission
+#### Mission
 
-Comprendre les usages, attentes, difficultés et motivations des utilisateurs afin de vérifier la pertinence de la solution envisagée.
+Comprendre les usages, les attentes et les réticences des utilisateurs afin de vérifier la pertinence de la solution envisagée.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Définir les protocoles de recherche utilisateur.
-- Préparer et conduire les entretiens.
-- Organiser les observations d'usage.
-- Construire et diffuser les questionnaires.
+- Définir le protocole de recherche utilisateur.
+- Conduire les entretiens et diffuser le questionnaire, avec l'appui du panel externe.
 - Analyser les retours qualitatifs et quantitatifs.
-- Identifier les besoins récurrents.
-- Construire les personas.
-- Cartographier les parcours utilisateurs.
-- Contribuer à la priorisation des besoins.
+- Construire les personas et prioriser les fonctionnalités.
+- Conduire les tests utilisateurs en bêta.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Entretiens utilisateurs.
-- Questionnaires.
-- Observation terrain.
-- Analyse qualitative et quantitative.
+- Entretiens semi-directifs.
+- Conception et analyse de questionnaires.
 - Personas.
-- User Journey Mapping.
-- Jobs To Be Done.
-- Méthodes de recherche UX.
+- Priorisation MoSCoW.
+- Protocoles de tests utilisateurs.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Écoute active.
-- Neutralité.
-- Empathie.
-- Esprit de synthèse.
-- Capacité à formuler des hypothèses vérifiables.
+- Neutralité et empathie.
+- Capacité de synthèse.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
 - 2.3 — Recherche utilisateur.
-- 2.4 — Synthèse des recherches.
-- 7.6 — Tests utilisateurs bêta, sous réserve de Go/No-Go.
+- 2.4 — Synthèse de recherche et opportunités.
+- 3.1 — Ateliers d'idéation.
+- 7.6 — Tests utilisateurs en bêta.
 
-### Interfaces
+#### Collaborations
 
-Analyste marché, UX/UI Designer, Product Manager et Chef de projet.
+- **Analyste marché** : segments prioritaires reçus (2.1) et synthèse commune (2.4).
+- **UX/UI designer et product manager** : personas et besoins prioritaires apportés aux ateliers d'idéation (3.1).
+- **Ingénieur QA** : passage des prototypes validés en tests système à la bêta (7.5 → 7.6).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Éviter de concevoir une solution uniquement à partir d'hypothèses internes et replacer les besoins réels des utilisateurs au centre des décisions.
+Fonder les décisions sur les besoins réels des utilisateurs plutôt que sur des hypothèses internes.
 
 ---
 
-## 4.4 UX/UI Designer
+### 3.5 UX/UI designer
 
-**Pôle :** Conception produit  
-**Intervention :** Idéation, conception et expérience utilisateur.
+**Pôle :** Études et expérience utilisateur · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 3 et 6
 
-### Mission
+#### Mission
 
-Concevoir une expérience utilisateur cohérente, compréhensible et accessible, en traduisant les besoins identifiés en interfaces et parcours fonctionnels.
+Traduire les besoins identifiés en parcours et en interfaces cohérents, compréhensibles et accessibles.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Participer aux ateliers d'idéation.
-- Concevoir les parcours utilisateurs.
-- Réaliser les wireframes.
-- Produire les maquettes d'interface.
-- Définir les principes de navigation.
-- Construire un prototype fonctionnel ou interactif.
-- Collaborer avec les équipes de développement.
-- Intégrer les retours des tests utilisateurs.
+- Animer les ateliers d'idéation.
+- Concevoir les parcours utilisateurs, les wireframes et les maquettes.
+- Construire un prototype interactif de l'application.
+- Transmettre les maquettes aux développeurs mobiles.
 
-### Compétences techniques
+#### Compétences techniques
 
-- UX Design.
-- UI Design.
-- Wireframing.
-- Prototypage.
+- UX et UI design.
+- Wireframing et prototypage interactif.
 - Design systems.
-- Architecture de l'information.
 - Outils de conception d'interface.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Créativité.
 - Sens de l'ergonomie.
-- Écoute utilisateur.
 - Capacité à itérer.
 - Collaboration pluridisciplinaire.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 3.1 — Idéation et design sprint.
-- 6.3 — UX/UI de l'application, sous réserve de Go/No-Go.
+- 3.1 — Ateliers d'idéation.
+- 6.3 — Design UX/UI de l'application.
 
-### Interfaces
+#### Collaborations
 
-UX Researcher, Product Manager, Architecte IoT, Développeur Mobile et Chef de projet.
+- **UX researcher et product manager** : sélection des concepts en atelier (3.1).
+- **Développeurs mobiles** : remise des maquettes et du design system avant le développement (6.3 → 7.3).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Transformer les besoins utilisateurs en une expérience concrète et faciliter l'adoption de la solution.
-
----
-
-## 4.5 Product Manager
-
-**Pôle :** Stratégie produit  
-**Intervention :** Définition de la valeur et du périmètre fonctionnel.
-
-### Mission
-
-Garantir la cohérence entre les besoins utilisateurs, la proposition de valeur, les objectifs business et les fonctionnalités du produit.
-
-### Responsabilités principales
-
-- Définir la vision produit.
-- Formaliser la proposition de valeur.
-- Construire le modèle économique avec les parties prenantes.
-- Prioriser les fonctionnalités.
-- Définir le périmètre du MVP.
-- Formaliser les exigences fonctionnelles.
-- Arbitrer les besoins selon leur valeur.
-- Maintenir la cohérence entre les études et la conception.
-
-### Compétences techniques
-
-- Product Management.
-- Product Discovery.
-- Product Roadmap.
-- User Stories.
-- Backlog Management.
-- MoSCoW.
-- Kano.
-- Value Proposition Canvas.
-- Business Model Canvas.
-
-### Compétences méthodologiques et comportementales
-
-- Vision stratégique.
-- Arbitrage.
-- Priorisation.
-- Communication.
-- Capacité à concilier les besoins métier, utilisateurs et techniques.
-
-### Tâches Gantt et livrables
-
-- 3.2 — Proposition de valeur et modèle économique.
-- 5.1 — Spécifications fonctionnelles et périmètre MVP.
-
-### Interfaces
-
-Chef de projet, Analyste marché, UX Researcher, UX/UI Designer et Architecte IoT.
-
-### Contribution à la réussite
-
-Maintenir un produit cohérent, utile et réalisable, en évitant la dispersion fonctionnelle.
+Rendre le produit simple à utiliser et faciliter son adoption.
 
 ---
 
-## 4.6 Architecte IoT
+### 3.6 Architecte IoT
 
-**Pôle :** Architecture et ingénierie  
-**Intervention :** Faisabilité technique et architecture de la solution.
+**Pôle :** Architecture et ingénierie · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 4 à 6
 
-### Mission
+#### Mission
 
-Définir l'architecture technique globale de la solution connectée et vérifier la faisabilité des échanges entre les capteurs, les équipements embarqués, les services backend et les applications.
+Définir l'architecture technique de la solution connectée et vérifier la faisabilité des échanges entre capteurs, électronique embarquée, services cloud et application.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Étudier l'architecture IoT envisagée.
-- Identifier les composants matériels et logiciels.
-- Définir les flux de données.
-- Étudier les protocoles de communication.
-- Évaluer les contraintes de connectivité.
-- Définir les principes d'intégration entre les composants.
-- Contribuer au choix des technologies.
-- Coordonner les études techniques.
-- Produire l'analyse de faisabilité technique.
+- Concevoir le banc d'essai et arbitrer le protocole HTTP ou MQTT.
+- Rédiger le rapport de faisabilité.
+- Apporter la vision technique au périmètre du MVP.
+- Définir l'architecture système (matériel, firmware, cloud, application).
+- Mettre en place les environnements de développement et l'infrastructure cloud.
 
-### Banc de test indépendant
+#### Compétences techniques
 
-L'Architecte IoT pilote la conception fonctionnelle du banc de test indépendant.
-
-Il définit notamment :
-
-- L'architecture du banc.
-- Le rôle de l'ESP32 DevKit.
-- L'intégration de la sonde DS18B20.
-- La transmission des données par Wi-Fi.
-- Le principe de communication HTTP ou MQTT, qui reste à arbitrer.
-- Les échanges entre le matériel et une application de visualisation.
-- Les critères permettant de vérifier la chaîne de transmission.
-
-Le banc sert à démontrer la faisabilité du principe technique. Il ne constitue pas un prototype industriel intégré à un réfrigérateur réel.
-
-### Compétences techniques
-
-- Architecture IoT.
-- Microcontrôleurs.
-- ESP32.
-- Protocoles Wi-Fi.
-- HTTP et MQTT.
-- Architecture API.
-- Flux de données.
-- Intégration hardware/software.
+- Architecture IoT et flux de données.
+- Microcontrôleurs ESP32 et protocoles Wi-Fi.
+- HTTP, MQTT et architecture d'API.
+- Infrastructure cloud et intégration continue.
 - Principes de cybersécurité IoT.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Vision système.
-- Analyse des contraintes.
 - Capacité d'arbitrage technique.
-- Documentation.
-- Coordination technique.
 - Anticipation des risques.
+- Coordination technique.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 4.1 — Étude technique et preuve de concept.
+- 4.1 — Étude technique et preuve de concept (banc d'essai).
 - 4.5 — Rapport de faisabilité.
-- 6.2 — Architecture système matérielle, firmware, cloud et application, sous réserve de Go/No-Go.
+- 5.1 — Cahier des charges fonctionnel et périmètre du MVP.
+- 6.2 — Architecture système.
+- 6.6 — Mise en place des environnements de développement et de l'infrastructure cloud.
 
-### Interfaces
+#### Collaborations
 
-Ingénieur électronique, Expert cybersécurité, Développeur embarqué, Développeur Backend, Développeur Mobile, Ingénieur QA et Chef de projet.
+- **Ingénieurs électroniques** : réalisation du banc d'essai (4.1) puis conception électronique à partir de l'architecture (6.2 → 6.4).
+- **Expert cybersécurité, acheteur et ingénieur industrialisation** : consolidation des quatre volets de faisabilité dans le rapport (4.5).
+- **Développeurs** : remise de l'architecture et des environnements avant le développement (6.2, 6.6 → 7.1 à 7.3).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Garantir la cohérence technique de la solution et limiter les risques d'intégration entre les différents composants.
-
----
-
-## 4.7 Acheteur
-
-**Pôle :** Achats et approvisionnement  
-**Intervention :** Consultation fournisseurs et estimation des approvisionnements.
-
-### Mission
-
-Identifier les composants, équipements et fournisseurs nécessaires au projet, puis évaluer les conditions d'approvisionnement.
-
-### Responsabilités principales
-
-- Identifier les besoins matériels.
-- Rechercher des fournisseurs.
-- Comparer les offres.
-- Évaluer les coûts et délais.
-- Vérifier les disponibilités.
-- Identifier les risques d'approvisionnement.
-- Préparer les consultations fournisseurs.
-- Contribuer aux estimations budgétaires.
-
-### Compétences techniques
-
-- Sourcing.
-- Consultation fournisseurs.
-- Analyse comparative.
-- Négociation.
-- Gestion des achats.
-- Analyse des coûts.
-- Gestion des délais d'approvisionnement.
-
-### Compétences méthodologiques et comportementales
-
-- Rigueur.
-- Organisation.
-- Négociation.
-- Anticipation.
-- Capacité d'analyse.
-
-### Tâches Gantt et livrables
-
-- 4.2 — Consultation fournisseurs.
-
-### Interfaces
-
-Chef de projet, Architecte IoT, Ingénieur électronique et Ingénieur industrialisation.
-
-### Contribution à la réussite
-
-Sécuriser les approvisionnements et maîtriser les coûts et délais associés aux composants nécessaires.
+Garantir la cohérence technique de la solution et limiter les risques d'intégration.
 
 ---
 
-## 4.8 Ingénieur industrialisation
+### 3.7 Ingénieur électronique
 
-**Pôle :** Ingénierie industrielle  
-**Intervention :** Étude de la capacité industrielle et préparation de la production.
+**Pôle :** Architecture et ingénierie · **Effectif :** 2 · **Origine :** interne · **Intervention :** phases 4, 6 et 7
 
-### Mission
+#### Mission
 
-Évaluer les conditions nécessaires à l'intégration industrielle de la solution et anticiper les adaptations nécessaires aux moyens de production.
+Concevoir et valider l'électronique de la solution, du banc d'essai jusqu'aux prototypes physiques.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Étudier les capacités industrielles existantes.
-- Identifier les contraintes d'intégration.
-- Évaluer les adaptations potentielles des lignes.
-- Analyser les besoins en outillage.
-- Étudier les contraintes de production.
-- Contribuer à l'estimation des coûts industriels.
-- Préparer les hypothèses de pré-série.
-- Évaluer les conditions de passage à l'industrialisation.
+- Câbler le banc d'essai et contrôler la lecture de la température.
+- Choisir les composants et vérifier leurs caractéristiques électriques.
+- Concevoir les schémas et l'intégration mécanique dans le réfrigérateur.
+- Assembler et valider les prototypes physiques.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Industrialisation.
-- Process de fabrication.
-- Analyse de capacité.
-- Méthodes industrielles.
-- Outillage.
-- Gestion des flux.
-- Analyse des coûts de production.
-- Préparation de pré-série.
+- Électronique numérique et capteurs.
+- Microcontrôleurs ESP32.
+- Schémas électroniques et conception de cartes.
+- Prototypage, mesures et tests électriques.
 
-### Compétences méthodologiques et comportementales
-
-- Rigueur.
-- Vision industrielle.
-- Anticipation.
-- Résolution de problèmes.
-- Coordination avec les équipes techniques.
-
-### Tâches Gantt et livrables
-
-- 4.3 — Audit de capacité industrielle.
-- 8.2 — Adaptation des lignes et outillages, sous réserve de Go/No-Go.
-- 8.3 — Pré-série, sous réserve de Go/No-Go.
-- 9.3 — Production initiale et logistique, sous réserve de Go/No-Go.
-
-### Interfaces
-
-Architecte IoT, Ingénieur électronique, Acheteur, Ingénieur conformité et Chef de projet.
-
-### Contribution à la réussite
-
-Vérifier que la solution pourra être produite dans des conditions industrielles réalistes.
-
----
-
-## 4.9 Expert cybersécurité
-
-**Pôle :** Sécurité des systèmes  
-**Intervention :** Étude des risques numériques et protection des données.
-
-### Mission
-
-Évaluer les risques de cybersécurité associés à la solution connectée et définir les exigences de protection des équipements, des communications et des données.
-
-### Responsabilités principales
-
-- Identifier les risques de sécurité.
-- Étudier les surfaces d'attaque.
-- Évaluer les risques liés aux communications.
-- Étudier l'authentification et le contrôle d'accès.
-- Examiner la protection des données.
-- Identifier les exigences de sécurité applicables.
-- Formuler des recommandations techniques.
-- Contribuer à l'analyse RGPD lorsque des données personnelles sont concernées.
-
-### Compétences techniques
-
-- Cybersécurité IoT.
-- Sécurité réseau.
-- Sécurisation des API.
-- Authentification.
-- Gestion des accès.
-- Chiffrement.
-- Analyse de risques.
-- Protection des données.
-- Principes RGPD.
-
-### Compétences méthodologiques et comportementales
-
-- Esprit critique.
-- Rigueur.
-- Confidentialité.
-- Capacité à documenter les risques.
-- Pédagogie auprès des équipes techniques.
-
-### Tâches Gantt et livrables
-
-- 4.4 — Étude cybersécurité et RGPD.
-
-### Interfaces
-
-Architecte IoT, Développeur Backend, Développeur Mobile, Développeur embarqué et Chef de projet.
-
-### Contribution à la réussite
-
-Réduire les risques de vulnérabilité et intégrer la sécurité dès la conception du produit.
-
----
-
-## 4.10 Ingénieur électronique
-
-**Pôle :** Ingénierie matérielle  
-**Intervention :** Étude électronique et banc de test.
-
-### Mission
-
-Étudier les composants électroniques nécessaires à la solution et vérifier leur compatibilité avec les exigences fonctionnelles et techniques.
-
-### Responsabilités principales
-
-- Identifier les composants électroniques.
-- Étudier les capteurs et interfaces.
-- Vérifier les caractéristiques électriques.
-- Évaluer les contraintes d'alimentation.
-- Participer au choix des composants.
-- Préparer les schémas et principes de câblage.
-- Étudier les contraintes d'intégration physique.
-- Contribuer à la validation matérielle.
-
-### Banc de test indépendant
-
-L'Ingénieur électronique assure la mise en œuvre matérielle du banc de test.
-
-Le périmètre comprend notamment :
-
-- ESP32 DevKit.
-- Sonde DS18B20.
-- Résistance de 4,7 kΩ.
-- Breadboard.
-- Fils de connexion.
-- Alimentation USB basse tension.
-- LED ou buzzer en option.
-- Écran OLED en option.
-
-Il réalise le câblage, vérifie les connexions et contrôle la lecture de la température.
-
-Il participe à la validation de la chaîne matérielle avec l'Architecte IoT.
-
-Aucune intervention sur un circuit frigorifique, un compresseur ou une alimentation secteur 230 V n'est prévue dans ce banc.
-
-### Compétences techniques
-
-- Électronique.
-- Capteurs.
-- Microcontrôleurs.
-- ESP32.
-- Lecture de capteurs numériques.
-- Alimentation basse tension.
-- Schémas électroniques.
-- Prototypage sur breadboard.
-- Mesures et tests électriques.
-
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Rigueur technique.
 - Respect des règles de sécurité.
-- Précision.
 - Esprit expérimental.
-- Capacité à diagnostiquer les défauts.
+- Capacité de diagnostic.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- Contribution technique à 4.1 — Étude technique et preuve de concept.
-- 6.4 — Intégration électronique et mécanique, sous réserve de Go/No-Go.
+- 4.1 — Étude technique et preuve de concept (banc d'essai).
+- 6.4 — Conception électronique et intégration mécanique.
+- 7.4 — Prototypes physiques.
 
-### Interfaces
+#### Collaborations
 
-Architecte IoT, Acheteur, Ingénieur industrialisation, Développeur embarqué et Ingénieur QA.
+- **Architecte IoT** : validation de la chaîne du banc d'essai (4.1) et respect de l'architecture (6.4).
+- **Acheteur** : nomenclature des composants à commander (6.4 → 6.7).
+- **Développeurs embarqués** : mise au point du firmware sur les cartes (7.1, 7.4).
+- **Ingénieurs industrialisation** : transmission des prototypes pour adapter la ligne de production (7.4 → 8.2).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Valider la faisabilité matérielle et réduire les risques liés au choix et à l'intégration des composants électroniques.
+Réduire les risques liés au choix et à l'intégration des composants électroniques.
 
 ---
 
-## 4.11 Ingénieur conformité
+### 3.8 Acheteur
 
-**Pôle :** Qualité réglementaire  
-**Intervention :** Certification et conformité produit.
+**Pôle :** Architecture et ingénierie · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 4, 6 et 8
 
-### Mission
+#### Mission
 
-Identifier et vérifier les exigences réglementaires et normatives applicables au produit avant sa mise sur le marché.
+Identifier les fournisseurs, sécuriser les approvisionnements en composants et maîtriser leurs coûts et leurs délais.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Identifier les exigences réglementaires.
-- Étudier les normes applicables.
-- Préparer les démarches de conformité.
-- Identifier les essais nécessaires.
-- Coordonner les échanges avec les laboratoires.
-- Suivre les résultats de certification.
-- Identifier les écarts et actions correctives.
-- Contribuer à la constitution du dossier technique.
+- Consulter les fournisseurs déjà référencés par l'entreprise.
+- Comparer les offres, les coûts et les délais.
+- Commander les composants des prototypes.
+- Commander les composants de présérie et de série initiale.
+- Suivre les livraisons et alerter en cas de retard.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Réglementation produit.
+- Sourcing et consultation de fournisseurs.
+- Négociation.
+- Analyse des coûts.
+- Gestion des délais d'approvisionnement.
+
+#### Soft skills
+
+- Rigueur et organisation.
+- Anticipation.
+- Sens de la négociation.
+
+#### Tâches du Gantt
+
+- 4.2 — Consultation des fournisseurs de composants.
+- 6.7 — Commande et réception des composants des prototypes.
+- 8.3 — Commande et réception des composants de présérie et de série initiale.
+
+#### Collaborations
+
+- **Architecte IoT** : coûts et disponibilité des composants pour le rapport de faisabilité (4.2 → 4.5).
+- **Ingénieurs électroniques** : nomenclature des prototypes (6.4 → 6.7).
+- **Ingénieurs industrialisation** : volumes de présérie et de série initiale (8.3 → 8.4, 9.3).
+
+#### Contribution à la réussite
+
+Éviter qu'un retard de livraison bloque les prototypes ou la production.
+
+---
+
+### 3.9 Ingénieur industrialisation
+
+**Pôle :** Architecture et ingénierie · **Effectif :** 3 · **Origine :** interne · **Intervention :** phases 4, 8 et 9
+
+#### Mission
+
+Préparer l'intégration industrielle des modules connectés sur la plateforme frigorifique existante, puis la production.
+
+#### Responsabilités
+
+- Auditer la capacité des lignes de production et du service après-vente.
+- Adapter la ligne de production et l'outillage.
+- Conduire la présérie.
+- Lancer la production de la série initiale et organiser la logistique.
+
+#### Compétences techniques
+
+- Méthodes et process industriels.
+- Analyse de capacité.
+- Conception d'outillage et de postes de test.
+- Préparation de présérie.
+- Organisation du service après-vente.
+
+#### Soft skills
+
+- Vision industrielle.
+- Anticipation.
+- Résolution de problèmes.
+
+#### Tâches du Gantt
+
+- 4.3 — Audit de la capacité industrielle et du support après-vente.
+- 8.2 — Adaptation de la ligne de production et outillage.
+- 8.4 — Présérie.
+- 9.3 — Production série initiale et logistique.
+
+#### Collaborations
+
+- **Architecte IoT** : contraintes de production pour le rapport de faisabilité (4.3 → 4.5).
+- **Ingénieurs électroniques** : prototypes servant de référence à l'outillage (7.4 → 8.2).
+- **Acheteur** : réception des composants de présérie (8.3 → 8.4).
+- **Responsable support** : retours de la présérie utilisés pour former le service après-vente (8.4 → 9.2).
+
+#### Contribution à la réussite
+
+Vérifier que le produit peut être fabriqué dans des conditions industrielles réalistes.
+
+---
+
+### 3.10 Expert cybersécurité
+
+**Pôle :** Architecture et ingénierie · **Effectif :** 1 · **Origine :** interne · **Intervention :** phase 4
+
+#### Mission
+
+Évaluer les risques de cybersécurité de la solution connectée et définir les exigences de protection des équipements, des communications et des données.
+
+#### Responsabilités
+
+- Identifier les surfaces d'attaque et les risques liés aux communications.
+- Définir les exigences d'authentification, de chiffrement et de contrôle d'accès.
+- Conduire l'analyse de conformité RGPD.
+- Formuler des recommandations pour l'architecture système.
+
+#### Compétences techniques
+
+- Cybersécurité IoT et sécurité réseau.
+- Sécurisation des API.
+- Chiffrement et gestion des accès.
+- Analyse de risques.
+- RGPD.
+
+#### Soft skills
+
+- Esprit critique.
+- Rigueur.
+- Pédagogie auprès des équipes techniques.
+
+#### Tâches du Gantt
+
+- 4.4 — Analyse sécurité et conformité RGPD.
+
+#### Collaborations
+
+- **Architecte IoT** : exigences de sécurité intégrées au rapport de faisabilité (4.4 → 4.5) puis à l'architecture système (6.2).
+
+#### Contribution à la réussite
+
+Intégrer la sécurité et la protection des données dès la conception.
+
+---
+
+### 3.11 Ingénieur conformité
+
+**Pôle :** Architecture et ingénierie · **Effectif :** 1 · **Origine :** interne · **Intervention :** phase 8
+
+#### Mission
+
+Obtenir les certifications réglementaires nécessaires à la mise sur le marché.
+
+#### Responsabilités
+
+- Identifier les normes et essais applicables.
+- Constituer le dossier technique.
+- Coordonner les essais avec le laboratoire externe.
+- Suivre les écarts et les actions correctives.
+
+#### Compétences techniques
+
 - Marquage CE.
-- Sécurité électrique.
-- Compatibilité électromagnétique.
-- Réglementation radio.
-- Normes applicables aux équipements électroniques.
+- Sécurité électrique et compatibilité électromagnétique.
+- Réglementation des équipements radio.
 - Gestion documentaire réglementaire.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Rigueur documentaire.
-- Veille réglementaire.
 - Organisation.
-- Capacité à interpréter des exigences normatives.
 - Coordination avec les organismes externes.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 8.1 — Certifications CE, radio et sécurité électrique, sous réserve de Go/No-Go.
+- 8.1 — Certifications (CE, équipements radio, sécurité électrique).
 
-### Interfaces
+#### Collaborations
 
-Architecte IoT, Ingénieur électronique, Expert cybersécurité, Ingénieur industrialisation et Chef de projet.
+- **Ingénieurs QA** : prototypes validés en tests système, envoyés au laboratoire (7.5 → 8.1).
+- **Laboratoire de certification externe** : planification et suivi des essais.
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Permettre de démontrer la conformité du produit aux exigences applicables avant sa commercialisation.
+Démontrer la conformité du produit avant sa commercialisation.
 
 ---
 
-## 4.12 Développeur embarqué
+### 3.12 Développeur embarqué
 
-**Pôle :** Développement logiciel  
-**Intervention :** Firmware et logiciel embarqué.
+**Pôle :** Développement et qualité · **Effectif :** 2 · **Origine :** recrutement (6.1) · **Intervention :** phase 7
 
-### Mission
+#### Mission
 
-Développer le logiciel embarqué permettant aux composants matériels de collecter, traiter et transmettre les informations nécessaires au fonctionnement de la solution.
+Développer le firmware qui collecte, traite et transmet les données des capteurs.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Développer le firmware.
-- Gérer la lecture des capteurs.
-- Traiter les données collectées.
-- Gérer les communications réseau.
-- Implémenter les mécanismes de transmission.
-- Gérer les erreurs et pertes de connexion.
-- Collaborer avec les équipes backend et électronique.
+- Développer le firmware et la lecture des capteurs.
+- Gérer les communications réseau et les pertes de connexion.
 - Participer aux tests d'intégration.
 
-### Compétences techniques
+#### Compétences techniques
 
-- C et C++.
-- Programmation embarquée.
-- ESP32.
-- Environnements de développement embarqués.
-- Gestion des capteurs.
-- Wi-Fi.
+- C et C++ embarqués.
+- ESP32 et Wi-Fi.
 - HTTP ou MQTT.
-- Gestion mémoire et ressources.
+- Gestion de la mémoire et des ressources.
 - Débogage matériel et logiciel.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Rigueur.
 - Capacité de diagnostic.
-- Documentation.
 - Travail en équipe.
-- Approche orientée fiabilité.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 7.1 — Développement firmware, sous réserve de Go/No-Go.
-- Contribution aux validations techniques du banc de test selon le périmètre retenu.
+- 7.1 — Firmware embarqué.
 
-### Interfaces
+#### Collaborations
 
-Architecte IoT, Ingénieur électronique, Développeur Backend et Ingénieur QA.
+- **Ingénieurs électroniques** : mise au point du firmware sur les prototypes (7.4).
+- **Développeurs backend** : format des données échangées avec le cloud (7.2).
+- **Ingénieurs QA** : correction des anomalies relevées en tests système (7.5).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Assurer le fonctionnement fiable des composants embarqués et la collecte correcte des données.
+Assurer une collecte et une transmission fiables des données.
 
 ---
 
-## 4.13 Développeur Backend
+### 3.13 Développeur backend
 
-**Pôle :** Développement logiciel  
-**Intervention :** Services serveur et gestion des données.
+**Pôle :** Développement et qualité · **Effectif :** 2 · **Origine :** recrutement (6.1) · **Intervention :** phase 7
 
-### Mission
+#### Mission
 
-Développer les services backend nécessaires à la réception, au traitement, au stockage et à la mise à disposition des données issues des équipements connectés.
+Développer les services cloud qui reçoivent, stockent et mettent à disposition les données des réfrigérateurs.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Concevoir les services backend.
-- Développer les API.
-- Gérer les échanges avec les équipements.
-- Concevoir les mécanismes de stockage.
-- Gérer les utilisateurs et leurs accès.
-- Assurer la cohérence des données.
-- Mettre en œuvre les règles métier.
-- Collaborer avec les équipes embarquées et mobiles.
+- Développer les API et la gestion des utilisateurs.
+- Concevoir le stockage des données.
+- Mettre en œuvre les exigences de sécurité définies en phase 4.
 - Participer aux tests d'intégration.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Développement backend.
-- Conception d'API REST.
-- Bases de données relationnelles ou documentaires.
-- Gestion des données.
-- Authentification.
-- Sécurité applicative.
-- Architecture serveur.
+- Développement backend et API REST.
+- Bases de données.
+- Authentification et sécurité applicative.
 - Tests automatisés.
-- Documentation technique.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Esprit d'analyse.
 - Rigueur.
-- Maintenabilité du code.
-- Documentation.
 - Collaboration technique.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 7.2 — Développement cloud, backend et API, sous réserve de Go/No-Go.
+- 7.2 — Backend cloud et API.
 
-### Interfaces
+#### Collaborations
 
-Architecte IoT, Développeur embarqué, Développeur Mobile, Expert cybersécurité et Ingénieur QA.
+- **Développeurs embarqués et mobiles** : contrats d'API partagés (7.1, 7.3).
+- **Ingénieurs QA** : correction des anomalies relevées en tests système (7.5).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Garantir la disponibilité, la cohérence et la sécurité des données nécessaires au fonctionnement de la solution.
+Garantir la disponibilité, la cohérence et la sécurité des données.
 
 ---
 
-## 4.14 Développeur Mobile
+### 3.14 Développeur mobile
 
-**Pôle :** Développement logiciel  
-**Intervention :** Application utilisateur.
+**Pôle :** Développement et qualité · **Effectif :** 2 · **Origine :** recrutement (6.1) · **Intervention :** phase 7
 
-### Mission
+#### Mission
 
-Développer l'application permettant aux utilisateurs d'interagir avec la solution, de consulter les informations et d'accéder aux fonctionnalités prévues.
+Développer l'application qui permet aux utilisateurs de consulter l'inventaire, les dates limites de consommation et les alertes.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Développer l'application mobile.
 - Intégrer les maquettes UX/UI.
 - Connecter l'application aux API.
-- Afficher les données collectées.
-- Implémenter les fonctionnalités utilisateur.
-- Gérer les états d'erreur.
-- Assurer la cohérence de l'expérience.
+- Implémenter les fonctionnalités du MVP.
 - Participer aux tests fonctionnels.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Développement mobile.
+- Développement mobile iOS et Android.
 - Intégration d'API.
-- Gestion des interfaces.
 - Gestion des états applicatifs.
-- Authentification.
+- Accessibilité.
 - Tests applicatifs.
-- Débogage.
-- Principes d'accessibilité.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
 - Sens du détail.
-- Respect des maquettes.
 - Orientation utilisateur.
-- Capacité à collaborer.
 - Rigueur.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 7.3 — Développement de l'application mobile, sous réserve de Go/No-Go.
+- 7.3 — Application mobile.
 
-### Interfaces
+#### Collaborations
 
-UX/UI Designer, Product Manager, Développeur Backend et Ingénieur QA.
+- **UX/UI designer** : maquettes et design system (6.3).
+- **Développeurs backend** : contrats d'API (7.2).
+- **Ingénieurs QA** : correction des anomalies relevées en tests système (7.5).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Permettre aux utilisateurs d'accéder simplement aux fonctionnalités et informations proposées par le produit.
+Donner aux utilisateurs un accès simple aux fonctionnalités du produit.
 
 ---
 
-## 4.15 Ingénieur QA
+### 3.15 Ingénieur QA
 
-**Pôle :** Qualité logicielle et validation  
-**Intervention :** Tests, intégration et validation.
+**Pôle :** Développement et qualité · **Effectif :** 3 · **Origine :** recrutement (6.1) · **Intervention :** phase 7
 
-### Mission
+#### Mission
 
-Vérifier que les composants et fonctionnalités du produit répondent aux exigences définies et fonctionnent correctement dans les conditions prévues.
+Vérifier que le produit intégré répond aux exigences du cahier des charges avant la bêta et la certification.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Définir les stratégies de test.
-- Préparer les plans de validation.
-- Concevoir les scénarios de test.
-- Réaliser les tests fonctionnels.
-- Réaliser les tests d'intégration.
-- Identifier et documenter les anomalies.
-- Suivre leur correction.
-- Vérifier les critères d'acceptation.
-- Contribuer à la validation du produit.
+- Définir la stratégie et les scénarios de test.
+- Réaliser les tests d'intégration et les tests système.
+- Documenter les anomalies et suivre leur correction.
+- Vérifier les critères d'acceptation du MVP.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Assurance qualité logicielle.
-- Tests fonctionnels.
-- Tests d'intégration.
-- Tests API.
+- Tests fonctionnels, d'intégration et d'API.
 - Automatisation des tests.
-- Gestion des anomalies.
-- Outils de suivi de bugs.
-- Analyse des résultats.
+- Outils de suivi des anomalies.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
-- Rigueur.
+- Rigueur et méthode.
 - Esprit critique.
-- Méthode.
-- Capacité à reproduire et isoler les défauts.
 - Communication claire.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 7.5 — Intégration système et tests, sous réserve de Go/No-Go.
-- Contribution à 7.6 — Tests utilisateurs bêta.
+- 7.5 — Intégration et tests système.
 
-### Interfaces
+#### Collaborations
 
-Architecte IoT, Développeur embarqué, Développeur Backend, Développeur Mobile, UX Researcher et Chef de projet.
+- **Développeurs** : remontée et suivi des anomalies (7.1 à 7.3).
+- **UX researcher** : prototypes validés transmis pour la bêta (7.5 → 7.6).
+- **Ingénieur conformité** : prototypes validés transmis au laboratoire (7.5 → 8.1).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Réduire les défauts, vérifier la conformité fonctionnelle et améliorer la fiabilité globale du produit.
+Réduire les défauts et fiabiliser le produit avant sa mise entre les mains des utilisateurs.
 
 ---
 
-## 4.16 Responsable marketing
+### 3.16 Responsable marketing
 
-**Pôle :** Stratégie commerciale  
-**Intervention :** Préparation du lancement commercial.
+**Pôle :** Déploiement commercial et accompagnement · **Effectif :** 1 · **Origine :** interne · **Intervention :** phase 9
 
-### Mission
+#### Mission
 
-Définir la stratégie de mise sur le marché et préparer le positionnement commercial du produit.
+Définir la stratégie de mise sur le marché et le positionnement commercial du produit.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Définir le positionnement.
-- Identifier les segments cibles.
-- Étudier les canaux de distribution.
-- Participer à la définition de la politique tarifaire.
-- Préparer les messages marketing.
-- Définir les actions de communication.
+- Définir le positionnement, le prix et les canaux de distribution.
+- Préparer les messages et les actions de communication.
 - Construire le plan de lancement.
-- Coordonner les supports commerciaux.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Marketing stratégique.
-- Marketing produit.
-- Étude de positionnement.
-- Analyse de marché.
+- Marketing produit et stratégique.
 - Stratégie tarifaire.
-- Communication.
 - Marketing digital.
 - Distribution et canaux commerciaux.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
-- Créativité.
 - Vision commerciale.
-- Capacité d'analyse.
-- Communication.
+- Créativité.
 - Orientation client.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 9.1 — Stratégie de lancement, prix, canaux et marketing, sous réserve de Go/No-Go.
+- 9.1 — Stratégie de lancement (prix, canaux, marketing).
 
-### Interfaces
+#### Collaborations
 
-Product Manager, Analyste marché, Chef de projet et Responsable support.
+- **UX researcher** : enseignements de la bêta (7.6 → 9.1).
+- **Responsable support** : cohérence entre les promesses commerciales et le service après-vente (9.1, 9.2).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Préparer les conditions de commercialisation et assurer la cohérence entre la proposition de valeur et le marché ciblé.
+Aligner la proposition de valeur et le marché ciblé au moment du lancement.
 
 ---
 
-## 4.17 Responsable support
+### 3.17 Responsable support
 
-**Pôle :** Accompagnement et service client  
-**Intervention :** Préparation du support après commercialisation.
+**Pôle :** Déploiement commercial et accompagnement · **Effectif :** 1 · **Origine :** interne · **Intervention :** phase 9
 
-### Mission
+#### Mission
 
-Préparer l'organisation nécessaire à l'assistance des utilisateurs et au traitement des demandes après la mise sur le marché.
+Préparer l'assistance aux utilisateurs et le service après-vente avant la mise sur le marché.
 
-### Responsabilités principales
+#### Responsabilités
 
-- Définir les besoins de support.
-- Préparer les procédures d'assistance.
-- Structurer les niveaux de prise en charge.
-- Préparer les supports de formation.
-- Définir les procédures d'escalade.
-- Identifier les questions récurrentes.
-- Collaborer avec les équipes techniques.
-- Préparer les outils de suivi des incidents.
+- Définir les niveaux de prise en charge et les procédures d'escalade.
+- Rédiger la documentation et les supports de formation.
+- Former les équipes du service après-vente.
+- Préparer l'outil de suivi des incidents.
 
-### Compétences techniques
+#### Compétences techniques
 
-- Support client.
-- Gestion des incidents.
+- Support client et gestion des incidents.
 - Documentation utilisateur.
 - Procédures de diagnostic.
 - Outils de ticketing.
 - Formation.
-- Gestion de la satisfaction client.
 
-### Compétences méthodologiques et comportementales
+#### Soft skills
 
-- Écoute.
+- Écoute et patience.
 - Pédagogie.
-- Patience.
-- Organisation.
 - Gestion des situations difficiles.
-- Communication.
 
-### Tâches Gantt et livrables
+#### Tâches du Gantt
 
-- 9.2 — Formation support et service après-vente, sous réserve de Go/No-Go.
+- 9.2 — Formation du service après-vente et du support.
 
-### Interfaces
+#### Collaborations
 
-Responsable marketing, Développeurs, Ingénieur QA, Ingénieur industrialisation et Chef de projet.
+- **Ingénieurs industrialisation** : défauts relevés en présérie, intégrés aux procédures de diagnostic (8.4 → 9.2).
+- **Responsable marketing** : cohérence entre l'offre commerciale et le support (9.1).
 
-### Contribution à la réussite
+#### Contribution à la réussite
 
-Préparer un accompagnement utilisateur fiable et assurer la continuité du service après commercialisation.
-
----
-
-# 5. Matrice de couverture des compétences
-
-La matrice suivante synthétise la couverture fonctionnelle des principaux domaines de compétence.
-
-| Domaine | Profils principalement concernés |
-|---|---|
-| Pilotage et coordination | Chef de projet |
-| Études de marché | Analyste marché |
-| Recherche utilisateur | UX Researcher |
-| Conception UX/UI | UX/UI Designer |
-| Stratégie et définition produit | Product Manager |
-| Architecture IoT | Architecte IoT |
-| Achats et fournisseurs | Acheteur |
-| Industrialisation | Ingénieur industrialisation |
-| Cybersécurité et RGPD | Expert cybersécurité |
-| Électronique et prototypage | Ingénieur électronique |
-| Conformité réglementaire | Ingénieur conformité |
-| Firmware et embarqué | Développeur embarqué |
-| Backend et API | Développeur Backend |
-| Application mobile | Développeur Mobile |
-| Tests et validation | Ingénieur QA |
-| Lancement commercial | Responsable marketing |
-| Support et assistance | Responsable support |
-
-# 6. Interfaces et dépendances entre profils
-
-Le projet nécessite une collaboration continue entre les métiers.
-
-Les principales interfaces sont les suivantes :
-
-- Le Chef de projet coordonne l'ensemble des profils et centralise le suivi.
-- L'Analyste marché et l'UX Researcher alimentent les décisions du Product Manager.
-- Le Product Manager transforme les enseignements des études en priorités fonctionnelles.
-- L'Architecte IoT coordonne les choix d'architecture avec les métiers électroniques et logiciels.
-- L'Ingénieur électronique et le Développeur embarqué travaillent conjointement sur les composants matériels et leur pilotage logiciel.
-- Le Développeur Backend et le Développeur Mobile assurent la continuité entre les données et l'expérience utilisateur.
-- L'Expert cybersécurité intervient sur les choix d'architecture et de développement.
-- L'Ingénieur QA vérifie les composants et leur intégration.
-- L'Acheteur et l'Ingénieur industrialisation contribuent à la maîtrise des coûts et des contraintes industrielles.
-- L'Ingénieur conformité prépare les exigences réglementaires.
-- Le Responsable marketing et le Responsable support préparent les conditions de lancement et d'accompagnement.
-
-# 7. Mobilisation des ressources par phase
-
-| Phase | Profils principalement mobilisés | Statut |
-|---|---|---|
-| 1. Lancement et cadrage | Chef de projet | Prévue |
-| 2. Recherche | Analyste marché, UX Researcher, Chef de projet | Prévue |
-| 3. Idéation et modèle économique | UX/UI Designer, Product Manager, Chef de projet | Prévue |
-| 4. Étude de faisabilité | Architecte IoT, Acheteur, Ingénieur industrialisation, Expert cybersécurité, Ingénieur électronique | Prévue |
-| 5. PMP et décision | Chef de projet, Product Manager | Prévue |
-| 6. Conception détaillée | Architecte IoT, UX/UI Designer, Ingénieur électronique, Chef de projet | Conditionnelle |
-| 7. Développement | Développeur embarqué, Backend, Mobile, Ingénieur QA, UX Researcher | Conditionnelle |
-| 8. Certification et industrialisation | Ingénieur conformité, Ingénieur industrialisation | Conditionnelle |
-| 9. Préparation commerciale | Responsable marketing, Responsable support, Ingénieur industrialisation | Conditionnelle |
-| 10. Pilotage | Chef de projet | Transversale |
-
-La mobilisation effective des profils après la phase de faisabilité devra être confirmée à la suite de la décision Go/No-Go.
-
-# 8. Hypothèses et limites
-
-Les éléments suivants doivent être considérés comme des hypothèses de planification et non comme des décisions techniques définitivement validées.
-
-1. Les profils décrivent des fonctions professionnelles et non des personnes déjà recrutées ou affectées.
-2. Les compétences techniques détaillées représentent les aptitudes attendues pour exercer les fonctions décrites.
-3. Le choix définitif des composants et protocoles reste soumis à l'étude de faisabilité.
-4. Le protocole HTTP ou MQTT n'est pas encore arbitré.
-5. Le banc de test est indépendant d'un réfrigérateur réel.
-6. Aucun raccordement au secteur 230 V, au compresseur ou au circuit frigorifique n'est inclus dans le banc de test.
-7. Les phases de développement, certification, industrialisation et commercialisation sont conditionnées à une décision favorable.
-8. Les ressources, charges et budgets devront être confirmés dans les documents de planification correspondants.
-
-# 9. Références documentaires
-
-Les profils et leur mobilisation sont à lire conjointement avec :
-
-- `01-framing/project-framing.md` — Cadrage du projet.
-- `01-framing/research-plan.md` — Plan de recherche.
-- `01-framing/roadmap.md` — Feuille de route.
-- `01-framing/source.md` — Sources méthodologiques.
-- `02-pmp/gantt-V2.xlsx` — Planning et tâches du projet.
-- `02-pmp/resource-list.md` — Liste des ressources, à compléter.
-- `02-pmp/risk-register.md` — Registre des risques, à compléter.
+Assurer un accompagnement fiable des utilisateurs dès la commercialisation.
 
 ---
 
-**Fin du document — Profils et compétences du projet Smart Fridge**
+## 4. Mobilisation par phase
+
+| Phase | Profils mobilisés | Effectif maximal | Statut |
+|---|---|---|---|
+| 1. Lancement et cadrage | Chef de projet | 1 | Prévue |
+| 2. Recherche | Analyste marché, UX researcher | 2 | Prévue |
+| 3. Idéation et modèle économique | UX/UI designer, Product manager, UX researcher, Analyste marché | 3 | Prévue |
+| 4. Étude de faisabilité | Architecte IoT, Ingénieur électronique, Acheteur, Ingénieur industrialisation, Expert cybersécurité | 5 | Prévue |
+| 5. PMP et décision | Product manager, Architecte IoT, Chef de projet | 2 | Prévue |
+| 6. Conception détaillée | Chef de projet, Architecte IoT, UX/UI designer, Ingénieurs électroniques, Acheteur | 5 | Conditionnelle |
+| 7. Développement | Développeurs embarqués, backend et mobiles, Ingénieurs électroniques, Ingénieurs QA, UX researcher | 8 | Conditionnelle |
+| 8. Certification et industrialisation | Ingénieur conformité, Ingénieurs industrialisation, Acheteur | 4 | Conditionnelle |
+| 9. Préparation de la commercialisation | Responsable marketing, Responsable support, Ingénieurs industrialisation | 4 | Conditionnelle |
+| 10. Pilotage | Chef de projet | 1 | Transversale |
+
+L'effectif maximal correspond au nombre de personnes présentes en même temps sur la phase, d'après les ETP du Gantt.
+
+---
+
+## 5. Hypothèses et limites
+
+1. Les profils décrivent des fonctions et non des personnes nommées.
+2. Seuls les développeurs et les ingénieurs QA sont recrutés ; les autres profils sont des salariés de l'entreprise (HP-10).
+3. Un effectif supérieur à 1 correspond à plusieurs personnes du même profil travaillant ensemble (HP-15).
+4. Le choix définitif des composants et du protocole HTTP ou MQTT dépend de l'étude de faisabilité.
+5. La mobilisation des profils des phases 6 à 9 dépend d'une décision go favorable.
+
+---
+
+## 6. Références
+
+- [Document de cadrage](../01-framing/project-framing.md)
+- [Plan de recherche](../01-framing/research-plan.md)
+- [Feuille de route](../01-framing/roadmap.md)
+- [Gantt](gantt-V2.xlsx)
+- [Liste des ressources](resource-list.md)
+- [Registre des risques](risk-register.md)

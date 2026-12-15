@@ -2,8 +2,9 @@
 
 | Version | Date       | Objet                              |
 |---------|------------|------------------------------------|
-| 1.0     | 26-11-2026 | Version initiale                   |
+| 1.0     | 27-10-2026 | Version initiale                   |
 | 1.1     | 30-11-2026 | Réduction du nombre de méthodes    |
+| 1.2     | 15-12-2026 | Analyse concurrentielle placée après l'étude de marché |
 
 Ce document décrit les analyses à mener pour confirmer ou invalider les hypothèses du [document de cadrage](project-framing.md). Pour chaque analyse, il précise l'objectif, les méthodes et les livrables attendus. Les analyses ne sont pas réalisées à ce stade.
 
@@ -32,7 +33,6 @@ Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont t
 
 ### Méthodes
 
-| Méthode                         | Description                                                                 |
 | Méthode                         | Description                                                                 |
 |---------------------------------|-----------------------------------------------------------------------------|
 | Recherche documentaire          | Rapports sectoriels, études d'instituts, données publiques sur l'électroménager et la maison connectée |
@@ -106,6 +106,7 @@ Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont t
 
 ## 5. Enchaînement des analyses
 
-1. L'**étude de marché** et l'**analyse concurrentielle** démarrent en parallèle, car elles reposent toutes les deux sur de la recherche documentaire.
-2. La **recherche utilisateur** commence dès que les segments prioritaires sont identifiés par l'étude de marché.
-3. Les résultats des trois analyses sont croisés dans une **synthèse de recherche**. Celle-ci alimente la proposition de valeur et l'étude de faisabilité décrites dans la [feuille de route](roadmap.md).
+1. L'**étude de marché** est menée en premier. Elle identifie les segments prioritaires dont dépendent les deux autres analyses.
+2. La **recherche utilisateur** et l'**analyse concurrentielle** démarrent ensuite en parallèle. La recherche utilisateur cible les segments prioritaires. L'analyse concurrentielle compare les offres présentes sur ces mêmes segments.
+3. L'étude de marché et l'analyse concurrentielle sont confiées au même analyste marché. Les mener l'une après l'autre limite le nombre de ressources mobilisées sans allonger la phase de recherche, puisque l'analyse concurrentielle se termine avant la recherche utilisateur.
+4. Les résultats des trois analyses sont croisés dans une **synthèse de recherche**. Celle-ci alimente la proposition de valeur et l'étude de faisabilité décrites dans la [feuille de route](roadmap.md).

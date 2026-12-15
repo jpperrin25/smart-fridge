@@ -2,7 +2,8 @@
 
 | Version | Date       | Objet            |
 | ------- | ---------- | ---------------- |
-| 1.0     | 2026-11-26 | Version initiale |
+| 1.0     | 28-10-2026 | Version initiale |
+| 1.1     | 15-12-2026 | Analyse concurrentielle placée après l'étude de marché, en parallèle de la recherche utilisateur |
 
 Ce document décrit les étapes clés de la phase d'idéation et de conception, leur ordre et leurs dépendances. Il indique ce qui doit être clarifié avant tout développement, ce qui doit être validé en premier, et pourquoi.
 
@@ -38,27 +39,27 @@ Chaque niveau se termine par un **point de décision**. L'étape suivante ne dé
 | Sorties            | [Document de cadrage](project-framing.md) validé, rôles attribués                                         |
 | Dépend de          | —                                                                                                         |
 
-### Étape 2 - Étude de marché et analyse concurrentielle
+### Étape 2 - Étude de marché
 
-| Élément            | Contenu                                                                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pourquoi           | Mesurer l'attractivité du marché et l'espace disponible face aux concurrents                                                                                                             |
-| Objectif           | Identifier les segments prioritaires, les niveaux de prix pratiqués et les axes de différenciation                                                                                       |
-| Outils et méthodes | Recherche documentaire, TAM / SAM / SOM, segmentation, PESTEL, benchmark, analyse des avis clients, cartographie de positionnement, SWOT (voir le [plan de recherche](research-plan.md)) |
-| Sorties            | Segments prioritaires, fourchette de prix, carte de positionnement, contraintes réglementaires                                                                                           |
-| Dépend de          | Étape 1                                                                                                                                                                                  |
+| Élément            | Contenu                                                                                                       |
+| ------------------ | ------------------------------------------------------------------------------------------------------------- |
+| Pourquoi           | Mesurer l'attractivité du marché et désigner les segments sur lesquels portent les analyses suivantes        |
+| Objectif           | Identifier les segments prioritaires, les niveaux de prix pratiqués et les contraintes réglementaires         |
+| Outils et méthodes | Recherche documentaire, TAM / SAM / SOM, segmentation, PESTEL (voir le [plan de recherche](research-plan.md)) |
+| Sorties            | Segments prioritaires, fourchette de prix, contraintes réglementaires                                         |
+| Dépend de          | Étape 1                                                                                                       |
 
-Les deux analyses se déroulent **en parallèle**.
+### Étape 3 - Recherche utilisateur et analyse concurrentielle
 
-### Étape 3 - Recherche utilisateur
+| Élément            | Contenu                                                                                                                                               |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pourquoi           | Vérifier que le besoin existe auprès des utilisateurs réels et mesurer l'espace disponible face aux concurrents sur les segments prioritaires          |
+| Objectif           | Comprendre les usages, les attentes et les réticences des segments prioritaires, et identifier les axes de différenciation                            |
+| Outils et méthodes | Recherche utilisateur : entretiens semi-directifs, questionnaire en ligne, personas, priorisation MoSCoW. Analyse concurrentielle : benchmark, analyse des avis clients, cartographie de positionnement, SWOT |
+| Sorties            | Personas, fonctionnalités priorisées, besoins validés ou invalidés, carte de positionnement                                                           |
+| Dépend de          | Étape 2 (segments prioritaires)                                                                                                                       |
 
-| Élément            | Contenu                                                                                     |
-| ------------------ | ------------------------------------------------------------------------------------------- |
-| Pourquoi           | Vérifier que le besoin existe auprès des utilisateurs réels, au-delà des chiffres du marché |
-| Objectif           | Comprendre les usages, les attentes et les réticences des segments prioritaires             |
-| Outils et méthodes | Entretiens semi-directifs, questionnaire en ligne, personas, priorisation MoSCoW            |
-| Sorties            | Personas, fonctionnalités priorisées, besoins validés ou invalidés                          |
-| Dépend de          | Étape 2 (segments prioritaires)                                                             |
+Les deux analyses se déroulent **en parallèle**. L'analyse concurrentielle est confiée au même analyste que l'étude de marché : la placer après celle-ci limite le nombre de ressources mobilisées sans allonger la phase de recherche, puisqu'elle se termine avant la recherche utilisateur.
 
 ### Étape 4 - Synthèse et définition du problème utilisateur
 
@@ -137,8 +138,8 @@ Les deux analyses se déroulent **en parallèle**.
 
 ```mermaid
 flowchart LR
-    E1[1. Lancement] --> E2[2. Marché et concurrence]
-    E2 --> E3[3. Recherche utilisateur]
+    E1[1. Lancement] --> E2[2. Étude de marché]
+    E2 --> E3[3. Utilisateurs et concurrence]
     E2 --> E4[4. Synthèse]
     E3 --> E4
     E4 --> D1{D1 Désirabilité}
@@ -158,8 +159,8 @@ flowchart LR
 | Étape                          | Dépend de | Validation attendue |
 | ------------------------------ | --------- | ------------------- |
 | 1. Lancement                   | —         | Cadrage validé      |
-| 2. Marché et concurrence       | 1         | —                   |
-| 3. Recherche utilisateur       | 2         | —                   |
+| 2. Étude de marché             | 1         | —                   |
+| 3. Utilisateurs et concurrence | 2         | —                   |
 | 4. Synthèse                    | 2, 3      | D1 Désirabilité     |
 | 5. Idéation                    | D1        | —                   |
 | 6. Valeur et modèle économique | 5         | D2 Viabilité        |

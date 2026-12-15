@@ -2,8 +2,9 @@
 
 | Version | Date       | Objet              |
 |---------|------------|--------------------|
-| 1.0     | 26-11-2026 | Version initiale   |
+| 1.0     | 27-10-2026 | Version initiale   |
 | 1.1     | 29-11-2026 | Définition des éléments hors périmètres  |
+| 1.2     | 15-12-2026 | Banc d'essai ajouté au périmètre comme preuve de concept |
 
 Ce document sert de référence commune à toutes les parties prenantes. Il synthétise l'espace du problème, les hypothèses initiales, le périmètre du projet et ce qui en est explicitement exclu. Il décrit une démarche, pas des résultats : aucune hypothèse n'y est considérée comme validée.
 
@@ -91,6 +92,7 @@ Le projet couvre :
 
 - le **cadrage** de la phase d'idéation et de conception : étapes nécessaires, leur utilité, les outils et méthodes associés, leur ordre et leurs dépendances ;
 - la **définition des analyses** à mener : étude de marché, recherche utilisateur, analyse concurrentielle ;
+- la réalisation d'une **preuve de concept** sur un banc d'essai indépendant (microcontrôleur ESP32 et sonde de température), décrit dans le dossier `05-prototype/`. Elle étaye l'étude de faisabilité technique et l'hypothèse H-T1 ;
 - l'élaboration d'une **feuille de route** de l'idéation et de la conception ;
 - la construction d'un **plan de management de projet** : planification, ressources humaines et matérielles, budget, risques, communication ;
 - la **stratégie de production et de livraison**, du cadrage jusqu'à la préparation de la commercialisation ;
@@ -108,4 +110,5 @@ Le projet couvre :
 | Mise à niveau des réfrigérateurs déjà vendus | L'ajout de modules connectés sur des appareils existants pose des contraintes techniques et de garantie trop éloignées du projet. |
 | Développement d'un écosystème domotique propre à l'entreprise | Le produit s'intègre aux écosystèmes existants du marché au lieu d'en créer un nouveau. |
 | Revente des données utilisateurs à des tiers | Cette pratique est contraire à la confiance attendue par les utilisateurs et expose l'entreprise à un risque réglementaire. |
+| Utilisation du banc d'essai comme base du produit final | Le banc d'essai sert uniquement à vérifier la faisabilité technique. L'électronique et le logiciel des modules connectés sont conçus après la décision go / no-go. |
 | Prise de la décision go / no-go | Le projet prépare la décision ; elle relève du conseil d'administration. |
