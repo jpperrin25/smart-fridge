@@ -11,12 +11,14 @@ Le banc d'essai technique est une expérimentation indépendante et limitée.
 
 ## 2. Architecture documentaire
 
-- `01-framing/` : cadrage, recherche et roadmap.
-- `02-pmp/` : pilotage, Gantt, ressources, budget et risques.
+- `01-cadrage/` : cadrage, recherche et feuille de route.
+- `02-plan-de-management/` : pilotage, Gantt, ressources, budget et risques.
 - `03-communication/` : communication interne et exécutive.
-- `04-reference/` : documents sources et références.
+- `04-references/` : documents sources et références.
 - `05-prototype/` : documentation du banc d'essai technique.
 - `06-validation/` : critères, revue finale et journal de décisions.
+
+Le classeur de planning de référence est `02-plan-de-management/gantt.xlsx` (version 2.12 au 15/12/2026); D4 est planifié le 18/12/2026 et n’est jamais automatique.
 
 Les documents transverses à la racine sont :
 - `README.md`
@@ -78,7 +80,8 @@ Les décisions Go/No-Go et les tâches conditionnelles à un Go nécessitent
 une validation humaine.
 
 Le prototype indépendant ne constitue pas une autorisation de construire
-le réfrigérateur connecté.
+le réfrigérateur connecté. Les phases 6–9 du Gantt sont conditionnelles à
+un Go explicite au jalon 5.11.
 
 ## 7. Prototype technique
 

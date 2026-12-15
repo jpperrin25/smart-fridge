@@ -3,8 +3,8 @@
 > Mémoire évolutive du pilotage du projet.
 
 ## État actuel
-- Statut : flux Linear–notes–Git en cours de configuration.
-- Dernière mise à jour : 2026-11-09.
+- Statut : projet et 54 tâches Gantt suivis dans Linear; complétude documentaire en revue. Les remotes en cache concordent au commit a0fd032; les têtes distantes en direct restent à vérifier.
+- Dernière mise à jour : 2026-12-15.
 
 ## Décisions de pilotage
 - Linear est la source de vérité des tâches et statuts ; le Gantt Excel reste la vue du planning.
@@ -13,9 +13,9 @@
 - Codex crée un commit local ciblé à la fin d’une unité cohérente, après revue ; aucun push automatique.
 
 ## Planning et jalons
-- Fenêtre du Gantt : 26/10/2026–20/12/2026.
-- Le modèle de 28 semaines a été comprimé en 8 semaines ; les durées et le périmètre restent à valider.
-- Le classeur adapté est copié dans `02-pmp/gantt.xlsx`.
+- Baseline Gantt V2.12 : 26/10/2026–17/12/2027; D4 fixé par HP-14 au 18/12/2026.
+- Le classeur comprend 54 tâches WBS, dix phases, les hypothèses HP-01 à HP-16 et les feuilles Gantt/Hypothèses/Versions.
+- Charge totale planifiée calculée : 1 417,64 j/h; disponibilité, capacité et affectations restent à confirmer. Phases 6–9 conditionnelles à Go explicite.
 
 ## Ressources et compétences
 - Équipe Linear : Jeanperrin25.
@@ -34,7 +34,7 @@
 
 ### 2026-11-09 — Initialisation Linear et du cycle de travail
 - Travail réalisé : création du projet `Smart Fridge` (P-JEA-1) avec dates et lien Notion ; création de JEA-5, passée à `In Progress` ; règles locales ajoutées aux consignes du dépôt ; Gantt adapté placé dans le dossier PMP.
-- Résultat : le projet et le suivi d’une première tâche sont en place. Les 37 tâches du Gantt ne sont pas importées en bloc ; un Loop de fond reste à configurer.
+- Résultat : le projet et le suivi d’une première tâche sont en place. Au 09/11, le Loop de fond restait à configurer et les tâches Gantt n’étaient pas importées; cette situation historique a été remplacée par l’alignement de 54 tickets le 15/12.
 - Documents concernés : `AGENTS.md`, `gantt.xlsx`, les trois fichiers de notes des pôles.
 - Références : [Projet P-JEA-1](https://linear.app/jeanperrin25/project/smart-fridge-d4abf4d269f8), [JEA-5](https://linear.app/jeanperrin25/issue/JEA-5/configurer-le-flux-de-travail-smart-fridge-entre-linear-notion-et-git), [Architecture Notion](https://app.notion.com/p/4137c14284a181b791d0d2dfe6bff9a8?pvs=204), [dépôt GitHub](https://github.com/EpitechMscProPromo2029/T-CEN-500-REN-5-1-smartFridgef-2).
 
@@ -60,3 +60,10 @@ Ouvrir une session Linear connectée et finaliser la configuration du Loop ; vé
 - Échéance projet : 20/12/2026.
 - Incohérence corrigée : le hook effectue bien un double push automatique
   après commit ; les pushes restent sans force.
+
+
+### 2026-12-15 — Alignement sur le Gantt v2.12 et revue PMP
+- Travail réalisé : les 54 tickets Gantt de Linear ont été alignés sur les titres, dates de fin, descriptions et dépendances du classeur joint; 11 fiches de parties prenantes PA-01 à PA-11 et le ticket plan PA-00 laissés inchangés.
+- Résultat : le jalon D4 est au 18/12/2026; les phases 6–9 restent conditionnelles. R15 demeure bloquant jusqu’à rebaseline/capacité et accord humain.
+- Livrables concernés : PMP maître, registre, budget, critères, communications, prototype et revue finale. Les propositions attendent revue humaine; aucun résultat de recherche ou de test n’est présumé.
+- Décision : le Gantt 2.12 est la baseline documentaire demandée; les pointeurs locaux `origin/main` et `school/main` concordent à a0fd032; un fetch direct des têtes distantes reste requis avant de déclarer la synchronisation serveur vérifiée.

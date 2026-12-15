@@ -4,7 +4,7 @@
 
 ## État actuel
 - Statut : règles de coordination en cours de définition.
-- Dernière mise à jour : 2026-11-09.
+- Dernière mise à jour : 2026-12-15.
 
 ## Décisions de communication
 - Les tâches et leur statut sont dans Linear ; les décisions durables restent dans Notion ; les versions de fichiers sont suivies par Git.
@@ -20,7 +20,7 @@
 - Public : board / sponsor.
 - Objectif : demander les décisions Go/No-Go.
 - Messages clés : à définir à partir des résultats validés des études.
-- Statut : non préparée.
+- Statut : proposition rédigée dans `communication-executive.md`; non envoyée et à faire valider.
 
 ## Points à faire valider
 - Périmètre et durée compressée du Gantt.
@@ -50,3 +50,9 @@ Valider les règles de coordination à deux avant d’activer les transitions se
 - Aucun Go/No-Go n'est annoncé par cette expérimentation.
 - Les décisions sensibles et les validations de jalons restent humaines.
 - Les documents sources et les hypothèses doivent être présentés comme tels.
+
+
+### 2026-12-15 — Préparation des supports v2.12
+- Communication interne et note exécutive préparées; elles ne sont pas envoyées.
+- D4 planifié le 18/12/2026; les communications 5.8/5.9 doivent être disponibles avant la séance.
+- Aucun résultat d’étude, montant approuvé ou décision Go/No-Go n’est annoncé.

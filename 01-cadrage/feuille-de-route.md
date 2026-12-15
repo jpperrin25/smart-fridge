@@ -36,7 +36,7 @@ Chaque niveau se termine par un **point de décision**. L'étape suivante ne dé
 | Pourquoi           | Partager une compréhension commune du problème, des objectifs et des rôles avant d'engager des ressources |
 | Objectif           | Valider le document de cadrage et l'organisation du projet                                                |
 | Outils et méthodes | Réunion de lancement, charte projet, cartographie des parties prenantes                                   |
-| Sorties            | [Document de cadrage](project-framing.md) validé, rôles attribués                                         |
+| Sorties            | [Document de cadrage](document-de-cadrage.md) validé, rôles attribués                                         |
 | Dépend de          | —                                                                                                         |
 
 ### Étape 2 - Étude de marché
@@ -45,7 +45,7 @@ Chaque niveau se termine par un **point de décision**. L'étape suivante ne dé
 | ------------------ | ------------------------------------------------------------------------------------------------------------- |
 | Pourquoi           | Mesurer l'attractivité du marché et désigner les segments sur lesquels portent les analyses suivantes        |
 | Objectif           | Identifier les segments prioritaires, les niveaux de prix pratiqués et les contraintes réglementaires         |
-| Outils et méthodes | Recherche documentaire, TAM / SAM / SOM, segmentation, PESTEL (voir le [plan de recherche](research-plan.md)) |
+| Outils et méthodes | Recherche documentaire, TAM / SAM / SOM, segmentation, PESTEL (voir le [plan de recherche](plan-de-recherche.md)) |
 | Sorties            | Segments prioritaires, fourchette de prix, contraintes réglementaires                                         |
 | Dépend de          | Étape 1                                                                                                       |
 

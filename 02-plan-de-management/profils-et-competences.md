@@ -5,9 +5,9 @@
 | 1.0     | 30-11-2026 | Version initiale |
 | 1.1     | 15-12-2026 | Alignement sur le Gantt V2 (version 2.12) : tâches et effectifs par profil, rubrique « Soft skills », rubrique « Collaborations » précisée, méthodes alignées sur le plan de recherche |
 
-Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge. Pour chaque profil, il précise la mission, les responsabilités, les compétences techniques, les soft skills, les tâches du [Gantt](gantt-V2.xlsx), les collaborations et la contribution à la réussite du projet.
+Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge. Pour chaque profil, il précise la mission, les responsabilités, les compétences techniques, les soft skills, les tâches du [Gantt](gantt.xlsx), les collaborations et la contribution à la réussite du projet.
 
-Les profils correspondent à des **fonctions professionnelles**, pas à des personnes nommées. Les ressources matérielles associées sont décrites dans la [liste des ressources](resource-list.md).
+Les profils correspondent à des **fonctions professionnelles**, pas à des personnes nommées. Les ressources matérielles associées sont décrites dans la [liste des ressources](liste-des-ressources.md).
 
 ---
 
@@ -49,7 +49,7 @@ Les profils sont mobilisés pour étudier le marché et les besoins des utilisat
 
 La faisabilité technique est vérifiée par une preuve de concept réalisée sur un banc d'essai indépendant (tâche 4.1). Le banc reproduit la chaîne **capteur → ESP32 → Wi-Fi → application → visualisation et alerte**. Le choix entre HTTP et MQTT y est arbitré.
 
-Le banc ne comporte aucun raccordement au secteur 230 V, au compresseur ou au circuit frigorifique d'un appareil réel. Son matériel est détaillé dans la [liste des ressources](resource-list.md).
+Le banc ne comporte aucun raccordement au secteur 230 V, au compresseur ou au circuit frigorifique d'un appareil réel. Son matériel est détaillé dans la [liste des ressources](liste-des-ressources.md).
 
 ### Après une décision favorable
 
@@ -892,9 +892,9 @@ L'effectif maximal correspond au nombre de personnes présentes en même temps s
 
 ## 6. Références
 
-- [Document de cadrage](../01-framing/project-framing.md)
-- [Plan de recherche](../01-framing/research-plan.md)
-- [Feuille de route](../01-framing/roadmap.md)
-- [Gantt](gantt-V2.xlsx)
-- [Liste des ressources](resource-list.md)
-- [Registre des risques](risk-register.md)
+- [Document de cadrage](../01-cadrage/document-de-cadrage.md)
+- [Plan de recherche](../01-cadrage/plan-de-recherche.md)
+- [Feuille de route](../01-cadrage/feuille-de-route.md)
+- [Gantt](gantt.xlsx)
+- [Liste des ressources](liste-des-ressources.md)
+- [Registre des risques](registre-des-risques.md)

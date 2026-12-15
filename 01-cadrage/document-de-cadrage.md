@@ -54,7 +54,7 @@ Elle n'a pas non plus de démarche établie pour initier ce type de projet.
 
 ## 3. Hypothèses initiales
 
-Les hypothèses ci-dessous constituent le point de départ du projet. Chacune devra être confirmée ou invalidée par les analyses décrites dans le [plan de recherche](research-plan.md).
+Les hypothèses ci-dessous constituent le point de départ du projet. Chacune devra être confirmée ou invalidée par les analyses décrites dans le [plan de recherche](plan-de-recherche.md).
 
 ### 3.1 Utilisateurs
 
@@ -102,7 +102,7 @@ Le projet couvre :
 ---
 
 ## 5. Hors périmètre
-  
+\
 | Élément exclu | Justification |
 |---------------|---------------|
 | Conception d'un nouveau réfrigérateur (groupe froid, cuve, isolation) | Le produit s'appuie sur une plateforme frigorifique existante de l'entreprise. Seuls les modules connectés sont conçus. |

@@ -5,7 +5,7 @@
 | 2.0     | 30-11-2026 | Version initiale : ressources par phase et par tâche |
 | 2.1     | 15-12-2026 | Refonte alignée sur le Gantt V2 (version 2.12) : effectifs, quantités, matériel du banc d'essai, prestations externes et délais d'obtention rattachés à des tâches |
 
-Ce document recense les ressources humaines, matérielles, logicielles et les prestations externes nécessaires au projet. Pour chaque ressource, il indique la quantité, la tâche du [Gantt](gantt-V2.xlsx) qui l'utilise et la manière de l'obtenir. Les coûts associés sont chiffrés dans la [proposition de budget](budget.md).
+Ce document recense les ressources humaines, matérielles, logicielles et les prestations externes nécessaires au projet. Pour chaque ressource, il indique la quantité, la tâche du [Gantt](gantt.xlsx) qui l'utilise et la manière de l'obtenir. Les coûts associés sont chiffrés dans la [proposition de budget](budget.md).
 
 Les ressources des phases 6 à 9 ne sont engagées qu'après une décision go favorable.
 
@@ -13,7 +13,7 @@ Les ressources des phases 6 à 9 ne sont engagées qu'après une décision go fa
 
 ## 1. Ressources humaines
 
-Les profils sont décrits dans le document [profils et compétences](profiles-and-skills.md). Le projet mobilise 25 personnes, dont 9 recrutées après la décision go / no-go.
+Les profils sont décrits dans le document [profils et compétences](profils-et-competences.md). Le projet mobilise 25 personnes, dont 9 recrutées après la décision go / no-go.
 
 | Profil | Effectif | Origine | Période de mobilisation |
 |---|---|---|---|
@@ -146,7 +146,7 @@ Le chef de projet tient cette liste à jour dans le cadre de la tâche 10.1. Ell
 - lorsqu'une personne est recrutée, remplacée ou indisponible ;
 - lorsqu'un fournisseur ou un prestataire est retenu ;
 - lorsque l'architecture technique (6.2) ou la nomenclature (6.4) est validée ;
-- lorsqu'un risque du [registre des risques](risk-register.md) modifie un besoin.
+- lorsqu'un risque du [registre des risques](registre-des-risques.md) modifie un besoin.
 
 Toute modification est reportée dans le Gantt et dans le budget.
 

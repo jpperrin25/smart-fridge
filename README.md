@@ -1,99 +1,41 @@
-# SMART FRIDGE
-## Étude de cadrage, faisabilité et viabilité — Epitech
+# Smart Fridge — Epitech
 
-**Projet pédagogique : FroidNova Électroménager**
+## Objet
 
-Smart Fridge vise à étudier l'opportunité de lancer un réfrigérateur connecté.
-L'objectif est de préparer une décision Go/No-Go à partir d'une analyse du
-besoin utilisateur, de la faisabilité technique et opérationnelle, des
-ressources, des coûts et des risques.
+Étude de cadrage, désirabilité, viabilité et faisabilité d’un réfrigérateur connecté pour l’entreprise pédagogique FroidNova Électroménager. Le projet prépare une décision humaine Go/No-Go; il ne vise pas la fabrication d’un réfrigérateur dans le périmètre actuel.
 
-> Le projet ne vise pas la fabrication d'un réfrigérateur réel.
-> Un banc d'essai technique indépendant est prévu pour vérifier une chaîne
-> limitée de mesure, transmission, visualisation et alerte de température.
+Une preuve de concept est documentée sur un banc indépendant ESP32/DS18B20 pour examiner mesure, transmission, affichage et alerte. Elle n’est pas une validation d’un appareil frigorifique, de la sécurité alimentaire, d’une conformité ou d’un produit industriel.
 
-## Objectifs du projet
-
-- Définir le problème, les hypothèses et le périmètre.
-- Préparer les recherches marché, utilisateurs et concurrence.
-- Étudier les options techniques et opérationnelles.
-- Structurer le PMP, le Gantt, les ressources, le budget et les risques.
-- Préparer les communications et la revue Go/No-Go.
-- Documenter une expérimentation technique indépendante et limitée.
-
-## Organisation du dépôt
+## Arborescence
 
 | Dossier | Contenu |
 |---|---|
-| `01-framing/` | Cadrage, plan de recherche, roadmap et notes |
-| `02-pmp/` | PMP, Gantt, profils, ressources, budget, risques |
-| `03-communication/` | Communications interne et exécutive |
-| `04-reference/` | Documents sources et références pédagogiques |
-| `05-prototype/` | Périmètre, matériel, architecture et tests du banc d'essai |
-| `06-validation/` | Critères d'acceptation, revue finale et décisions |
-
-Les fichiers racine `Plan-de-travail.md` et `Suivi-des-livrables.md`
-restent les documents transverses de référence.
+| `01-cadrage/` | Document de cadrage, plan de recherche, feuille de route. |
+| `02-plan-de-management/` | PMP maître, Gantt, profils, ressources, budget et risques. |
+| `03-communication/` | Supports de communication interne et exécutive; modèles non envoyés. |
+| `04-references/` | Sources, dossier de cadrage et plaquettes pédagogiques fictives. |
+| `05-prototype/` | Périmètre, matériel, architecture, plan de test et notes du banc. |
+| `06-validation/` | Critères d’acceptation, journal des décisions et revue finale. |
 
 ## Documents de référence
 
-- `04-reference/Smart_Fridge_Epitech_Cadrage_Complet_V1.pdf`
-  — dossier de cadrage complet, V1 du 26 octobre 2026.
-- `Smart_Fridge_Document_de_cadrage.pdf`
-  — synthèse de cadrage initiale.
-- `02-pmp/gantt.xlsx`
-  — planning de travail évolutif.
+- [`02-plan-de-management/gantt.xlsx`](02-plan-de-management/gantt.xlsx) — Gantt version 2.12 daté du 15/12/2026, fin planifiée le 17/12/2027 et D4 le 18/12/2026.
+- [`04-references/Smart_Fridge_Epitech_Cadrage_Complet_V1.pdf`](04-references/Smart_Fridge_Epitech_Cadrage_Complet_V1.pdf) — document de référence fourni.
+- [`04-references/sources.md`](04-references/sources.md) — sources de recherche.
+- `04-references/Plaquettes_fictives/` — supports fictifs, non contractuels; aucun prix n’est un devis.
 
-Le PDF de 35 pages doit être ajouté manuellement dans `04-reference/`.
-Ne pas remplacer le document d'une page existant.
+## Sources de suivi
 
-## Organisation du travail
+Notion conserve spécifications et décisions durables; Linear suit tâches, responsables, états et échéances; le classeur Gantt présente calendrier, charges et dépendances; Git versionne les documents. Les sources ne remplacent pas les unes les autres.
 
-| Outil | Responsabilité |
-|---|---|
-| Notion | Spécifications et décisions durables |
-| Linear | Tâches, responsables, statuts et échéances |
-| Gantt Excel | Vue de planification et dépendances |
-| GitHub | Fichiers, versions et historique |
+## Planning et décision
 
-Les deux dépôts distants configurés sont :
-- Dépôt personnel : `jpperrin25/smart-fridge`
-- Dépôt Epitech : `EpitechMscProPromo2029/T-CEN-500-REN-5-1-smartFridgef-2`
+Le Gantt comporte 54 tâches WBS en dix phases. Le total de charge planifiée est 1 417,64 j/h; disponibilité, affectations et tarifs restent à confirmer. Les phases 6–9 sont conditionnelles à D4. Le statut et les preuves sont dans Linear; les approbations humaines sont inscrites dans le [`journal des décisions`](06-validation/journal-des-decisions.md).
 
-Le hook `.githooks/post-commit` pousse la branche courante vers les deux
-remotes autorisés après un commit. Il vérifie leurs URL et n'utilise jamais
-de force push.
+## Prototype
 
-## Prototype technique indépendant
+Montage indépendant alimenté en USB basse tension seulement. Aucun raccordement à un appareil réel, au circuit froid, au compresseur ou au secteur 230 V. HTTP/MQTT reste à arbitrer. Les tests ne sont déclarés réussis qu’après exécution documentée.
 
-Le banc d'essai utilise comme référence :
-- ESP32 DevKit
-- Sonde DS18B20
-- Résistance 4,7 kΩ
-- Breadboard et câbles
-- Alimentation USB basse tension
-- LED ou buzzer recommandé
+## État documentaire
 
-Chaîne visée : sonde → ESP32 → Wi-Fi → application → visualisation et alerte.
-
-Le protocole HTTP ou MQTT reste à décider. Aucun raccordement au circuit
-frigorifique ou au secteur 230 V n'est prévu.
-
-## Planning et gouvernance
-
-- Fenêtre projet : 26/10/2026 au 20/12/2026.
-- Capacité habituelle déclarée : 4 h par personne et par semaine.
-- Plafond exceptionnel : 10 h par personne et par semaine, non constitutif
-  d'une charge normale.
-- Les estimations de charge restent à auditer et à confirmer.
-- Les décisions Go/No-Go et les phases conditionnelles exigent une
-  validation humaine.
-
-## Statut documentaire
-
-Ce dépôt contient des documents de travail évolutifs. Une hypothèse,
-une estimation ou une proposition ne constitue pas une validation.
-Les recherches prévues ne doivent pas être présentées comme des résultats
-déjà obtenus.
-
-Dernière consolidation documentaire : 09/11/2026.
+La version des documents en revue distingue fait, hypothèse, estimation, proposition et décision validée. Les recherches et essais non exécutés ne sont pas présentés comme des résultats. Les détails d’écarts et d’actions sont dans [`06-validation/revue-finale.md`](06-validation/revue-finale.md).

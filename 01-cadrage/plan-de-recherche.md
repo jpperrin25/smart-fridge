@@ -6,7 +6,7 @@
 | 1.1     | 30-11-2026 | Réduction du nombre de méthodes    |
 | 1.2     | 15-12-2026 | Analyse concurrentielle placée après l'étude de marché |
 
-Ce document décrit les analyses à mener pour confirmer ou invalider les hypothèses du [document de cadrage](project-framing.md). Pour chaque analyse, il précise l'objectif, les méthodes et les livrables attendus. Les analyses ne sont pas réalisées à ce stade.
+Ce document décrit les analyses à mener pour confirmer ou invalider les hypothèses du [document de cadrage](document-de-cadrage.md). Pour chaque analyse, il précise l'objectif, les méthodes et les livrables attendus. Les analyses ne sont pas réalisées à ce stade.
 
 ---
 
@@ -18,7 +18,7 @@ Ce document décrit les analyses à mener pour confirmer ou invalider les hypoth
 | Recherche utilisateur    | Le besoin est-il réel, et quels usages en découlent ?       | H-U1, H-U2, H-U3                       |
 | Analyse concurrentielle  | Quel espace de différenciation reste disponible ?           | H-M1, H-M2, H-T2                       |
 
-Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont traitées dans l'étude de faisabilité prévue par la [feuille de route](roadmap.md). Elles s'appuient sur les résultats de ces trois analyses.
+Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont traitées dans l'étude de faisabilité prévue par la [feuille de route](feuille-de-route.md). Elles s'appuient sur les résultats de ces trois analyses.
 
 ---
 
@@ -109,4 +109,4 @@ Les hypothèses techniques et opérationnelles (H-T1, H-T3, H-O1 à H-O3) sont t
 1. L'**étude de marché** est menée en premier. Elle identifie les segments prioritaires dont dépendent les deux autres analyses.
 2. La **recherche utilisateur** et l'**analyse concurrentielle** démarrent ensuite en parallèle. La recherche utilisateur cible les segments prioritaires. L'analyse concurrentielle compare les offres présentes sur ces mêmes segments.
 3. L'étude de marché et l'analyse concurrentielle sont confiées au même analyste marché. Les mener l'une après l'autre limite le nombre de ressources mobilisées sans allonger la phase de recherche, puisque l'analyse concurrentielle se termine avant la recherche utilisateur.
-4. Les résultats des trois analyses sont croisés dans une **synthèse de recherche**. Celle-ci alimente la proposition de valeur et l'étude de faisabilité décrites dans la [feuille de route](roadmap.md).
+4. Les résultats des trois analyses sont croisés dans une **synthèse de recherche**. Celle-ci alimente la proposition de valeur et l'étude de faisabilité décrites dans la [feuille de route](feuille-de-route.md).
