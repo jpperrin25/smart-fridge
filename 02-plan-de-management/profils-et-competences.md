@@ -4,8 +4,9 @@
 |---------|------------|-------|
 | 1.0     | 30-11-2026 | Version initiale |
 | 1.1     | 15-12-2026 | Alignement sur le Gantt V2 (version 2.12) : tâches et effectifs par profil, rubrique « Soft skills », rubrique « Collaborations » précisée, méthodes alignées sur le plan de recherche |
+| 1.2     | 16-12-2026 | Rubrique « Collaborations » supprimée ; alignement sur le Gantt 2.21 : arbitrages produit confiés au chef de projet après la décision go / no-go, levée des conditions de D1 et D2 (6.9), audit de sécurité avant certification (7.7), jalons budgétaires, banc d'essai étendu à l'identification des produits |
 
-Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge. Pour chaque profil, il précise la mission, les responsabilités, les compétences techniques, les soft skills, les tâches du [Gantt](gantt.xlsx), les collaborations et la contribution à la réussite du projet.
+Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge. Pour chaque profil, il précise la mission, les responsabilités, les compétences techniques, les soft skills, les tâches du [Gantt](gantt.xlsx) et la contribution à la réussite du projet.
 
 Les profils correspondent à des **fonctions professionnelles**, pas à des personnes nommées. Les ressources matérielles associées sont décrites dans la [liste des ressources](liste-des-ressources.md).
 
@@ -34,8 +35,8 @@ Conformément à l'hypothèse HP-10 du Gantt :
 
 Le sponsor et le conseil d'administration ne font pas partie des 17 profils opérationnels.
 
-- Le **sponsor** valide le cadrage (1.5), les points de décision D1 à D3 et les jalons « Prêt pour la production » (8.5) et « Prêt à commercialiser » (9.5).
-- Le **conseil d'administration** prend la décision go / no-go (D4, tâche 5.11).
+- Le **sponsor** valide le cadrage (1.5), les points de décision D1 à D3, la levée de leurs conditions (6.9), l'engagement de la commande de série (6.8) et les jalons « Prêt pour la production » (8.5) et « Prêt à commercialiser » (9.5).
+- Le **conseil d'administration** prend la décision go / no-go (D4, tâche 5.11) et débloque le budget (5.12).
 
 ---
 
@@ -47,7 +48,7 @@ Les profils sont mobilisés pour étudier le marché et les besoins des utilisat
 
 ### Banc d'essai
 
-La faisabilité technique est vérifiée par une preuve de concept réalisée sur un banc d'essai indépendant (tâche 4.1). Le banc reproduit la chaîne **capteur → ESP32 → Wi-Fi → application → visualisation et alerte**. Le choix entre HTTP et MQTT y est arbitré.
+La faisabilité technique est vérifiée par une preuve de concept réalisée sur un banc d'essai indépendant (tâche 4.1). Le banc reproduit deux chaînes : **capteur de température → ESP32 → Wi-Fi → application → alerte**, et **lecture du code-barres → ESP32 → catalogue Open Food Facts → application**. La seconde mesure le taux d'identification des produits fixé pour la décision D3. Le choix entre HTTP et MQTT y est arbitré.
 
 Le banc ne comporte aucun raccordement au secteur 230 V, au compresseur ou au circuit frigorifique d'un appareil réel. Son matériel est détaillé dans la [liste des ressources](liste-des-ressources.md).
 
@@ -76,6 +77,7 @@ Piloter le projet dans ses dimensions organisationnelles, humaines, temporelles 
 - Préparer les points de décision.
 - Assurer la communication interne et exécutive.
 - Piloter le recrutement de l'équipe de développement.
+- Arbitrer les fonctionnalités pendant le développement et la bêta, après la décision go / no-go.
 - Maintenir le PMP à jour.
 
 #### Compétences techniques
@@ -92,7 +94,7 @@ Piloter le projet dans ses dimensions organisationnelles, humaines, temporelles 
 - Animation d'équipe.
 - Communication structurée.
 - Capacité de synthèse.
-- Prise de décision.
+- Prise de décision et arbitrage.
 
 #### Tâches du Gantt
 
@@ -110,12 +112,6 @@ Piloter le projet dans ses dimensions organisationnelles, humaines, temporelles 
 - 6.5 — Communication interne : lancement du développement.
 - 9.4 — Réserve pour imprévus (arbitrage de son utilisation).
 - 10.1 — Suivi, comités de pilotage, revue des risques et mise à jour du PMP.
-
-#### Collaborations
-
-- **Sponsor et conseil d'administration** : présentation des dossiers de décision D1 à D4 et des jalons.
-- **Product manager** : arbitrage entre périmètre, délais et budget ; revue qualité des livrables (5.10).
-- **Ensemble des profils** : suivi de l'avancement et remontée des risques en comité de pilotage (10.1).
 
 #### Contribution à la réussite
 
@@ -163,13 +159,6 @@ Garantir la cohérence entre les besoins des utilisateurs, la proposition de val
 - 5.5 — Registre des risques.
 - 5.10 — Revue qualité des livrables.
 
-#### Collaborations
-
-- **Analyste marché** : segments, prix et prévisions de ventes pour le modèle économique (3.2).
-- **UX researcher et UX/UI designer** : choix des concepts en atelier d'idéation (3.1).
-- **Architecte IoT** : faisabilité technique des fonctionnalités retenues dans le MVP (5.1).
-- **Chef de projet** : risques et budget (5.5, 5.6), revue qualité (5.10).
-
 #### Contribution à la réussite
 
 Maintenir un produit utile et réalisable, en évitant la dispersion fonctionnelle.
@@ -178,7 +167,7 @@ Maintenir un produit utile et réalisable, en évitant la dispersion fonctionnel
 
 ### 3.3 Analyste marché
 
-**Pôle :** Études et expérience utilisateur · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 2 et 3
+**Pôle :** Études et expérience utilisateur · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 2, 3 et 6
 
 #### Mission
 
@@ -191,6 +180,7 @@ Analyser l'environnement commercial du projet afin d'évaluer son potentiel, son
 - Analyser les offres concurrentes et leur positionnement tarifaire.
 - Croiser les résultats des analyses dans la synthèse de recherche.
 - Fournir les hypothèses de prix et de volumes du modèle économique.
+- Calculer la marge unitaire et le point mort avec les offres fournisseurs, pour lever les conditions de D1 et D2.
 
 #### Compétences techniques
 
@@ -199,6 +189,7 @@ Analyser l'environnement commercial du projet afin d'évaluer son potentiel, son
 - Analyse PESTEL.
 - Benchmark, cartographie de positionnement et SWOT.
 - Analyse de données quantitatives.
+- Calcul de marge et de point mort.
 
 #### Soft skills
 
@@ -213,11 +204,7 @@ Analyser l'environnement commercial du projet afin d'évaluer son potentiel, son
 - 2.2 — Analyse concurrentielle.
 - 2.4 — Synthèse de recherche et opportunités.
 - 3.2 — Proposition de valeur et modèle économique.
-
-#### Collaborations
-
-- **UX researcher** : transmission des segments prioritaires qui orientent la recherche utilisateur (2.1 → 2.3) ; rédaction commune de la synthèse (2.4).
-- **Product manager** : hypothèses de prix et de volumes du modèle économique (3.2).
+- 6.9 — Levée des conditions de D1 et D2.
 
 #### Contribution à la réussite
 
@@ -227,7 +214,7 @@ Vérifier que le projet répond à une opportunité de marché réelle.
 
 ### 3.4 UX researcher
 
-**Pôle :** Études et expérience utilisateur · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 2, 3 et 7
+**Pôle :** Études et expérience utilisateur · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 2, 3, 6 et 7
 
 #### Mission
 
@@ -239,6 +226,7 @@ Comprendre les usages, les attentes et les réticences des utilisateurs afin de 
 - Conduire les entretiens et diffuser le questionnaire, avec l'appui du panel externe.
 - Analyser les retours qualitatifs et quantitatifs.
 - Construire les personas et prioriser les fonctionnalités.
+- Mener la recherche auprès des foyers qui lève la condition de D1, avant l'engagement de la commande de série.
 - Conduire les tests utilisateurs en bêta.
 
 #### Compétences techniques
@@ -260,13 +248,8 @@ Comprendre les usages, les attentes et les réticences des utilisateurs afin de 
 - 2.3 — Recherche utilisateur.
 - 2.4 — Synthèse de recherche et opportunités.
 - 3.1 — Ateliers d'idéation.
+- 6.9 — Levée des conditions de D1 et D2.
 - 7.6 — Tests utilisateurs en bêta.
-
-#### Collaborations
-
-- **Analyste marché** : segments prioritaires reçus (2.1) et synthèse commune (2.4).
-- **UX/UI designer et product manager** : personas et besoins prioritaires apportés aux ateliers d'idéation (3.1).
-- **Ingénieur QA** : passage des prototypes validés en tests système à la bêta (7.5 → 7.6).
 
 #### Contribution à la réussite
 
@@ -307,11 +290,6 @@ Traduire les besoins identifiés en parcours et en interfaces cohérents, compr�
 
 - 3.1 — Ateliers d'idéation.
 - 6.3 — Design UX/UI de l'application.
-
-#### Collaborations
-
-- **UX researcher et product manager** : sélection des concepts en atelier (3.1).
-- **Développeurs mobiles** : remise des maquettes et du design system avant le développement (6.3 → 7.3).
 
 #### Contribution à la réussite
 
@@ -358,12 +336,6 @@ Définir l'architecture technique de la solution connectée et vérifier la fais
 - 6.2 — Architecture système.
 - 6.6 — Mise en place des environnements de développement et de l'infrastructure cloud.
 
-#### Collaborations
-
-- **Ingénieurs électroniques** : réalisation du banc d'essai (4.1) puis conception électronique à partir de l'architecture (6.2 → 6.4).
-- **Expert cybersécurité, acheteur et ingénieur industrialisation** : consolidation des quatre volets de faisabilité dans le rapport (4.5).
-- **Développeurs** : remise de l'architecture et des environnements avant le développement (6.2, 6.6 → 7.1 à 7.3).
-
 #### Contribution à la réussite
 
 Garantir la cohérence technique de la solution et limiter les risques d'intégration.
@@ -380,7 +352,7 @@ Concevoir et valider l'électronique de la solution, du banc d'essai jusqu'aux p
 
 #### Responsabilités
 
-- Câbler le banc d'essai et contrôler la lecture de la température.
+- Câbler le banc d'essai et contrôler la lecture de la température et des codes-barres.
 - Choisir les composants et vérifier leurs caractéristiques électriques.
 - Concevoir les schémas et l'intégration mécanique dans le réfrigérateur.
 - Assembler et valider les prototypes physiques.
@@ -404,13 +376,6 @@ Concevoir et valider l'électronique de la solution, du banc d'essai jusqu'aux p
 - 4.1 — Étude technique et preuve de concept (banc d'essai).
 - 6.4 — Conception électronique et intégration mécanique.
 - 7.4 — Prototypes physiques.
-
-#### Collaborations
-
-- **Architecte IoT** : validation de la chaîne du banc d'essai (4.1) et respect de l'architecture (6.4).
-- **Acheteur** : nomenclature des composants à commander (6.4 → 6.7).
-- **Développeurs embarqués** : mise au point du firmware sur les cartes (7.1, 7.4).
-- **Ingénieurs industrialisation** : transmission des prototypes pour adapter la ligne de production (7.4 → 8.2).
 
 #### Contribution à la réussite
 
@@ -452,12 +417,6 @@ Identifier les fournisseurs, sécuriser les approvisionnements en composants et 
 - 4.2 — Consultation des fournisseurs de composants.
 - 6.7 — Commande et réception des composants des prototypes.
 - 8.3 — Commande et réception des composants de présérie et de série initiale.
-
-#### Collaborations
-
-- **Architecte IoT** : coûts et disponibilité des composants pour le rapport de faisabilité (4.2 → 4.5).
-- **Ingénieurs électroniques** : nomenclature des prototypes (6.4 → 6.7).
-- **Ingénieurs industrialisation** : volumes de présérie et de série initiale (8.3 → 8.4, 9.3).
 
 #### Contribution à la réussite
 
@@ -501,13 +460,6 @@ Préparer l'intégration industrielle des modules connectés sur la plateforme f
 - 8.4 — Présérie.
 - 9.3 — Production série initiale et logistique.
 
-#### Collaborations
-
-- **Architecte IoT** : contraintes de production pour le rapport de faisabilité (4.3 → 4.5).
-- **Ingénieurs électroniques** : prototypes servant de référence à l'outillage (7.4 → 8.2).
-- **Acheteur** : réception des composants de présérie (8.3 → 8.4).
-- **Responsable support** : retours de la présérie utilisés pour former le service après-vente (8.4 → 9.2).
-
 #### Contribution à la réussite
 
 Vérifier que le produit peut être fabriqué dans des conditions industrielles réalistes.
@@ -516,7 +468,7 @@ Vérifier que le produit peut être fabriqué dans des conditions industrielles 
 
 ### 3.10 Expert cybersécurité
 
-**Pôle :** Architecture et ingénierie · **Effectif :** 1 · **Origine :** interne · **Intervention :** phase 4
+**Pôle :** Architecture et ingénierie · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 4 et 7
 
 #### Mission
 
@@ -528,6 +480,7 @@ Vérifier que le produit peut être fabriqué dans des conditions industrielles 
 - Définir les exigences d'authentification, de chiffrement et de contrôle d'accès.
 - Conduire l'analyse de conformité RGPD.
 - Formuler des recommandations pour l'architecture système.
+- Auditer la sécurité du système intégré avant la certification, au regard des exigences de cybersécurité des équipements radio.
 
 #### Compétences techniques
 
@@ -536,6 +489,7 @@ Vérifier que le produit peut être fabriqué dans des conditions industrielles 
 - Chiffrement et gestion des accès.
 - Analyse de risques.
 - RGPD.
+- Audit de sécurité et tests d'intrusion.
 
 #### Soft skills
 
@@ -546,10 +500,7 @@ Vérifier que le produit peut être fabriqué dans des conditions industrielles 
 #### Tâches du Gantt
 
 - 4.4 — Analyse sécurité et conformité RGPD.
-
-#### Collaborations
-
-- **Architecte IoT** : exigences de sécurité intégrées au rapport de faisabilité (4.4 → 4.5) puis à l'architecture système (6.2).
+- 7.7 — Audit de sécurité avant certification.
 
 #### Contribution à la réussite
 
@@ -589,11 +540,6 @@ Obtenir les certifications réglementaires nécessaires à la mise sur le march�
 
 - 8.1 — Certifications (CE, équipements radio, sécurité électrique).
 
-#### Collaborations
-
-- **Ingénieurs QA** : prototypes validés en tests système, envoyés au laboratoire (7.5 → 8.1).
-- **Laboratoire de certification externe** : planification et suivi des essais.
-
 #### Contribution à la réussite
 
 Démontrer la conformité du produit avant sa commercialisation.
@@ -632,12 +578,6 @@ Développer le firmware qui collecte, traite et transmet les données des capteu
 
 - 7.1 — Firmware embarqué.
 
-#### Collaborations
-
-- **Ingénieurs électroniques** : mise au point du firmware sur les prototypes (7.4).
-- **Développeurs backend** : format des données échangées avec le cloud (7.2).
-- **Ingénieurs QA** : correction des anomalies relevées en tests système (7.5).
-
 #### Contribution à la réussite
 
 Assurer une collecte et une transmission fiables des données.
@@ -675,11 +615,6 @@ Développer les services cloud qui reçoivent, stockent et mettent à dispositio
 #### Tâches du Gantt
 
 - 7.2 — Backend cloud et API.
-
-#### Collaborations
-
-- **Développeurs embarqués et mobiles** : contrats d'API partagés (7.1, 7.3).
-- **Ingénieurs QA** : correction des anomalies relevées en tests système (7.5).
 
 #### Contribution à la réussite
 
@@ -720,12 +655,6 @@ Développer l'application qui permet aux utilisateurs de consulter l'inventaire,
 
 - 7.3 — Application mobile.
 
-#### Collaborations
-
-- **UX/UI designer** : maquettes et design system (6.3).
-- **Développeurs backend** : contrats d'API (7.2).
-- **Ingénieurs QA** : correction des anomalies relevées en tests système (7.5).
-
 #### Contribution à la réussite
 
 Donner aux utilisateurs un accès simple aux fonctionnalités du produit.
@@ -763,12 +692,6 @@ Vérifier que le produit intégré répond aux exigences du cahier des charges a
 
 - 7.5 — Intégration et tests système.
 
-#### Collaborations
-
-- **Développeurs** : remontée et suivi des anomalies (7.1 à 7.3).
-- **UX researcher** : prototypes validés transmis pour la bêta (7.5 → 7.6).
-- **Ingénieur conformité** : prototypes validés transmis au laboratoire (7.5 → 8.1).
-
 #### Contribution à la réussite
 
 Réduire les défauts et fiabiliser le produit avant sa mise entre les mains des utilisateurs.
@@ -805,11 +728,6 @@ Définir la stratégie de mise sur le marché et le positionnement commercial du
 #### Tâches du Gantt
 
 - 9.1 — Stratégie de lancement (prix, canaux, marketing).
-
-#### Collaborations
-
-- **UX researcher** : enseignements de la bêta (7.6 → 9.1).
-- **Responsable support** : cohérence entre les promesses commerciales et le service après-vente (9.1, 9.2).
 
 #### Contribution à la réussite
 
@@ -850,11 +768,6 @@ Préparer l'assistance aux utilisateurs et le service après-vente avant la mise
 
 - 9.2 — Formation du service après-vente et du support.
 
-#### Collaborations
-
-- **Ingénieurs industrialisation** : défauts relevés en présérie, intégrés aux procédures de diagnostic (8.4 → 9.2).
-- **Responsable marketing** : cohérence entre l'offre commerciale et le support (9.1).
-
 #### Contribution à la réussite
 
 Assurer un accompagnement fiable des utilisateurs dès la commercialisation.
@@ -870,8 +783,8 @@ Assurer un accompagnement fiable des utilisateurs dès la commercialisation.
 | 3. Idéation et modèle économique | UX/UI designer, Product manager, UX researcher, Analyste marché | 3 | Prévue |
 | 4. Étude de faisabilité | Architecte IoT, Ingénieur électronique, Acheteur, Ingénieur industrialisation, Expert cybersécurité | 5 | Prévue |
 | 5. PMP et décision | Product manager, Architecte IoT, Chef de projet | 2 | Prévue |
-| 6. Conception détaillée | Chef de projet, Architecte IoT, UX/UI designer, Ingénieurs électroniques, Acheteur | 5 | Conditionnelle |
-| 7. Développement | Développeurs embarqués, backend et mobiles, Ingénieurs électroniques, Ingénieurs QA, UX researcher | 8 | Conditionnelle |
+| 6. Conception détaillée | Chef de projet, Architecte IoT, UX/UI designer, Ingénieurs électroniques, Acheteur, UX researcher, Analyste marché | 7 | Conditionnelle |
+| 7. Développement | Développeurs embarqués, backend et mobiles, Ingénieurs électroniques, Ingénieurs QA, Expert cybersécurité, UX researcher | 8 | Conditionnelle |
 | 8. Certification et industrialisation | Ingénieur conformité, Ingénieurs industrialisation, Acheteur | 4 | Conditionnelle |
 | 9. Préparation de la commercialisation | Responsable marketing, Responsable support, Ingénieurs industrialisation | 4 | Conditionnelle |
 | 10. Pilotage | Chef de projet | 1 | Transversale |
