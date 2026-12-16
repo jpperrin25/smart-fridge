@@ -102,7 +102,7 @@ Le projet couvre :
 ---
 
 ## 5. Hors périmètre
-\
+
 | Élément exclu | Justification |
 |---------------|---------------|
 | Conception d'un nouveau réfrigérateur (groupe froid, cuve, isolation) | Le produit s'appuie sur une plateforme frigorifique existante de l'entreprise. Seuls les modules connectés sont conçus. |
