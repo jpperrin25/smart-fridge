@@ -2,40 +2,41 @@
 
 ## Objet
 
-Étude de cadrage, désirabilité, viabilité et faisabilité d’un réfrigérateur connecté pour l’entreprise pédagogique FroidNova Électroménager. Le projet prépare une décision humaine Go/No-Go; il ne vise pas la fabrication d’un réfrigérateur dans le périmètre actuel.
-
-Une preuve de concept est documentée sur un banc indépendant ESP32/DS18B20 pour examiner mesure, transmission, affichage et alerte. Elle n’est pas une validation d’un appareil frigorifique, de la sécurité alimentaire, d’une conformité ou d’un produit industriel.
+Cadrage et planification du lancement d'un réfrigérateur connecté pour l'entreprise fictive FroidNova Électroménager. Le projet définit les étapes, les ressources, le budget et les risques nécessaires pour préparer la décision go / no-go du conseil d'administration ; il ne réalise ni les études ni le produit.
 
 ## Arborescence
 
 | Dossier | Contenu |
 |---|---|
-| `01-cadrage/` | Document de cadrage, plan de recherche, feuille de route. |
-| `02-plan-de-management/` | PMP maître, Gantt, profils, ressources, budget et risques. |
-| `03-communication/` | Supports de communication interne et exécutive; modèles non envoyés. |
-| `04-references/` | Sources, dossier de cadrage et plaquettes pédagogiques fictives. |
-| `05-prototype/` | Périmètre, matériel, architecture, plan de test et notes du banc. |
-| `06-validation/` | Critères d’acceptation, journal des décisions et revue finale. |
+| `01-cadrage/` | Document de cadrage, plan de recherche, feuille de route, synthèse de recherche |
+| `02-plan-de-management/` | PMP maître, Gantt, profils et compétences, liste des ressources, budget, registre des risques |
+| `03-communication/` | Communication interne et communication exécutive |
+| `04-references/` | Sujet, sources et supports de référence |
 
-## Documents de référence
+## Livrables
 
-- [`02-plan-de-management/gantt.xlsx`](02-plan-de-management/gantt.xlsx) — Gantt version 2.12 daté du 15/12/2026, fin planifiée le 17/12/2027 et D4 le 18/12/2026.
-- [`04-references/Smart_Fridge_Epitech_Cadrage_Complet_V1.pdf`](04-references/Smart_Fridge_Epitech_Cadrage_Complet_V1.pdf) — document de référence fourni.
-- [`04-references/sources.md`](04-references/sources.md) — sources de recherche.
-- `04-references/Plaquettes_fictives/` — supports fictifs, non contractuels; aucun prix n’est un devis.
+| Livrable | Document |
+|---|---|
+| Document de cadrage | [`01-cadrage/document-de-cadrage.md`](01-cadrage/document-de-cadrage.md) |
+| Plan de recherche | [`01-cadrage/plan-de-recherche.md`](01-cadrage/plan-de-recherche.md) |
+| Feuille de route | [`01-cadrage/feuille-de-route.md`](01-cadrage/feuille-de-route.md) |
+| Plan de management de projet (document maître) | [`02-plan-de-management/pmp-maitre.md`](02-plan-de-management/pmp-maitre.md) |
+| Diagramme de Gantt | [`02-plan-de-management/gantt.xlsx`](02-plan-de-management/gantt.xlsx) |
+| Profils et compétences | [`02-plan-de-management/profils-et-competences.md`](02-plan-de-management/profils-et-competences.md) |
+| Liste des ressources | [`02-plan-de-management/liste-des-ressources.md`](02-plan-de-management/liste-des-ressources.md) |
+| Proposition de budget | [`02-plan-de-management/budget.md`](02-plan-de-management/budget.md) |
+| Registre des risques | [`02-plan-de-management/registre-des-risques.md`](02-plan-de-management/registre-des-risques.md) |
+| Communication interne | [`03-communication/communication-interne.md`](03-communication/communication-interne.md) |
+| Communication exécutive | [`03-communication/communication-executive.md`](03-communication/communication-executive.md) |
 
-## Sources de suivi
+La [synthèse de recherche](01-cadrage/synthese-recherche/synthese-de-recherche.md) complète le cadrage : elle exploite des sources publiques pour préparer la décision D1, sans remplacer la recherche auprès des foyers.
 
-Notion conserve spécifications et décisions durables; Linear suit tâches, responsables, états et échéances; le classeur Gantt présente calendrier, charges et dépendances; Git versionne les documents. Les sources ne remplacent pas les unes les autres.
+## Lecture du planning
 
-## Planning et décision
+Le Gantt planifie le projet de l'entreprise, du 26/10/2026 au 17/12/2027, avec une décision go / no-go le 18/12/2026. Les effectifs, les ETP et la charge de 1 455,64 jours-homme décrivent l'équipe de 25 personnes de l'entreprise qui mènerait le projet, et non le groupe du projet smart fridge qui rédige les livrables.
 
-Le Gantt comporte 54 tâches WBS en dix phases. Le total de charge planifiée est 1 417,64 j/h; disponibilité, affectations et tarifs restent à confirmer. Les phases 6–9 sont conditionnelles à D4. Le statut et les preuves sont dans Linear; les approbations humaines sont inscrites dans le [`journal des décisions`](06-validation/journal-des-decisions.md).
+## Traçabilité
 
-## Prototype
-
-Montage indépendant alimenté en USB basse tension seulement. Aucun raccordement à un appareil réel, au circuit froid, au compresseur ou au secteur 230 V. HTTP/MQTT reste à arbitrer. Les tests ne sont déclarés réussis qu’après exécution documentée.
-
-## État documentaire
-
-La version des documents en revue distingue fait, hypothèse, estimation, proposition et décision validée. Les recherches et essais non exécutés ne sont pas présentés comme des résultats. Les détails d’écarts et d’actions sont dans [`06-validation/revue-finale.md`](06-validation/revue-finale.md).
+- Chaque document comporte un tableau de versions qui décrit l'objet de chaque modification.
+- Le Gantt dispose d'un onglet « Versions » et d'un onglet « Hypothèses ».
+- Chaque modification de document fait l'objet d'un commit dédié, avec un message en français.
