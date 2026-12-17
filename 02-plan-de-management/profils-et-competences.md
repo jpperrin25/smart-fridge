@@ -6,6 +6,7 @@
 | 1.1     | 15-12-2026 | Alignement sur le Gantt V2 (version 2.12) : tâches et effectifs par profil, rubrique « Soft skills », rubrique « Collaborations » précisée, méthodes alignées sur le plan de recherche |
 | 1.2     | 16-12-2026 | Rubrique « Collaborations » supprimée ; alignement sur le Gantt 2.21 : arbitrages produit confiés au chef de projet après la décision go / no-go, levée des conditions de D1 et D2 (6.9), audit de sécurité avant certification (7.7), jalons budgétaires, banc d'essai étendu à l'identification des produits |
 | 1.3     | 17-12-2026 | Profils alignés sur les parties prenantes du document de cadrage : acheteur supply chain, responsable marketing et commercial, sponsor membre de la Direction générale |
+| 1.4     | 17-12-2026 | Compétences de l'analyste marché alignées sur le plan de recherche 1.3 (SWOT retiré) |
 
 Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge. Pour chaque profil, il précise la mission, les responsabilités, les compétences techniques, les soft skills, les tâches du [Gantt](gantt.xlsx) et la contribution à la réussite du projet.
 
@@ -188,7 +189,7 @@ Analyser l'environnement commercial du projet afin d'évaluer son potentiel, son
 - Recherche documentaire et veille sectorielle.
 - Estimation TAM / SAM / SOM et segmentation.
 - Analyse PESTEL.
-- Benchmark, cartographie de positionnement et SWOT.
+- Benchmark et cartographie de positionnement.
 - Analyse de données quantitatives.
 - Calcul de marge et de point mort.
 
