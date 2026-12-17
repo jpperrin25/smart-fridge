@@ -93,7 +93,7 @@ Charge par profil issue du Gantt (en jours-homme). La charge d'une tâche confi�
 | Banc de test de fin de ligne | 1 | 30 000 € | *Hypothèse*, à confirmer par l'audit industriel (4.3) |
 | Composants de présérie | 100 × 85 € | 8 500 € | Nomenclature unitaire de série ci-dessous |
 
-**Nomenclature unitaire de série (85 €)** : module microcontrôleur Wi-Fi 9 € (environ 10 $, [Waveshare](https://www.waveshare.com/product/esp32-related/displays/lcd-mipi.htm?dir=asc&mode=list)), écran tactile 7 pouces 38 € (41 $, [Waveshare](https://www.waveshare.com/product/esp32-related/displays.htm?dir=desc&p=1)), caméra 10 €, capteurs 5 €, carte électronique 8 €, alimentation et pièces mécaniques 15 € (*hypothèses*). Les prix publics des distributeurs sont un plafond : ils baissent avec les volumes et seront remplacés par les offres des fournisseurs (4.2).
+**Nomenclature unitaire de série (85 €)** : module microcontrôleur Wi-Fi 9 €, écran tactile 7 pouces 38 €, caméra 10 €, capteurs 5 €, carte électronique 8 €, alimentation et pièces mécaniques 15 € (*hypothèses*). Les prix publics des distributeurs sont un plafond : ils baissent avec les volumes et seront remplacés par les offres des fournisseurs (4.2).
 
 ---
 
