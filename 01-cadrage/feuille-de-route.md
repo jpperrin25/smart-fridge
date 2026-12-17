@@ -5,6 +5,7 @@
 | 1.0     | 28-10-2026 | Version initiale |
 | 1.1     | 15-12-2026 | Analyse concurrentielle placée après l'étude de marché, en parallèle de la recherche utilisateur |
 | 1.2     | 16-12-2026 | Seuils chiffrés ajoutés aux points de décision D1 à D4, avec l'origine de chaque seuil ; décision sous condition définie ; dates des points de décision reportées depuis le Gantt |
+| 1.3     | 17-12-2026 | Méthodes alignées sur le plan de recherche 1.3 : doublons retirés, renvoi au plan de recherche pour l'étude de faisabilité |
 
 Ce document décrit les étapes clés de la phase d'idéation et de conception, leur ordre et leurs dépendances. Il indique ce qui doit être clarifié avant tout développement, ce qui doit être validé en premier, et pourquoi.
 
@@ -58,7 +59,7 @@ Chaque niveau se termine par un **point de décision**, avec des seuils chiffré
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Pourquoi           | Vérifier que le besoin existe auprès des utilisateurs réels et mesurer l'espace disponible face aux concurrents sur les segments prioritaires          |
 | Objectif           | Comprendre les usages, les attentes et les réticences des segments prioritaires, et identifier les axes de différenciation                            |
-| Outils et méthodes | Recherche utilisateur : entretiens semi-directifs, questionnaire en ligne, personas, priorisation MoSCoW. Analyse concurrentielle : benchmark, analyse des avis clients, cartographie de positionnement, SWOT |
+| Outils et méthodes | Recherche utilisateur : entretiens semi-directifs, questionnaire en ligne, personas, priorisation MoSCoW. Analyse concurrentielle : benchmark, cartographie de positionnement |
 | Sorties            | Personas, fonctionnalités priorisées, besoins validés ou invalidés, carte de positionnement                                                           |
 | Dépend de          | Étape 2 (segments prioritaires)                                                                                                                       |
 
@@ -124,7 +125,7 @@ Si au moins un concept réunit les trois conditions, le projet passe à l'étude
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Pourquoi           | Vérifier que l'entreprise peut concevoir, produire, sécuriser et maintenir le produit                                                                                      |
 | Objectif           | Évaluer les technologies, la capacité industrielle, les fournisseurs, la sécurité et le support                                                                            |
-| Outils et méthodes | Évaluation du niveau de maturité technologique (TRL), preuve de concept, consultation de fournisseurs, audit de capacité industrielle, analyse de risques sécurité et RGPD |
+| Outils et méthodes | Preuve de concept avec évaluation du niveau de maturité technologique (TRL), consultation de fournisseurs, audit de capacité industrielle, analyse de risques sécurité et RGPD (voir le [plan de recherche](plan-de-recherche.md)) |
 | Sorties            | Rapport de faisabilité, architecture de principe, contraintes de production et de support                                                                                  |
 | Dépend de          | D2                                                                                                                                                                         |
 
