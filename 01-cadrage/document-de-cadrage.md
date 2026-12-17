@@ -5,6 +5,7 @@
 | 1.0     | 27-10-2026 | Version initiale   |
 | 1.1     | 29-11-2026 | Définition des éléments hors périmètres  |
 | 1.2     | 15-12-2026 | Banc d'essai ajouté au périmètre comme preuve de concept |
+| 1.3     | 17-12-2026 | Preuve de concept ramenée à la définition de la démarche de validation technique ; réalisation des études et de la preuve de concept placée hors périmètre ; renvoi vers le Gantt et le PMP pour la stratégie de production et de livraison |
 
 Ce document sert de référence commune à toutes les parties prenantes. Il synthétise l'espace du problème, les hypothèses initiales, le périmètre du projet et ce qui en est explicitement exclu. Il décrit une démarche, pas des résultats : aucune hypothèse n'y est considérée comme validée.
 
@@ -92,10 +93,10 @@ Le projet couvre :
 
 - le **cadrage** de la phase d'idéation et de conception : étapes nécessaires, leur utilité, les outils et méthodes associés, leur ordre et leurs dépendances ;
 - la **définition des analyses** à mener : étude de marché, recherche utilisateur, analyse concurrentielle ;
-- la réalisation d'une **preuve de concept** sur un banc d'essai indépendant (microcontrôleur ESP32 et sonde de température), décrit dans le dossier `05-prototype/`. Elle étaye l'étude de faisabilité technique et l'hypothèse H-T1 ;
+- la définition de la **démarche de validation de la faisabilité technique** : preuve de concept sur banc d'essai, ressources nécessaires et seuils de la décision D3, décrits dans la [feuille de route](feuille-de-route.md) ;
 - l'élaboration d'une **feuille de route** de l'idéation et de la conception ;
 - la construction d'un **plan de management de projet** : planification, ressources humaines et matérielles, budget, risques, communication ;
-- la **stratégie de production et de livraison**, du cadrage jusqu'à la préparation de la commercialisation ;
+- la **stratégie de production et de livraison**, du cadrage jusqu'à la préparation de la commercialisation, planifiée dans le [Gantt](../02-plan-de-management/gantt.xlsx) (phases 6 à 9) et décrite dans le [plan de management de projet](../02-plan-de-management/pmp-maitre.md) ;
 - la **communication** vers l'équipe projet et vers le conseil d'administration ;
 - la préparation des éléments nécessaires à la **décision go / no-go**.
 
@@ -110,5 +111,6 @@ Le projet couvre :
 | Mise à niveau des réfrigérateurs déjà vendus | L'ajout de modules connectés sur des appareils existants pose des contraintes techniques et de garantie trop éloignées du projet. |
 | Développement d'un écosystème domotique propre à l'entreprise | Le produit s'intègre aux écosystèmes existants du marché au lieu d'en créer un nouveau. |
 | Revente des données utilisateurs à des tiers | Cette pratique est contraire à la confiance attendue par les utilisateurs et expose l'entreprise à un risque réglementaire. |
+| Réalisation des études et de la preuve de concept | Le projet définit les analyses et la démarche de validation ; leur exécution relève des phases planifiées dans le Gantt. Seule une recherche documentaire sur sources publiques a été menée pour préparer la décision D1. |
 | Utilisation du banc d'essai comme base du produit final | Le banc d'essai sert uniquement à vérifier la faisabilité technique. L'électronique et le logiciel des modules connectés sont conçus après la décision go / no-go. |
 | Prise de la décision go / no-go | Le projet prépare la décision ; elle relève du conseil d'administration. |
