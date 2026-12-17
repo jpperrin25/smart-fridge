@@ -4,6 +4,7 @@
 |---------|------------|-------|
 | 1.0     | 2026-11-29 | Version initiale |
 | 1.1     | 2026-12-16 | Alignement sur le plan de recherche 1.2 et la feuille de route 1.2 : méthodes non retenues retirées, sources ajoutées pour les méthodes utilisées qui n'en avaient pas |
+| 1.2     | 2026-12-17 | Alignement sur le plan de recherche 1.3 : analyse des avis clients et SWOT retirées, méthodes de l'étude de faisabilité regroupées dans la section du plan de recherche |
 
 ---
 
@@ -19,10 +20,10 @@
 | Questionnaire en ligne | Généralise à plusieurs centaines de répondants les tendances issues des entretiens | [Ined](https://www.ined.fr/fr/qualitatif-et-quantitatif) |
 | Personas | Plutôt qu'une segmentation socio-démographique : décrit comportements et besoins | [OpenClassrooms](https://openclassrooms.com/fr/courses/4555276-conduct-design-and-user-research/4788941-make-personas-and-map-the-journey) |
 | MoSCoW | Plutôt que RICE : pas besoin de données chiffrées, délimite le MVP | [Asana](https://asana.com/fr/resources/what-is-moscow-method) |
-| Benchmark fonctionnel | Compare les fonctionnalités, les prix et les compatibilités des offres concurrentes | [Qualtrics](https://www.qualtrics.com/fr/gestion-de-l-experience/research-core/benchmark-concurrentiel) |
-| Analyse des avis clients | Fait ressortir les points forts et les irritants perçus par les utilisateurs des offres concurrentes | [Modèles de business plan](https://modelesdebusinessplan.com/blogs/infos/benchmark-concurrentiel) |
+| Benchmark fonctionnel | Compare les fonctionnalités, les prix et les compatibilités des offres concurrentes, ainsi que les irritants relevés dans leurs avis clients | [Qualtrics](https://www.qualtrics.com/fr/gestion-de-l-experience/research-core/benchmark-concurrentiel) |
 | Carte de positionnement | Montre visuellement les espaces libres du marché | [Asana](https://asana.com/fr/resources/perceptual-map-template) |
-| SWOT | Synthétise facteurs internes et externes | [Asana](https://asana.com/fr/resources/swot-analysis) |
+| Preuve de concept et TRL | Échelle standard de maturité technologique, évaluée sur le banc d'essai | [NASA](https://www.nasa.gov/directorates/headquarters/technology-readiness-levels/) |
+| AIPD (sécurité et RGPD) | Méthode de référence de la CNIL | [CNIL](https://www.cnil.fr/fr/AIPD) |
 
 ---
 
@@ -37,7 +38,5 @@
 | Matrice valeur / effort | Plutôt que RICE : estimation relative suffisante à ce stade | [Atlassian](https://www.atlassian.com/fr/agile/product-management/prioritization-framework) |
 | Value Proposition Canvas | Vérifie l'adéquation besoin / offre | [Strategyzer](https://strategyzer.com/canvas/value-proposition-canvas) |
 | Seuil de rentabilité | Plutôt que la VAN : donne un volume à atteindre, comparable au SOM | [Bpifrance](https://bpifrance-creation.fr/encyclopedie/seuil-rentabilite) |
-| TRL, preuve de concept | Échelle standard de maturité technologique | [NASA](https://www.nasa.gov/directorates/headquarters/technology-readiness-levels/) |
-| AIPD (sécurité et RGPD) | Méthode de référence de la CNIL | [CNIL](https://www.cnil.fr/fr/AIPD) |
 | Cahier des charges fonctionnel | Exprime le besoin sans imposer de solution (NF EN 16271) | [AFNOR](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charg/fa164075/1322) |
 | User stories | Format directement exploitable en développement agile | [Atlassian](https://www.atlassian.com/fr/agile/project-management/user-stories) |
