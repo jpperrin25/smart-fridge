@@ -5,8 +5,9 @@
 | 1.0     | 16-12-2026 | Version initiale : coûts par catégorie, avant et après la décision go / no-go, ponctuels et récurrents, provision pour risques, échéances budgétaires |
 | 1.1     | 16-12-2026 | Échéances alignées sur les jalons budgétaires du Gantt 2.20 (5.12 et 6.8) |
 | 1.2     | 16-12-2026 | Ajout de la levée des conditions de D1 et D2 (tâche 6.9, Gantt 2.21) : 30 jours-homme, recherche auprès des foyers déplacée après D4 |
+| 1.3     | 17-12-2026 | Profils renommés : acheteur supply chain, responsable marketing et commercial ; montants inchangés |
 
-Ce document chiffre les ressources de la [liste des ressources](liste-des-ressources.md) et la charge du [Gantt](gantt.xlsx) (version 2.21). Il distingue les coûts engagés avant la décision go / no-go (D4, 18/12/2026) de la demande de budget présentée au conseil pour la suite du projet. Les montants sont hors taxes.
+Ce document chiffre les ressources de la [liste des ressources](liste-des-ressources.md) et la charge du [Gantt](gantt.xlsx) (version 2.23). Il distingue les coûts engagés avant la décision go / no-go (D4, 18/12/2026) de la demande de budget présentée au conseil pour la suite du projet. Les montants sont hors taxes.
 
 ---
 
@@ -38,7 +39,7 @@ S'y ajoutent, hors budget du projet :
 | Jours travaillés par an | 218 | Plafond légal du forfait annuel en jours des cadres |
 | Pilotage et expertise : chef de projet, product manager, architecte IoT, expert cybersécurité | 67 000 € brut par an, soit un coût employeur de **446 € par jour** | Chef de projet : 66 700 € en moyenne en 2026 ([Silkhom, via Blog du Modérateur](https://www.blogdumoderateur.com/salaires-informatique-digital-remunerations-2026/)) |
 | Ingénierie, développement, études et marketing | 60 000 € brut par an, soit un coût employeur de **399 € par jour** | Ingénieur électronique embarquée expérimenté : 55 000 à 65 000 € ([Michael Page, 2026](https://www.michaelpage.fr/recrutement/tendances-rh/salaire-moyen-des-ingenieurs)), valeur médiane retenue |
-| Qualité, achats et support | 55 000 € brut par an, soit un coût employeur de **366 € par jour** | QA : 45 000 à 65 000 € ([Robert Half](https://www.roberthalf.com/fr/fr/tendances/guide-salaires/it-digital)), valeur médiane retenue |
+| Qualité, achats, supply chain et support | 55 000 € brut par an, soit un coût employeur de **366 € par jour** | QA : 45 000 à 65 000 € ([Robert Half](https://www.roberthalf.com/fr/fr/tendances/guide-salaires/it-digital)), valeur médiane retenue |
 
 Le temps des équipes internes est valorisé au coût employeur, même s'il ne donne pas lieu à un décaissement supplémentaire, afin de mesurer le coût complet du projet. Les montants marqués *hypothèse* n'ont pas de source externe et sont à confirmer par devis.
 
@@ -63,9 +64,9 @@ Charge par profil issue du Gantt (en jours-homme). La charge d'une tâche confi�
 | Développeur mobile | 399 € | 0 | 160 | 0 € | 63 840 € |
 | Ingénieur industrialisation | 399 € | 4 | 240 | 1 596 € | 95 760 € |
 | Ingénieur conformité | 399 € | 0 | 40 | 0 € | 15 960 € |
-| Responsable marketing | 399 € | 0 | 40 | 0 € | 15 960 € |
+| Responsable marketing et commercial | 399 € | 0 | 40 | 0 € | 15 960 € |
 | Ingénieur QA | 366 € | 0 | 90 | 0 € | 32 940 € |
-| Acheteur | 366 € | 2,5 | 18 | 915 € | 6 588 € |
+| Acheteur supply chain | 366 € | 2,5 | 18 | 915 € | 6 588 € |
 | Responsable support | 366 € | 0 | 20 | 0 € | 7 320 € |
 | **Total** | | **90,64** | **1 365** | **38 357 €** | **549 200 €** |
 
@@ -93,7 +94,7 @@ Charge par profil issue du Gantt (en jours-homme). La charge d'une tâche confi�
 | Banc de test de fin de ligne | 1 | 30 000 € | *Hypothèse*, à confirmer par l'audit industriel (4.3) |
 | Composants de présérie | 100 × 85 € | 8 500 € | Nomenclature unitaire de série ci-dessous |
 
-**Nomenclature unitaire de série (85 €)** : module microcontrôleur Wi-Fi 9 €, écran tactile 7 pouces 38 €, caméra 10 €, capteurs 5 €, carte électronique 8 €, alimentation et pièces mécaniques 15 € (*hypothèses*). Les prix publics des distributeurs sont un plafond : ils baissent avec les volumes et seront remplacés par les offres des fournisseurs (4.2).
+**Nomenclature unitaire de série (85 €)** : module microcontrôleur Wi-Fi 9 € (environ 10 $, [Waveshare](https://www.waveshare.com/product/esp32-related/displays/lcd-mipi.htm?dir=asc&mode=list)), écran tactile 7 pouces 38 € (41 $, [Waveshare](https://www.waveshare.com/product/esp32-related/displays.htm?dir=desc&p=1)), caméra 10 €, capteurs 5 €, carte électronique 8 €, alimentation et pièces mécaniques 15 € (*hypothèses*). Les prix publics des distributeurs sont un plafond : ils baissent avec les volumes et seront remplacés par les offres des fournisseurs (4.2).
 
 ---
 
