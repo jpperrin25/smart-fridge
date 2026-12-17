@@ -3,6 +3,7 @@
 | Version | Date       | Objet |
 |---------|------------|-------|
 | 1.0     | 16-12-2026 | Version initiale : approche de management, gouvernance, documents supports, pilotage et gestion des changements |
+| 1.1     | 17-12-2026 | Sponsor membre de la Direction générale |
 
 Ce document est le point d'entrée du plan de management de projet. Il décrit comment le projet Smart Fridge est organisé, gouverné et contrôlé, et renvoie aux documents supports qui détaillent chaque domaine. L'ensemble s'inspire du PMBOK pour les domaines de management et de PRINCE2 pour le découpage en étapes et la gouvernance.
 
@@ -43,7 +44,7 @@ Le séquencement des étapes et les seuils chiffrés de chaque point de décisio
 | Rôle | Responsabilités | Décisions |
 |---|---|---|
 | Conseil d'administration | Autorise l'investissement | D4 (go / no-go), déblocage du budget (jalon 5.12) |
-| Sponsor | Porte le projet devant le conseil, arbitre les écarts hors tolérance | D1, D2, D3, levée de leurs conditions (tâche 6.9), engagement de la commande de série (jalon 6.8), jalons « Prêt pour la production » et « Prêt à commercialiser » |
+| Sponsor (membre de la Direction générale) | Porte le projet devant le conseil, arbitre les écarts hors tolérance | D1, D2, D3, levée de leurs conditions (tâche 6.9), engagement de la commande de série (jalon 6.8), jalons « Prêt pour la production » et « Prêt à commercialiser » |
 | Chef de projet | Planifie, coordonne, suit l'avancement, les coûts et les risques ; arbitre les fonctionnalités après la décision go / no-go | Décisions dans les tolérances (section 5) |
 | Équipe projet | Réalise les tâches du Gantt et signale les écarts | Décisions techniques de son domaine |
 
