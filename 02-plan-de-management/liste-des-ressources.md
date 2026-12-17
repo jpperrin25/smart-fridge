@@ -5,6 +5,7 @@
 | 2.0     | 30-11-2026 | Version initiale : ressources par phase et par tâche |
 | 2.1     | 15-12-2026 | Refonte alignée sur le Gantt V2 (version 2.12) : effectifs, quantités, matériel du banc d'essai, prestations externes et délais d'obtention rattachés à des tâches |
 | 2.2     | 16-12-2026 | Document synthétisé ; origine de chaque quantité indiquée ; banc d'essai complété pour tester l'identification des produits ; arbitrages produit confiés au chef de projet après la décision go / no-go ; intervention de l'expert cybersécurité avant la certification ; commande des composants de série alignée sur le Gantt 2.19 (26 semaines dès la nomenclature) ; mobilisation de l'UX researcher et de l'analyste marché pour la levée des conditions (6.9, Gantt 2.21) |
+| 2.3     | 17-12-2026 | Profils renommés selon les parties prenantes du document de cadrage : acheteur supply chain, responsable marketing et commercial |
 
 Ce document recense les ressources humaines, matérielles, logicielles et les prestations externes du projet, avec leur quantité, la tâche du [Gantt](gantt.xlsx) qui les utilise et leur mode d'obtention. Les coûts sont chiffrés dans la [proposition de budget](budget.md). Les ressources des phases 6 à 9 ne sont engagées qu'après une décision go favorable.
 
@@ -23,7 +24,7 @@ Les profils sont décrits dans le document [profils et compétences](profils-et-
 | UX/UI designer | 1 | Interne | 20/11/2026 → 24/11/2026, puis 21/12/2026 → 29/01/2027 |
 | Architecte IoT | 1 | Interne | 30/11/2026 → 29/01/2027 |
 | Ingénieur électronique | 2 | Interne | 30/11/2026 → 08/12/2026 (1 personne), puis 18/01/2027 → 04/06/2027 |
-| Acheteur | 1 | Interne | 30/11/2026 → 04/12/2026, puis 15/03/2027 → 10/09/2027 |
+| Acheteur supply chain | 1 | Interne | 30/11/2026 → 04/12/2026, puis 15/03/2027 → 10/09/2027 |
 | Ingénieur industrialisation | 3 | Interne | 30/11/2026 → 03/12/2026 (1 personne), puis 07/06/2027 → 03/12/2027 |
 | Expert cybersécurité | 1 | Interne | 30/11/2026 → 03/12/2026, puis 02/08/2027 → 13/08/2027 |
 | Ingénieur conformité | 1 | Interne | 16/08/2027 → 08/10/2027 |
@@ -31,7 +32,7 @@ Les profils sont décrits dans le document [profils et compétences](profils-et-
 | Développeur backend | 2 | Recrutement (6.1) | 17/02/2027 → 08/06/2027 |
 | Développeur mobile | 2 | Recrutement (6.1) | 17/02/2027 → 08/06/2027 |
 | Ingénieur QA | 3 | Recrutement (6.1) | 05/07/2027 → 13/08/2027 |
-| Responsable marketing | 1 | Interne | 27/09/2027 → 19/11/2027 |
+| Responsable marketing et commercial | 1 | Interne | 27/09/2027 → 19/11/2027 |
 | Responsable support | 1 | Interne | 25/10/2027 → 19/11/2027 |
 
 *Origine* : les effectifs correspondent aux ETP du Gantt, un ETP par personne (hypothèse HP-15), et les périodes aux dates des tâches confiées à chaque profil. Les profils internes sont supposés disponibles aux dates indiquées, les recrutements sont limités à l'équipe de développement (HP-10).
