@@ -5,7 +5,7 @@
 | 1.0     | 27-10-2026 | Version initiale                   |
 | 1.1     | 30-11-2026 | Réduction du nombre de méthodes    |
 | 1.2     | 15-12-2026 | Analyse concurrentielle placée après l'étude de marché |
-| 1.3     | 17-12-2026 | Ajout de l'étude de faisabilité technique et opérationnelle |
+| 1.3     | 17-12-2026 | Ajout de l'étude de faisabilité technique et opérationnelle ; méthodes en doublon retirées (avis clients intégrés au benchmark, SWOT couvert par le PESTEL et le benchmark, évaluation TRL intégrée à la preuve de concept) |
 
 Ce document décrit les analyses à mener pour confirmer ou invalider les hypothèses du [document de cadrage](document-de-cadrage.md). Pour chaque analyse, il précise l'objectif, les méthodes et les livrables attendus. Les analyses ne sont pas réalisées à ce stade.
 
@@ -92,17 +92,13 @@ L'étude de faisabilité intervient après la décision de viabilité (D2) prév
 
 | Méthode                        | Description                                                               |
 |--------------------------------|---------------------------------------------------------------------------|
-| Benchmark fonctionnel          | Grille comparative des fonctionnalités, prix et compatibilités            |
-| Analyse des avis clients       | Étude des avis publiés sur les produits concurrents                       |
+| Benchmark fonctionnel          | Grille comparative des fonctionnalités, prix et compatibilités, complétée par les points forts et les irritants relevés dans les avis clients |
 | Cartographie de positionnement | Placement des offres sur deux axes, par exemple prix et niveau de connectivité |
-| Analyse SWOT                   | Forces, faiblesses, opportunités et menaces de l'entreprise face à la concurrence |
 
 ### Livrables attendus
 
-- Une grille de benchmark des principales offres du marché.
-- Une synthèse des points forts et des irritants relevés dans les avis clients.
+- Une grille de benchmark des principales offres du marché, avec leurs points forts et leurs irritants.
 - Une carte de positionnement qui fait ressortir les espaces libres.
-- Une analyse SWOT.
 
 ---
 
@@ -120,16 +116,14 @@ L'étude de faisabilité intervient après la décision de viabilité (D2) prév
 
 | Méthode                              | Description                                                                 |
 |--------------------------------------|-----------------------------------------------------------------------------|
-| Évaluation du niveau de maturité (TRL) | Niveau de maturité de chaque technologie clé, sur l'échelle de la Commission européenne |
-| Preuve de concept sur banc d'essai   | Deux chaînes testées : capteur de température → ESP32 → application, et lecture du code-barres → catalogue Open Food Facts → application ; taux d'identification mesuré sur un lot de 50 produits |
+| Preuve de concept sur banc d'essai   | Deux chaînes testées : capteur de température → ESP32 → application, et lecture du code-barres → catalogue Open Food Facts → application ; taux d'identification mesuré sur un lot de 50 produits ; niveau de maturité (TRL) évalué sur l'échelle de la Commission européenne |
 | Consultation des fournisseurs        | Offres, prix et délais des fournisseurs déjà référencés pour les composants critiques |
 | Audit de capacité industrielle       | Capacité des lignes de production et du service après-vente à intégrer et maintenir les modules connectés |
 | Analyse de risques sécurité et RGPD  | Surfaces d'attaque, exigences de chiffrement et de contrôle d'accès, analyse d'impact sur la protection des données |
 
 ### Livrables attendus
 
-- Une évaluation du niveau de maturité des technologies clés.
-- Les résultats de la preuve de concept, dont le taux d'identification des produits.
+- Les résultats de la preuve de concept : taux d'identification des produits et niveau de maturité des technologies clés.
 - Un comparatif des offres fournisseurs : coûts, délais, second fournisseur pour chaque composant critique.
 - Un rapport d'audit de la capacité industrielle et du support après-vente.
 - Une analyse de risques sécurité et RGPD.
