@@ -5,6 +5,7 @@
 | 1.0     | 15-12-2026 | Version initiale : 18 risques |
 | 1.1     | 15-12-2026 | Plan de traitement et références réglementaires |
 | 2.0     | 16-12-2026 | Registre resserré sur les 7 risques majeurs, dont 2 risques marché ; échelles justifiées ; impact sur le planning, le budget, les ressources et les compétences ; documents à mettre à jour. R4 aligné sur le Gantt 2.19 |
+| 2.1     | 17-12-2026 | Pilote des risques R3 et R4 renommé : acheteur supply chain |
 
 Ce document identifie les risques majeurs du projet, leur probabilité, leur impact et leur traitement. Il est tenu à jour par le chef de projet dans le cadre de la tâche 10.1 du [Gantt](gantt.xlsx) et revu à chaque point de décision (D1 à D4).
 
@@ -30,8 +31,8 @@ Le score est le produit P × I. Un risque est **critique** à partir de 15 et **
 |---|---|---|---:|---:|---:|---|---|
 | R1 | La recherche primaire ne confirme pas le besoin sur un segment suffisant | Marché : adoption | 3 | 5 | 15 | UX researcher | 2.3, D1, 6.9 |
 | R2 | Le prix et la différenciation ne suffisent pas face aux modèles à caméra et aux applications gratuites | Marché : prix et concurrence | 4 | 4 | 16 | Product manager | 2.2, 3.2, D2, 9.1 |
-| R3 | Le coût unitaire des modules connectés dépasse les hypothèses et réduit la marge | Financier | 3 | 4 | 12 | Acheteur | 4.2, 6.4, 8.3 |
-| R4 | Les délais de livraison des composants retardent les prototypes ou la présérie | Approvisionnement | 4 | 4 | 16 | Acheteur | 6.7, 8.3, 8.4 |
+| R3 | Le coût unitaire des modules connectés dépasse les hypothèses et réduit la marge | Financier | 3 | 4 | 12 | Acheteur supply chain | 4.2, 6.4, 8.3 |
+| R4 | Les délais de livraison des composants retardent les prototypes ou la présérie | Approvisionnement | 4 | 4 | 16 | Acheteur supply chain | 6.7, 8.3, 8.4 |
 | R5 | L'inventaire automatique reste en dessous du seuil de fiabilité | Technique | 3 | 4 | 12 | Architecte IoT | 4.1, D3, 7.5 |
 | R6 | La certification est retardée ou échoue, notamment sur la cybersécurité et les données | Réglementaire | 3 | 5 | 15 | Ingénieur conformité | 4.4, 7.7, 8.1 |
 | R7 | Le recrutement de l'équipe de développement prend plus de 8 semaines | Ressources | 3 | 4 | 12 | Chef de projet | 6.1, 7.1 à 7.3 |
