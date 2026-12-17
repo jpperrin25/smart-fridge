@@ -11,7 +11,7 @@ Cadrage et planification du lancement d'un réfrigérateur connecté pour l'entr
 | `01-cadrage/` | Document de cadrage, plan de recherche, feuille de route, synthèse de recherche |
 | `02-plan-de-management/` | PMP maître, Gantt, profils et compétences, liste des ressources, budget, registre des risques |
 | `03-communication/` | Communication interne et communication exécutive |
-| `04-references/` | Sujet, sources et supports de référence |
+| `04-references/` | Sources et supports de référence |
 
 ## Livrables
 
