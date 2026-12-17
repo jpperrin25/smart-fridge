@@ -5,6 +5,7 @@
 | 1.0     | 30-11-2026 | Version initiale |
 | 1.1     | 15-12-2026 | Alignement sur le Gantt V2 (version 2.12) : tâches et effectifs par profil, rubrique « Soft skills », rubrique « Collaborations » précisée, méthodes alignées sur le plan de recherche |
 | 1.2     | 16-12-2026 | Rubrique « Collaborations » supprimée ; alignement sur le Gantt 2.21 : arbitrages produit confiés au chef de projet après la décision go / no-go, levée des conditions de D1 et D2 (6.9), audit de sécurité avant certification (7.7), jalons budgétaires, banc d'essai étendu à l'identification des produits |
+| 1.3     | 17-12-2026 | Profils alignés sur les parties prenantes du document de cadrage : acheteur supply chain, responsable marketing et commercial, sponsor membre de la Direction générale |
 
 Ce document définit les profils professionnels nécessaires à la conduite du projet Smart Fridge. Pour chaque profil, il précise la mission, les responsabilités, les compétences techniques, les soft skills, les tâches du [Gantt](gantt.xlsx) et la contribution à la réussite du projet.
 
@@ -20,9 +21,9 @@ Les 17 profils opérationnels sont répartis en cinq pôles. Ils représentent u
 |---|---|---|
 | Pilotage et produit | Chef de projet, Product manager | 2 |
 | Études et expérience utilisateur | Analyste marché, UX researcher, UX/UI designer | 3 |
-| Architecture et ingénierie | Architecte IoT, Ingénieur électronique (×2), Ingénieur industrialisation (×3), Acheteur, Expert cybersécurité, Ingénieur conformité | 9 |
+| Architecture et ingénierie | Architecte IoT, Ingénieur électronique (×2), Ingénieur industrialisation (×3), Acheteur supply chain, Expert cybersécurité, Ingénieur conformité | 9 |
 | Développement et qualité | Développeur embarqué (×2), Développeur backend (×2), Développeur mobile (×2), Ingénieur QA (×3) | 9 |
-| Déploiement commercial et accompagnement | Responsable marketing, Responsable support | 2 |
+| Déploiement commercial et accompagnement | Responsable marketing et commercial, Responsable support | 2 |
 
 ### Origine des profils
 
@@ -35,7 +36,7 @@ Conformément à l'hypothèse HP-10 du Gantt :
 
 Le sponsor et le conseil d'administration ne font pas partie des 17 profils opérationnels.
 
-- Le **sponsor** valide le cadrage (1.5), les points de décision D1 à D3, la levée de leurs conditions (6.9), l'engagement de la commande de série (6.8) et les jalons « Prêt pour la production » (8.5) et « Prêt à commercialiser » (9.5).
+- Le **sponsor**, membre de la Direction générale, valide le cadrage (1.5), les points de décision D1 à D3, la levée de leurs conditions (6.9), l'engagement de la commande de série (6.8) et les jalons « Prêt pour la production » (8.5) et « Prêt à commercialiser » (9.5).
 - Le **conseil d'administration** prend la décision go / no-go (D4, tâche 5.11) et débloque le budget (5.12).
 
 ---
@@ -383,13 +384,13 @@ Réduire les risques liés au choix et à l'intégration des composants électro
 
 ---
 
-### 3.8 Acheteur
+### 3.8 Acheteur supply chain
 
 **Pôle :** Architecture et ingénierie · **Effectif :** 1 · **Origine :** interne · **Intervention :** phases 4, 6 et 8
 
 #### Mission
 
-Identifier les fournisseurs, sécuriser les approvisionnements en composants et maîtriser leurs coûts et leurs délais.
+Identifier les fournisseurs, sécuriser les approvisionnements en composants et maîtriser leurs coûts et leurs délais, du prototype jusqu'au stock de la série initiale.
 
 #### Responsabilités
 
@@ -398,6 +399,7 @@ Identifier les fournisseurs, sécuriser les approvisionnements en composants et 
 - Commander les composants des prototypes.
 - Commander les composants de présérie et de série initiale.
 - Suivre les livraisons et alerter en cas de retard.
+- Planifier les approvisionnements et le stock de la série initiale, et transmettre les volumes et dates de disponibilité aux ingénieurs industrialisation pour la logistique (9.3).
 
 #### Compétences techniques
 
@@ -405,6 +407,7 @@ Identifier les fournisseurs, sécuriser les approvisionnements en composants et 
 - Négociation.
 - Analyse des coûts.
 - Gestion des délais d'approvisionnement.
+- Planification de la supply chain et gestion des stocks.
 
 #### Soft skills
 
@@ -698,19 +701,20 @@ Réduire les défauts et fiabiliser le produit avant sa mise entre les mains des
 
 ---
 
-### 3.16 Responsable marketing
+### 3.16 Responsable marketing et commercial
 
 **Pôle :** Déploiement commercial et accompagnement · **Effectif :** 1 · **Origine :** interne · **Intervention :** phase 9
 
 #### Mission
 
-Définir la stratégie de mise sur le marché et le positionnement commercial du produit.
+Définir la stratégie de mise sur le marché et le positionnement commercial du produit, et préparer sa distribution auprès des revendeurs.
 
 #### Responsabilités
 
 - Définir le positionnement, le prix et les canaux de distribution.
 - Préparer les messages et les actions de communication.
 - Construire le plan de lancement.
+- Négocier le référencement du produit auprès des distributeurs.
 
 #### Compétences techniques
 
@@ -718,6 +722,7 @@ Définir la stratégie de mise sur le marché et le positionnement commercial du
 - Stratégie tarifaire.
 - Marketing digital.
 - Distribution et canaux commerciaux.
+- Négociation commerciale et relation distributeurs.
 
 #### Soft skills
 
@@ -727,7 +732,7 @@ Définir la stratégie de mise sur le marché et le positionnement commercial du
 
 #### Tâches du Gantt
 
-- 9.1 — Stratégie de lancement (prix, canaux, marketing).
+- 9.1 — Stratégie de lancement (prix, canaux, référencement auprès des distributeurs, marketing).
 
 #### Contribution à la réussite
 
@@ -781,12 +786,12 @@ Assurer un accompagnement fiable des utilisateurs dès la commercialisation.
 | 1. Lancement et cadrage | Chef de projet | 1 | Prévue |
 | 2. Recherche | Analyste marché, UX researcher | 2 | Prévue |
 | 3. Idéation et modèle économique | UX/UI designer, Product manager, UX researcher, Analyste marché | 3 | Prévue |
-| 4. Étude de faisabilité | Architecte IoT, Ingénieur électronique, Acheteur, Ingénieur industrialisation, Expert cybersécurité | 5 | Prévue |
+| 4. Étude de faisabilité | Architecte IoT, Ingénieur électronique, Acheteur supply chain, Ingénieur industrialisation, Expert cybersécurité | 5 | Prévue |
 | 5. PMP et décision | Product manager, Architecte IoT, Chef de projet | 2 | Prévue |
-| 6. Conception détaillée | Chef de projet, Architecte IoT, UX/UI designer, Ingénieurs électroniques, Acheteur, UX researcher, Analyste marché | 7 | Conditionnelle |
+| 6. Conception détaillée | Chef de projet, Architecte IoT, UX/UI designer, Ingénieurs électroniques, Acheteur supply chain, UX researcher, Analyste marché | 7 | Conditionnelle |
 | 7. Développement | Développeurs embarqués, backend et mobiles, Ingénieurs électroniques, Ingénieurs QA, Expert cybersécurité, UX researcher | 8 | Conditionnelle |
-| 8. Certification et industrialisation | Ingénieur conformité, Ingénieurs industrialisation, Acheteur | 4 | Conditionnelle |
-| 9. Préparation de la commercialisation | Responsable marketing, Responsable support, Ingénieurs industrialisation | 4 | Conditionnelle |
+| 8. Certification et industrialisation | Ingénieur conformité, Ingénieurs industrialisation, Acheteur supply chain | 4 | Conditionnelle |
+| 9. Préparation de la commercialisation | Responsable marketing et commercial, Responsable support, Ingénieurs industrialisation | 4 | Conditionnelle |
 | 10. Pilotage | Chef de projet | 1 | Transversale |
 
 L'effectif maximal correspond au nombre de personnes présentes en même temps sur la phase, d'après les ETP du Gantt.
