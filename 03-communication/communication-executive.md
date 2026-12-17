@@ -4,10 +4,11 @@
 |---------|------------|-------|
 | 1.0     | 16-12-2026 | Version initiale |
 | 1.1     | 16-12-2026 | Conditions de l'engagement de la commande de série et budget mis à jour (levée des conditions, Gantt 2.21) |
+| 1.2     | 17-12-2026 | Sponsor rattaché à la Direction générale |
 
 | | |
 |---|---|
-| **Émetteur** | Chef de projet, pour le sponsor du projet |
+| **Émetteur** | Chef de projet, pour le sponsor du projet, membre de la Direction générale |
 | **Destinataire** | Membre du conseil d'administration |
 | **Date de diffusion** | 18/12/2026, avant la décision go / no-go (tâche 5.9 du Gantt) |
 | **Objet** | Demande d'autorisation d'un budget de 856 278 € pour le développement du réfrigérateur connecté |
