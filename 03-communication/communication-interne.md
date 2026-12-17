@@ -3,6 +3,7 @@
 | Version | Date       | Objet |
 |---------|------------|-------|
 | 1.0     | 16-12-2026 | Version initiale |
+| 1.1     | 17-12-2026 | Sponsor rattaché à la Direction générale |
 
 | | |
 |---|---|
@@ -44,7 +45,7 @@ Le détail des tâches, des responsables et des dépendances se trouve dans le [
 | Rôle | Ce qu'il fait pour l'équipe |
 |---|---|
 | Conseil d'administration | Autorise l'investissement et débloque le budget |
-| Sponsor | Arbitre les écarts importants et valide les jalons majeurs |
+| Sponsor, membre de la Direction générale | Arbitre les écarts importants et valide les jalons majeurs |
 | Chef de projet | Coordonne l'équipe, suit l'avancement, les coûts et les risques ; arbitre les fonctionnalités à partir du développement |
 | Membres de l'équipe | Réalisent les tâches qui leur sont confiées et signalent les écarts au plus tôt |
 
