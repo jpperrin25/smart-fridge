@@ -40,3 +40,7 @@ Le Gantt planifie le projet de l'entreprise, du 26/10/2026 au 17/12/2027, avec u
 - Chaque document comporte un tableau de versions qui décrit l'objet de chaque modification.
 - Le Gantt dispose d'un onglet « Versions » et d'un onglet « Hypothèses ».
 - Chaque modification de document fait l'objet d'un commit dédié, avec un message en français.
+## Présentation finale et site
+
+- [Présentation PowerPoint finale — 19 diapositives](04-references/Smart-Fridge-Soutenance-FINALE.pptx)
+- [Site vitrine Smart Fridge](https://jpperrin25.github.io/Smart-Fridge-Website/)
